@@ -1,0 +1,159 @@
+2026-11-28 13:30:38 applitrack acsd1 10 listing versions
+2026-11-28 13:31:43 applitrack anacondaschools 1 listing versions
+2026-11-28 13:31:58 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fbgh2%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Cor None <urlopen error [Errno 111] Connection refused>
+2026-11-28 13:34:58 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fbgh2%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Cor 504 HTTP Error 504: Gateway Time-out
+2026-11-28 13:39:14 applitrack bgh2 0 listing versions
+2026-11-28 13:39:20 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fbgh4%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Cor 503 HTTP Error 503: Service Unavailable
+2026-11-28 13:41:25 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fbgh4%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Cor 503 HTTP Error 503: Service Unavailable
+2026-11-28 13:45:30 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fbgh4%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Cor 503 HTTP Error 503: Service Unavailable
+2026-11-28 13:45:30 == stopping: throttled 3 times in a row (rerun to resume)
+2026-11-28 14:01:15 applitrack bgh4 0 listing versions
+2026-11-28 14:01:31 applitrack bighorn 0 listing versions
+2026-11-28 14:01:46 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fbighorn1%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp% None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:04:05 applitrack bighorn1 0 listing versions
+2026-11-28 14:04:10 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fbigsandy%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp% 503 HTTP Error 503: Service Unavailable
+2026-11-28 14:06:34 applitrack bigsandy 0 listing versions
+2026-11-28 14:06:59 applitrack billings 2 listing versions
+2026-11-28 14:07:14 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fbozeman%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:09:52 applitrack bozeman 9 listing versions
+2026-11-28 14:10:29 applitrack bpsk12 12 listing versions
+2026-11-28 14:10:45 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fccsd1%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Co None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:12:50 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fccsd1%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Co 503 HTTP Error 503: Service Unavailable
+2026-11-28 14:17:16 applitrack ccsd1 0 listing versions
+2026-11-28 14:17:24 applitrack ccsd15 10 listing versions
+2026-11-28 14:17:48 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fccsd180%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:19:56 applitrack ccsd180 1 listing versions
+2026-11-28 14:21:00 applitrack colstrip 0 listing versions
+2026-11-28 14:21:15 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fconverse2%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:24:16 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fconverse2%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp 504 HTTP Error 504: Gateway Time-out
+2026-11-28 14:28:35 applitrack converse2 0 listing versions
+2026-11-28 14:29:25 applitrack corvallisschools 2 listing versions
+2026-11-28 14:29:40 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fcrb1%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Cor None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:32:01 applitrack crb1 7 listing versions
+2026-11-28 14:32:29 applitrack crb2 0 listing versions
+2026-11-28 14:32:44 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fcrook%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Co None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:35:44 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fcrook%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Co 504 HTTP Error 504: Gateway Time-out
+2026-11-28 14:40:10 applitrack crook 0 listing versions
+2026-11-28 14:40:48 applitrack ehps 0 listing versions
+2026-11-28 14:41:12 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Ffairview%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp% None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:43:32 applitrack fairview 2 listing versions
+2026-11-28 14:43:56 applitrack fcsd38 0 listing versions
+2026-11-28 14:44:11 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Ffortbenton%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestam None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:46:22 applitrack fortbenton 0 listing versions
+2026-11-28 14:46:44 applitrack fortwashakieschool 0 listing versions
+2026-11-28 14:46:59 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Ffre6%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Cor None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:49:36 applitrack fre6 0 listing versions
+2026-11-28 14:49:45 applitrack fremont14 3 listing versions
+2026-11-28 14:50:08 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Ffremont24%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:52:45 applitrack fremont24 2 listing versions
+2026-11-28 14:53:45 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Ffremontwy%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp 504 HTTP Error 504: Gateway Time-out
+2026-11-28 14:56:31 applitrack fremontwy 3 listing versions
+2026-11-28 14:56:53 applitrack glendiveschools 1 listing versions
+2026-11-28 14:57:08 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fgreatfalls%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestam None <urlopen error [Errno 111] Connection refused>
+2026-11-28 14:59:39 applitrack greatfalls 3 listing versions
+2026-11-28 14:59:52 applitrack harlemhs 0 listing versions
+2026-11-28 15:00:08 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fhavre%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Co None <urlopen error [Errno 111] Connection refused>
+2026-11-28 15:02:13 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fhavre%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Co 503 HTTP Error 503: Service Unavailable
+2026-11-28 15:06:38 applitrack havre 0 listing versions
+2026-11-28 15:07:03 applitrack helena 8 listing versions
+2026-11-28 15:07:18 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fhotsprings1%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timesta None <urlopen error [Errno 111] Connection refused>
+2026-11-28 15:09:32 applitrack hotsprings1 0 listing versions
+2026-11-28 15:09:55 applitrack jcsd1 0 listing versions
+2026-11-28 15:10:10 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Flamedeer%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp% None <urlopen error [Errno 111] Connection refused>
+2026-11-28 15:13:08 applitrack lamedeer 0 listing versions
+2026-11-28 15:13:21 applitrack laramie1 3 listing versions
+2026-11-28 15:13:37 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Flockwoodschool%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=time None <urlopen error [Errno 111] Connection refused>
+2026-11-28 15:15:48 applitrack lockwoodschool 0 listing versions
+2026-11-28 15:16:53 applitrack mcpsmt 0 listing versions
+2026-11-28 15:17:08 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fpark1%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Co None <urlopen error [Errno 111] Connection refused>
+2026-11-28 15:19:13 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fpark1%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Co 503 HTTP Error 503: Service Unavailable
+2026-11-28 15:23:19 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fpark1%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Co 503 HTTP Error 503: Service Unavailable
+2026-11-28 15:29:19 applitrack cdx failed park1 None
+2026-11-28 15:29:39 applitrack park6 1 listing versions
+2026-11-28 15:29:56 applitrack pburgsd 0 listing versions
+2026-11-28 15:30:11 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fpoplar%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2C None <urlopen error [Errno 111] Connection refused>
+2026-11-28 15:32:46 applitrack poplar 0 listing versions
+2026-11-28 15:33:46 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Frangers1%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp% 504 HTTP Error 504: Gateway Time-out
+2026-11-28 15:36:14 applitrack rangers1 0 listing versions
+2026-11-28 15:36:19 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Frockyboy%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp% 503 HTTP Error 503: Service Unavailable
+2026-11-28 15:38:45 applitrack rockyboy 0 listing versions
+2026-11-28 15:39:01 applitrack scsd2 0 listing versions
+2026-11-28 15:39:17 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fsheridanwy%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestam None <urlopen error [Errno 111] Connection refused>
+2026-11-28 15:41:35 applitrack sheridanwy 4 listing versions
+2026-11-28 15:41:53 applitrack sidney 0 listing versions
+2026-11-28 15:42:09 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fstevensville%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timest None <urlopen error [Errno 111] Connection refused>
+2026-11-28 15:44:28 applitrack stevensville 0 listing versions
+2026-11-28 15:45:07 applitrack swcsd2 0 listing versions
+2026-11-28 15:45:30 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fsweetwater%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestam None <urlopen error [Errno 111] Connection refused>
+2026-11-28 15:47:35 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fsweetwater%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestam 503 HTTP Error 503: Service Unavailable
+2026-11-28 15:52:00 applitrack sweetwater 4 listing versions
+2026-11-28 15:52:18 applitrack sweetwaterisd 0 listing versions
+2026-11-28 15:52:34 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Ftcsd%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Cor None <urlopen error [Errno 111] Connection refused>
+2026-11-28 15:54:39 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Ftcsd%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Cor 503 HTTP Error 503: Service Unavailable
+2026-11-28 15:58:56 applitrack tcsd 0 listing versions
+2026-11-28 15:59:23 applitrack tfschools 1 listing versions
+2026-11-28 15:59:39 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fuinta%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Co None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:01:44 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fuinta%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp%2Co 503 HTTP Error 503: Service Unavailable
+2026-11-28 16:05:57 applitrack uinta 4 listing versions
+2026-11-28 16:06:53 applitrack uintah 0 listing versions
+2026-11-28 16:07:09 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fwashakie1%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:09:14 error https://web.archive.org/cdx/search/cdx?url=applitrack.com%2Fwashakie1%2Fonlineapp%2Fjobpostings%2Foutput.asp&matchType=prefix&output=json&fl=timestamp 503 HTTP Error 503: Service Unavailable
+2026-11-28 16:13:24 applitrack washakie1 2 listing versions
+2026-11-28 16:13:25 == run start: queue 69324, done 0, to do 69324
+2026-11-28 16:13:53 error https://web.archive.org/web/20070809040146id_/http://www.acsd1.org/Salary%20Schedules/salary_tech.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:16:36 error https://web.archive.org/web/20120603192028id_/http://www.acsd1.org:80/index.php/salary-schedules/doc_download/332--guidelines-for-determining-approved None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:19:24 error https://web.archive.org/web/20120603192055id_/http://www.acsd1.org:80/index.php/salary-schedules/doc_download/513-mao-salary-schedule None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:21:58 error https://web.archive.org/web/20120603192140id_/http://www.acsd1.org:80/index.php/salary-schedules/doc_download/517-certified-teacher-salary-schedule None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:24:45 error https://web.archive.org/web/20130411031338id_/http://www.acsd1.org:80/index.php/salary-schedules/cat_view/83-personnel/161-salary-schedules?limit=20&l None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:27:38 error https://web.archive.org/web/20130413111713id_/http://www.acsd1.org:80/index.php/salary-schedules/doc_details/513-mao-salary-schedule?tmpl=component None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:30:20 error https://web.archive.org/web/20130413121134id_/http://www.acsd1.org:80/index.php/salary-schedules/doc_details/332--guidelines-for-determining-approved- None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:32:55 error https://web.archive.org/web/20151125044834id_/http://www.acsd1.org:80/acsd/salary-schedules/ None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:36:19 error https://web.archive.org/web/20191207013248id_/https://www.acsd1.org/acsd/certified-salary-schedule-placement/ None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:40:07 error https://web.archive.org/web/20210204205639id_/https://www.anacondaschools.org/page/collective-bargaining-agreements None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:43:52 error https://web.archive.org/web/20100617032738id_/http://www.andersonmt.org/wp-content/uploads/2009/09/SALARY-ADVANCEMENT.rtf None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:46:27 error https://web.archive.org/web/20190711205621id_/http://www.andersonmt.org/wp-content/uploads/2019/05/May-23-2019-negotiations-committee.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:49:54 progress 100 this run; 100 of 69324
+2026-11-28 16:51:45 error https://web.archive.org/web/20220120222531id_/https://www.bighorn1.com/files/page/8229/Salary_Schedule_2020_21_Final_New_Sub_Rate.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:54:31 error https://web.archive.org/web/20230522182936id_/https://www.bighorn1.com/files/page/8407/supportstaffsalary.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-28 16:57:19 error https://web.archive.org/web/20230523173538id_/https://www.bighorn1.com/files/page/8101/Classified_Salary_Schedule._2020_2021.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:00:28 error https://web.archive.org/web/20221003212634id_/https://www.bluecreekschool.org/documents/board-of-education/negotiation-notices/20846 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:03:03 error https://web.archive.org/web/20240603084110id_/https://www.bluecreekschool.org/documents/board-of-education/negotiation-notices/20846 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:05:37 error https://web.archive.org/web/20240605113220id_/https://www.bluecreekschool.org/documents/board-of-education/negotiation-notices/spring-2024/608339 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:08:24 error https://web.archive.org/web/20240803115206id_/https://www.bluecreekschool.org/documents/board-of-education/negotiation-notices/20846 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:11:11 error https://web.archive.org/web/20240906031247id_/https://www.bluecreekschool.org/documents/board-of-education/negotiation-notices/spring-2018/190958 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:15:54 error https://web.archive.org/web/20210702202422id_/https://www.blueponyk12.com/cms/lib/MT01001096/Centricity/Domain/8/Havre%20Paras%20MOU%20-%20Wage%202-11 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:19:13 error https://web.archive.org/web/20240911121517id_/https://www.blueponyk12.com/employment/certified-salary-schedule None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:22:07 error https://web.archive.org/web/20250203000222id_/https://www.blueponyk12.com/employment/certified-salary-schedule None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:24:41 error https://web.archive.org/web/20251009010119id_/https://www.blueponyk12.com/employment/certified-salary-schedule None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:27:16 error https://web.archive.org/web/20260123040403id_/https://www.blueponyk12.com/employment/certified-salary-schedule None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:29:21 progress 200 this run; 200 of 69324
+2026-11-28 17:30:33 error https://web.archive.org/web/20190711232127id_/https://www.bsd44.org/wp-content/uploads/2019/07/Adminstrator-Salary-Schedule-FY19-21.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:33:21 error https://web.archive.org/web/20200508104417id_/https://www.bsd44.org/wp-content/uploads/2019/09/ABC-Master-Agreement-for-2019-21.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:36:24 error https://web.archive.org/web/20210105011651id_/https://www.bsd44.org/8/Content2/classified-pay-schedule-2020-2021 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:40:29 error https://web.archive.org/web/20230608084859id_/https://www.bsd44.org/abc-master-agreement-2021-23 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:44:11 error https://web.archive.org/web/20240808074704id_/https://www.bsd44.org/abc-master-agreement-2023-25 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:46:53 error https://web.archive.org/web/20130625032043id_/http://bsd7.org/district/Long_Range_Strategic_Plan/Actionplans_2012-13/HR/2.05%20HR%20Negotiate%20Agreem None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:49:34 error https://web.archive.org/web/20130627174017id_/http://bsd7.org/district/Long_Range_Strategic_Plan/Statusreports_2011-12/HR/2.05%20HR%20Negotiate%20Agre None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:52:53 error https://web.archive.org/web/20190711215033id_/http://www.bsd7.org/UserFiles/Servers/Server_112418/File/Bozeman%20Public%20Schools/Human%20Resources/Cl None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:55:28 error https://web.archive.org/web/20190712011716id_/http://www.bsd7.org/UserFiles/Servers/Server_112418/File/Bozeman%20Public%20Schools/Long%20Range%20Strat None <urlopen error [Errno 111] Connection refused>
+2026-11-28 17:58:39 error https://web.archive.org/web/20210724233018id_/https://eschool2.bsd7.org/pluginfile.php/19526/mod_resource/content/1/Jobs%20and%20Wages%20Research.doc None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:01:15 error https://web.archive.org/web/20220704152318id_/https://www.bsd7.org/our-district/departments/human-resources/substitute/compensation None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:04:13 error https://web.archive.org/web/20161013005745id_/http://ccsd1.org/employment/salary_information None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:06:24 progress 300 this run; 300 of 69324
+2026-11-28 18:06:57 error https://web.archive.org/web/20161118151319id_/http://ccsd1.org/employment/salary_information/?portalId=1103897&pageId=2588450&objectId.354621=12196677 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:09:33 error https://web.archive.org/web/20161118160759id_/http://ccsd1.org/employment/salary_information/?portalId=1103897&pageId=2588450&objectId.354621=12196462 None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:12:26 error https://web.archive.org/web/20230131005046id_/https://www.ccsd1.org/district/human_resources/salary_schedules None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:15:01 error https://web.archive.org/web/20230928202234id_/https://www.ccsd1.org/district/human_resources/salary_schedules None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:17:52 error https://web.archive.org/web/20250123063830id_/https://www.ccsd1.org/district/human_resources/salary_schedules None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:20:39 error https://web.archive.org/web/20201025134459id_/http://cfmtschools.net/contracts-and-salary-schedules/ None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:24:19 error https://web.archive.org/web/20201110215005id_/http://cfmtschools.net/contracts-and-salary-schedules/ None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:28:52 error https://web.archive.org/web/20210104132045id_/http://cfmtschools.net/contracts-and-salary-schedule/ None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:32:46 error https://web.archive.org/web/20210207204940id_/http://cfmtschools.net/contracts-and-salary-schedules-2/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:35:25 error https://web.archive.org/web/20210209220713id_/http://cfmtschools.net/contracts-and-salary-schedule/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:38:08 error https://web.archive.org/web/20210302095337id_/https://cfmtschools.net/contracts-and-salary-schedules-2/ None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:40:43 error https://web.archive.org/web/20210305204058id_/https://cfmtschools.net/contracts-and-salary-schedules-2/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:43:46 error https://web.archive.org/web/20210402015236id_/https://cfmtschools.net/contracts-and-salary-schedules-2/ None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:46:11 progress 400 this run; 400 of 69324
+2026-11-28 18:46:35 error https://web.archive.org/web/20210515235408id_/https://cfmtschools.net/contracts-and-salary-schedules-2/ None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:49:15 error https://web.archive.org/web/20130906094142id_/http://choteauschools.net/negotiations.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-28 18:51:15 == stopping: chunk time limit (rerun to resume)
