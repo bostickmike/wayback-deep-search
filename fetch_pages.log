@@ -271,3 +271,70 @@
 2026-11-29 00:05:55 error https://web.archive.org/web/20240805102121id_/https://www.ekalaka.net/index.php/school-board/employee-compensation-report None <urlopen error [Errno 111] Connection refused>
 2026-11-29 00:09:17 error https://web.archive.org/web/20240911140424id_/https://ekalaka.net/index.php/school-board/collective-bargaining-agreement None <urlopen error [Errno 111] Connection refused>
 2026-11-29 00:11:35 == stopping: chunk time limit (rerun to resume)
+2026-11-29 00:12:07 == run start: queue 69326, done 1324, to do 68002
+2026-11-29 00:14:52 error https://web.archive.org/web/20241203032023id_/http://www.ekalaka.net/index.php/school-board/employee-compensation-report None <urlopen error timed out>
+2026-11-29 00:19:26 error https://web.archive.org/web/20250104181619id_/https://www.ekalaka.net/index.php/school-board/employee-compensation-report None <urlopen error timed out>
+2026-11-29 00:23:42 error https://web.archive.org/web/20250117113054id_/http://ekalaka.net/index.php/school-board/collective-bargaining-agreement None <urlopen error timed out>
+2026-11-29 00:28:03 error https://web.archive.org/web/20250203032602id_/http://www.ekalaka.net/index.php/school-board/employee-compensation-report None <urlopen error timed out>
+2026-11-29 00:32:20 error https://web.archive.org/web/20250203232620id_/https://www.ekalaka.net/index.php/school-board/collective-bargaining-agreement None <urlopen error timed out>
+2026-11-29 00:36:36 error https://web.archive.org/web/20250319062409id_/http://ekalaka.net/index.php/school-board/employee-compensation-report None <urlopen error timed out>
+2026-11-29 00:43:01 error https://web.archive.org/web/20250815154742id_/http://ekalaka.net/index.php/school-board/employee-compensation-report None <urlopen error timed out>
+2026-11-29 00:48:07 error https://web.archive.org/web/20260121103655id_/http://www.ekalaka.net/index.php/school-board/employee-compensation-report None <urlopen error timed out>
+2026-11-29 00:52:50 error https://web.archive.org/web/20260316201159id_/https://www.fcsd38.org/salary-schedules None <urlopen error timed out>
+2026-11-29 00:58:29 error https://web.archive.org/web/20210619121856id_/https://goshen1.org/about_us/committees/salary_relations.php None <urlopen error timed out>
+2026-11-29 01:02:05 progress 100 this run; 1424 of 69326
+2026-11-29 01:04:11 error https://web.archive.org/web/20220630040453id_/http://www.guernseysunrise.org/wp-content/uploads/2021/03/GBC-STAFF-COMPENSATION.pdf None <urlopen error timed out>
+2026-11-29 01:11:25 error https://web.archive.org/web/20201109175621id_/https://helenaschools.org/departments/human-resources/collective-bargaining-agreements-cbas/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 01:16:35 error https://web.archive.org/web/20210402011613id_/https://helenaschools.org/departments/human-resources/collective-bargaining-agreements-cbas/ None <urlopen error timed out>
+2026-11-29 01:20:52 error https://web.archive.org/web/20210612144322id_/https://staff.helenaschools.org/staff_page/dwagenman/ None <urlopen error timed out>
+2026-11-29 01:25:31 error https://web.archive.org/web/20210909044329id_/https://helenaschools.org/departments/human-resources/collective-bargaining-agreements-cbas/ None <urlopen error timed out>
+2026-11-29 01:31:45 error https://web.archive.org/web/20220102075234id_/https://helenaschools.org/departments/human-resources/collective-bargaining-agreements-cbas/ None <urlopen error timed out>
+2026-11-29 01:36:34 error https://web.archive.org/web/20220203005408id_/https://helenaschools.org/events/category/district-schedule/negotiations-meeting/ None <urlopen error timed out>
+2026-11-29 01:42:45 error https://web.archive.org/web/20220302233413id_/https://helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-25-22/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 01:47:47 error https://web.archive.org/web/20220402113654id_/https://helenaschools.org/events/category/board-of-trustees-meeting/negotiations-meeting/ None <urlopen error timed out>
+2026-11-29 01:50:46 progress 200 this run; 1524 of 69326
+2026-11-29 01:55:08 error https://web.archive.org/web/20220503073353id_/https://helenaschools.org/event/hea-hps-negotiation-committee-meeting-03-23-22/ None <urlopen error timed out>
+2026-11-29 01:59:47 error https://web.archive.org/web/20220519213323id_/https://helenaschools.org/event/hea-hps-negotiation-committee-meeting-02-23-2022/ None <urlopen error timed out>
+2026-11-29 02:05:43 error https://web.archive.org/web/20220527053718id_/https://helenaschools.org/staff/wagenman-danielle/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 02:09:59 error https://web.archive.org/web/20220602074138id_/https://helenaschools.org/departments/human-resources/collective-bargaining-agreements-cbas/ None <urlopen error timed out>
+2026-11-29 02:14:22 error https://web.archive.org/web/20220602150117id_/https://helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-04-22/ None <urlopen error timed out>
+2026-11-29 02:20:13 error https://web.archive.org/web/20220704000232id_/https://helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-11-22/ None <urlopen error timed out>
+2026-11-29 02:27:38 error https://web.archive.org/web/20220816163756id_/https://fourgeorgians.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-11-22/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 02:33:48 error https://web.archive.org/web/20220816200435id_/https://accesstosuccess.helenaschools.org/event/hea-hps-negotiation-committee-meeting-03-23-22/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 02:36:14 progress 300 this run; 1624 of 69326
+2026-11-29 02:38:52 error https://web.archive.org/web/20220903225058id_/https://helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-11-22/ None <urlopen error timed out>
+2026-11-29 02:44:13 error https://web.archive.org/web/20221004030449id_/https://chs.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-04-22/ None <urlopen error timed out>
+2026-11-29 02:52:17 error https://web.archive.org/web/20230105081845id_/https://helenaschools.org/event/hea-hps-negotiation-committee-meeting-03-16-22/ None <urlopen error timed out>
+2026-11-29 02:57:45 error https://web.archive.org/web/20230325141635id_/https://helenaschools.org/departments/human-resources/collective-bargaining-agreements-cbas/ None <urlopen error timed out>
+2026-11-29 03:05:21 error https://web.archive.org/web/20230704005917id_/https://helenaschools.org/event/collective-bargaining-meeting-with-teachers-5-22-23/ None <urlopen error timed out>
+2026-11-29 03:07:38 progress 400 this run; 1724 of 69326
+2026-11-29 03:11:06 error https://web.archive.org/web/20230928082817id_/https://helenaschools.org/events/category/board-of-trustees-meeting/negotiations-meeting/ None <urlopen error timed out>
+2026-11-29 03:17:23 error https://web.archive.org/web/20240224233200id_/https://hhs.helenaschools.org/events/category/negotiations-meeting/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 03:22:51 error https://web.archive.org/web/20240412175342id_/https://helenaschools.org/departments/human-resources/collective-bargaining-agreements-cbas/ None <urlopen error timed out>
+2026-11-29 03:27:37 error https://web.archive.org/web/20240424123826id_/https://cra.helenaschools.org/events/category/negotiations-meeting/list/ None <urlopen error timed out>
+2026-11-29 03:34:02 error https://web.archive.org/web/20240617124021id_/https://bryant.helenaschools.org/events/category/negotiations-meeting/week/ None <urlopen error timed out>
+2026-11-29 03:40:33 error https://web.archive.org/web/20240715210559id_/https://cra.helenaschools.org/events/category/negotiations-meeting/list/?posts_per_page=11 None <urlopen error timed out>
+2026-11-29 03:46:01 error https://web.archive.org/web/20240815214512id_/https://cra.helenaschools.org/events/category/negotiations-meeting/list/ None <urlopen error timed out>
+2026-11-29 03:51:12 error https://web.archive.org/web/20241003155946id_/https://bryant.helenaschools.org/events/category/negotiations-meeting/2024-01/ None <urlopen error timed out>
+2026-11-29 03:55:41 error https://web.archive.org/web/20241015004902id_/https://central.helenaschools.org/events/category/negotiations-meeting/month/ None <urlopen error timed out>
+2026-11-29 03:57:47 progress 500 this run; 1824 of 69326
+2026-11-29 04:00:43 error https://web.archive.org/web/20241103042526id_/https://central.helenaschools.org/event/hea-hps-negotiation-committee-meeting-04-06-22/ None <urlopen error timed out>
+2026-11-29 04:05:31 error https://web.archive.org/web/20241110045343id_/https://bryant.helenaschools.org/events/category/negotiations-meeting/list/?tribe-bar-date=2024-01-01 None <urlopen error timed out>
+2026-11-29 04:09:52 error https://web.archive.org/web/20241110060152id_/https://bryant.helenaschools.org/events/category/negotiations-meeting/ None <urlopen error timed out>
+2026-11-29 04:18:25 error https://web.archive.org/web/20241208090011id_/https://helenaschools.org/event/hea-hps-negotiation-committee-meeting-02-23-2022/ None <urlopen error timed out>
+2026-11-29 04:26:32 error https://web.archive.org/web/20250124105311id_/https://adultlearningcenter.helenaschools.org/event/hea-hps-negotiation-committee-meeting-03-16-22/ None <urlopen error timed out>
+2026-11-29 04:31:04 error https://web.archive.org/web/20250207084749id_/https://cra.helenaschools.org/events/category/negotiations-meeting/list/?posts_per_page=12 None <urlopen error timed out>
+2026-11-29 04:33:55 progress 600 this run; 1924 of 69326
+2026-11-29 04:38:18 error https://web.archive.org/web/20250327075035id_/https://central.helenaschools.org/event/hea-hps-negotiations-committee-meeting-02-09-22/ None <urlopen error timed out>
+2026-11-29 04:43:05 error https://web.archive.org/web/20250424035018id_/https://broadwater.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-11-22/ None <urlopen error timed out>
+2026-11-29 04:47:23 error https://web.archive.org/web/20250426024025id_/https://cra.helenaschools.org/events/category/negotiations-meeting/ None <urlopen error timed out>
+2026-11-29 04:51:51 error https://web.archive.org/web/20250516073303id_/https://cra.helenaschools.org/events/category/negotiations-meeting/week/ None <urlopen error timed out>
+2026-11-29 04:57:56 error https://web.archive.org/web/20250521174847id_/https://adultlearningcenter.helenaschools.org/event/hea-hps-negotiations-committee-meeting-02-09-22/ None <urlopen error timed out>
+2026-11-29 05:04:45 error https://web.archive.org/web/20250613125320id_/https://central.helenaschools.org/events/category/negotiations-meeting/list/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 05:09:02 error https://web.archive.org/web/20250613214649id_/https://cra.helenaschools.org/event/hea-hps-negotiation-committee-meeting-04-20-22/ None <urlopen error timed out>
+2026-11-29 05:13:29 error https://web.archive.org/web/20250624100028id_/https://fourgeorgians.helenaschools.org/event/hea-hps-negotiation-committee-meeting-03-23-22/ None <urlopen error timed out>
+2026-11-29 05:19:07 error https://web.archive.org/web/20250624132532id_/https://jefferson.helenaschools.org/events/category/negotiations-meeting/ None <urlopen error timed out>
+2026-11-29 05:21:29 progress 700 this run; 2024 of 69326
+2026-11-29 05:24:40 error https://web.archive.org/web/20250717062951id_/https://bryant.helenaschools.org/events/category/negotiations-meeting/ None <urlopen error timed out>
+2026-11-29 05:31:28 error https://web.archive.org/web/20251014014841id_/https://cra.helenaschools.org/event/hea-hps-negotiations-committee-meeting-02-09-22/ None <urlopen error timed out>
+2026-11-29 05:33:28 == stopping: chunk time limit (rerun to resume)

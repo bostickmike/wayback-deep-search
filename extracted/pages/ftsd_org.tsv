@@ -1,0 +1,4 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+ftsd_org	MT/other	pay	20190701201810	https://www.ftsd.org/site/handlers/filedownload.ashx?moduleinstanceid=311&dataid=4262&FileName=Negotiationas.6.15.15.pdf	application/pdf	A5SMPZUWUPUHI2PA6GH6I54QZANMZUP2	200	5707	0764c7e696a3e87469e0f18fe47790c81accd1fa		270	1	0		
+ftsd_org	MT/other	pay	20190701201829	https://www.ftsd.org/site/handlers/filedownload.ashx?moduleinstanceid=311&dataid=4204&FileName=Negotiations.5.6.15.pdf	application/pdf	R5CAGBJKRESKBDM6XSZKSI5C6T5AF73Z	200	5707	8f4403052a8924a08d9ebcb2a923a2f4fa02ff79		270	1	0		
+ftsd_org	MT/other	pay	20190701202045	https://www.ftsd.org/site/handlers/filedownload.ashx?moduleinstanceid=311&dataid=3673&FileName=Negotiations%20Meetings.pdf	application/pdf	MSVKJMMILD7FSVJZD6Y7KRETC2ZAJGFM	200	64017	64aaa4b18858fe5955391fb1f5449316b20498ac		451	0	0		
