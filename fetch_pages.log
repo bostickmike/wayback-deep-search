@@ -338,3 +338,124 @@
 2026-11-29 05:24:40 error https://web.archive.org/web/20250717062951id_/https://bryant.helenaschools.org/events/category/negotiations-meeting/ None <urlopen error timed out>
 2026-11-29 05:31:28 error https://web.archive.org/web/20251014014841id_/https://cra.helenaschools.org/event/hea-hps-negotiations-committee-meeting-02-09-22/ None <urlopen error timed out>
 2026-11-29 05:33:28 == stopping: chunk time limit (rerun to resume)
+2026-11-29 05:33:57 == run start: queue 69326, done 2052, to do 67274
+2026-11-29 05:34:54 error https://web.archive.org/web/20251111165802id_/https://broadwater.helenaschools.org/event/hea-hps-negotiations-committee-meeting-02-09-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 05:37:50 error https://web.archive.org/web/20251112083852id_/https://bryant.helenaschools.org/events/category/negotiations-meeting/month/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 05:40:34 error https://web.archive.org/web/20251113110717id_/https://cra.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-04-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 05:43:11 error https://web.archive.org/web/20251114180902id_/https://hhs.helenaschools.org/event/hea-hps-negotiation-committee-meeting-03-16-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 05:45:54 error https://web.archive.org/web/20251116190900id_/https://fourgeorgians.helenaschools.org/event/hea-hps-negotiation-committee-meeting-02-23-2022/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 05:48:48 error https://web.archive.org/web/20251207100128id_/https://bryant.helenaschools.org/event/hea-hps-negotiations-committee-meeting-02-09-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 05:51:34 error https://web.archive.org/web/20251208080434id_/https://cra.helenaschools.org/event/hea-hps-negotiation-committee-meeting-03-23-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 05:54:12 error https://web.archive.org/web/20251211023112id_/https://fourgeorgians.helenaschools.org/events/category/negotiations-meeting/list/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 05:56:57 error https://web.archive.org/web/20260113180538id_/https://central.helenaschools.org/events/category/negotiations-meeting/list/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 05:59:40 error https://web.archive.org/web/20260116115345id_/https://broadwater.helenaschools.org/events/category/negotiations-meeting/list/?posts_per_page=11 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:03:20 error https://web.archive.org/web/20260123172740id_/https://fourgeorgians.helenaschools.org/event/hea-hps-negotiation-committee-meeting-04-06-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:06:04 error https://web.archive.org/web/20260211002058id_/https://central.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-25-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:09:11 error https://web.archive.org/web/20260216025715id_/https://bryant.helenaschools.org/events/category/negotiations-meeting/list/?posts_per_page=13 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:11:46 error https://web.archive.org/web/20260310034009id_/https://bryant.helenaschools.org/events/category/negotiations-meeting/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:14:30 error https://web.archive.org/web/20260312185424id_/https://fourgeorgians.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-04-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:17:22 error https://web.archive.org/web/20260314230847id_/https://adultlearningcenter.helenaschools.org/event/hea-hps-negotiations-committee-meeting-02-09-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:19:38 progress 100 this run; 2152 of 69326
+2026-11-29 06:19:56 error https://web.archive.org/web/20260315180521id_/https://cra.helenaschools.org/events/category/negotiations-meeting/list/?posts_per_page=11&eventDisplay= None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:22:30 error https://web.archive.org/web/20260410145545id_/https://accesstosuccess.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-25-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:25:16 error https://web.archive.org/web/20260410161755id_/https://accesstosuccess.helenaschools.org/events/category/negotiations-meeting/list/?posts_per_page=11 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:27:51 error https://web.archive.org/web/20260411073914id_/https://bryant.helenaschools.org/events/category/negotiations-meeting/week/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:30:34 error https://web.archive.org/web/20260411084745id_/https://bryant.helenaschools.org/events/category/negotiations-meeting/list/?posts_per_page=13&eventDispl None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:33:50 error https://web.archive.org/web/20260415125209id_/https://cra.helenaschools.org/event/hea-hps-negotiation-committee-meeting-04-27-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:36:46 error https://web.archive.org/web/20260420022828id_/https://fourgeorgians.helenaschools.org/events/category/negotiations-meeting/list/?posts_per_page=11&eve None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:39:50 error https://web.archive.org/web/20260510111940id_/https://jefferson.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-25-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:42:40 error https://web.archive.org/web/20260513225155id_/https://central.helenaschools.org/event/hea-hps-negotiation-committee-meeting-04-06-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:45:18 error https://web.archive.org/web/20260516203827id_/https://cra.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-25-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:48:04 error https://web.archive.org/web/20260521013424id_/https://accesstosuccess.helenaschools.org/events/category/negotiations-meeting/month/?posts_per_page=3 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:50:51 error https://web.archive.org/web/20260521022439id_/https://accesstosuccess.helenaschools.org/event/hea-hps-negotiation-committee-meeting-04-20-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:53:58 error https://web.archive.org/web/20260607082639id_/https://broadwater.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-04-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:56:33 error https://web.archive.org/web/20260613064839id_/https://rossiter.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-25-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 06:59:07 error https://web.archive.org/web/20260616114217id_/https://central.helenaschools.org/event/hea-hps-negotiation-committee-meeting-02-23-2022/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:01:41 error https://web.archive.org/web/20260616121155id_/https://central.helenaschools.org/events/category/negotiations-meeting/week/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:04:46 error https://web.archive.org/web/20260713060024id_/https://accesstosuccess.helenaschools.org/events/category/negotiations-meeting/week/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:07:36 error https://web.archive.org/web/20260716073948id_/https://helenaschools.org/event/hea-hps-negotiation-committee-meeting-02-23-2022/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:10:25 progress 200 this run; 2252 of 69326
+2026-11-29 07:11:05 error https://web.archive.org/web/20260720190824id_/https://bryant.helenaschools.org/event/hea-hps-negotiation-committee-meeting-03-16-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:13:50 error https://web.archive.org/web/20260810080310id_/https://fourgeorgians.helenaschools.org/event/hea-hps-negotiation-committee-meeting-05-25-22/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:16:27 error https://web.archive.org/web/20120724072613id_/http://www.hotsprings1.org:80/for-staff/salary-schedules None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:20:51 error https://web.archive.org/web/20220803130005id_/https://www.hsd3.org/documents/staff/advanced/resources-and-support-systems/recruitment-and-retention/ce None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:23:25 error https://web.archive.org/web/20220903053943id_/https://www.hsd3.org/documents/staff/advanced/resources-and-support-systems/recruitment-and-retention/cl None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:26:49 error https://web.archive.org/web/20230606163321id_/https://www.hsd3.org/documents/our-district/human-resources/salary-schedules/264048 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:29:24 error https://web.archive.org/web/20230607100840id_/https://www.hsd3.org/documents/staff/advanced/resources-and-support-systems/recruitment-and-retention/ce None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:32:08 error https://web.archive.org/web/20240710233106id_/https://www.hsd3.org/documents/our-district/human-resources/salary-schedules/264048 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:35:03 error https://web.archive.org/web/20241003220016id_/https://www.hsd3.org/documents/staff/advanced/resources-and-support-systems/recruitment-and-retention/ce None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:38:24 error https://web.archive.org/web/20030507185328id_/http://www.is.helena.k12.mt.us:80/hea/NegotiatedAgreement.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:41:05 error https://web.archive.org/web/20030530145209id_/http://www.is.helena.k12.mt.us:80/hea/Negotiatedagree/ARTICLEXVTEACHER.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:43:48 error https://web.archive.org/web/20030530145626id_/http://www.is.helena.k12.mt.us:80/hea/Negotiatedagree/Agreement2.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:46:34 error https://web.archive.org/web/20030530145847id_/http://www.is.helena.k12.mt.us:80/hea/Negotiatedagree/ARTICLEVIIIPayrolldeductions.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:49:08 error https://web.archive.org/web/20030530150056id_/http://www.is.helena.k12.mt.us:80/hea/Negotiatedagree/HELENASALARYSCHEDULE.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:51:42 error https://web.archive.org/web/20040628225354id_/http://www.chs.helena.k12.mt.us:80/faculty/hhillZ/web2002/A-B_Web/A-Group/wagenhome.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:53:53 progress 300 this run; 2352 of 69326
+2026-11-29 07:54:20 error https://web.archive.org/web/20050124202746id_/http://www.helena.k12.mt.us:80/hea/Negotiatedagree/SHORTTERMEXTRADUTY.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:56:59 error https://web.archive.org/web/20060502025759id_/http://www.gfps.k12.mt.us:80/Staff/SalarySchedule.html None <urlopen error [Errno 111] Connection refused>
+2026-11-29 07:59:34 error https://web.archive.org/web/20061009183144id_/http://www.gfps.k12.mt.us/Staff/SalarySchedule.html None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:02:29 error https://web.archive.org/web/20070103050012id_/http://www.darby.k12.mt.us:80/District/Negotiated%20Agreements/Classified%20Contract%20-%202005-07%20wsi None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:05:03 error https://web.archive.org/web/20070709203145id_/http://www.bozeman.k12.mt.us:80/newslink/attachments/Negotiated%20Agreement.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:07:37 error https://web.archive.org/web/20080221054229id_/http://www.gfps.k12.mt.us:80/Staff/SalarySchedule.html None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:10:39 error https://web.archive.org/web/20100924122855id_/http://www.gfps.k12.mt.us:80/Staff/SalarySchedule.html None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:13:36 error https://web.archive.org/web/20120604163246id_/http://www.gfps.k12.mt.us:80/departments/hr/collective-bargaining-agreements None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:16:19 error https://web.archive.org/web/20150116012451id_/http://www.bps.k12.mt.us:80/employment/negotiated-agreements None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:19:14 error https://web.archive.org/web/20160312215100id_/http://www.bps.k12.mt.us:80/employment/negotiated-agreements None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:22:46 error https://web.archive.org/web/20161207124515id_/http://bigsandy.k12.mt.us/cms/lib08/MT01910727/Centricity/Domain/18/Negotiations%20meeting%203%2010.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:25:24 error https://web.archive.org/web/20171110070045id_/http://www.hardin.k12.mt.us:80/crowagencyschool_home.aspx None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:28:15 error https://web.archive.org/web/20190412100937id_/http://alberton.k12.mt.us:80/collective-bargaining-agreement/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:31:01 error https://web.archive.org/web/20190613215240id_/http://alberton.k12.mt.us:80/alberton-school-employee-salary-17-18-sheet1/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:33:46 error https://web.archive.org/web/20190618192026id_/http://alberton.k12.mt.us/alberton-school-employee-salary-17-18-sheet1/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:36:08 progress 400 this run; 2452 of 69326
+2026-11-29 08:36:52 error https://web.archive.org/web/20190711201204id_/http://harlem-hs.k12.mt.us/wp-content/uploads/2016/08/5500c-Payment-of-Wages-Upon-Termination.doc None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:39:38 error https://web.archive.org/web/20190711203958id_/https://www.florence.k12.mt.us/cms/lib/MT15000348/Centricity/Domain/215/Classified%20Salary%20Schedule%2 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:42:22 error https://web.archive.org/web/20190711213009id_/https://www.ehps.k12.mt.us/cms/lib/MT01000580/Centricity/Domain/126/Bd.%20Special%20Mtg%20for%20EHESA%20 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:45:33 error https://web.archive.org/web/20190712191748id_/https://www.harlowton.k12.mt.us/resources/santa-viewer/bundles/_generated/rqwageJcYKj3estnVtY5agXOSbGsFw None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:48:28 error https://web.archive.org/web/20190715012948id_/https://www.harlowton.k12.mt.us/resources/santa-viewer/bundles/_generated/bjOLW5xpgS7FmdDQp_PA-Eo3B8VEEI None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:51:42 error https://web.archive.org/web/20190716224144id_/https://www.harlowton.k12.mt.us/resources/santa-viewer/bundles/_generated/UwagEFRu90Vc24xe1Zw_29ygFVGxGP None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:54:17 error https://web.archive.org/web/20190816074127id_/http://alberton.k12.mt.us:80/alberton-school-employee-salary-17-18-sheet1/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 08:57:11 error https://web.archive.org/web/20190915144143id_/http://alberton.k12.mt.us:80/collective-bargaining-agreement/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:00:11 error https://web.archive.org/web/20200419161539id_/http://alberton.k12.mt.us/alberton-school-employee-salary-17-18-sheet1/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:02:57 error https://web.archive.org/web/20200421003213id_/https://www.jhs.k12.mt.us/downloads/20190508_C-Cmt_AG_Negotiations.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:05:31 error https://web.archive.org/web/20200421060708id_/https://www.jhs.k12.mt.us/downloads/20180410_C-Cmt_AG_Negotiations.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:08:21 error https://web.archive.org/web/20200421100308id_/https://www.jhs.k12.mt.us/downloads/20160329_C-Cmt_AG_Negotiations.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:11:39 error https://web.archive.org/web/20200421182627id_/https://www.jhs.k12.mt.us/downloads/20140528_C-Cmt_AG_Negotiations.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:14:24 error https://web.archive.org/web/20200518081616id_/http://www.hardin.k12.mt.us/crowagencyschool_home.aspx None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:17:00 error https://web.archive.org/web/20200519152334id_/https://www.jhs.k12.mt.us/Downloads/20190518%20C-Cmt%20AG%20Negotiations.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:19:34 error https://web.archive.org/web/20200521114106id_/http://alberton.k12.mt.us/alberton-school-employee-salary-17-18-sheet1/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:21:53 progress 500 this run; 2552 of 69326
+2026-11-29 09:22:19 error https://web.archive.org/web/20200618141115id_/https://www.jhs.k12.mt.us/EventAttachments/20200526%20C-Cmt%20AG%20Negotiations.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:24:56 error https://web.archive.org/web/20200619174900id_/http://alberton.k12.mt.us/alberton-school-employee-salary-17-18-sheet1/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:27:53 error https://web.archive.org/web/20201008070319id_/http://alberton.k12.mt.us/alberton-school-employee-salary-17-18-sheet1/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:30:48 error https://web.archive.org/web/20201109033937id_/http://alberton.k12.mt.us/alberton-school-employee-salary-17-18-sheet1/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:33:46 error https://web.archive.org/web/20210102205833id_/http://alberton.k12.mt.us/alberton-school-employee-salary-17-18-sheet1/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:36:20 error https://web.archive.org/web/20210203093820id_/http://alberton.k12.mt.us/alberton-school-employee-salary-17-18-sheet1/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:39:05 error https://web.archive.org/web/20210307021921id_/https://www.centerville.k12.mt.us/page/master-agreement None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:41:43 error https://web.archive.org/web/20210401230841id_/http://alberton.k12.mt.us/alberton-school-employee-salary-17-18-sheet1/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:44:18 error https://web.archive.org/web/20210413104443id_/http://ekalaka.k12.mt.us/index.php/board/employee-compensation-report None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:48:05 error https://web.archive.org/web/20211026055502id_/http://ekalaka.k12.mt.us/index.php/board/employee-compensation-report None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:50:54 error https://web.archive.org/web/20220602073016id_/https://www.jhs.k12.mt.us/EventAttachments/20220511%20C-Cmt%20AG%20Negotiations.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:53:29 error https://web.archive.org/web/20220803153915id_/https://www.lewistown.k12.mt.us/docs/district/employmentdocuments/2022-23%20certified%20administrator%20 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:56:26 error https://web.archive.org/web/20230527205510id_/https://www.jhs.k12.mt.us/EventAttachments/20230417%20C-Cmt%20AG%20Negotiations%20(1).pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 09:59:01 error https://web.archive.org/web/20230527205536id_/https://www.jhs.k12.mt.us/EventAttachments/20230313%20Negotiations.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:02:09 progress 600 this run; 2652 of 69326
+2026-11-29 10:02:41 error https://web.archive.org/web/20240604142216id_/https://www.centerville.k12.mt.us/documents/employment/master-agreement/-111.2750739 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:06:57 error https://web.archive.org/web/20250302020043id_/https://www.eldergrove.k12.mt.us/about-eg/employment/master-agreement None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:10:26 error https://web.archive.org/web/20260114020507id_/http://ekalaka.k12.mt.us/index.php/school-board/employee-compensation-report None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:13:01 error https://web.archive.org/web/20260122134420id_/https://www.deerpark.k12.mt.us/page/collective-bargaining-agreement None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:15:38 error https://web.archive.org/web/20260512063401id_/https://www.deerpark.k12.mt.us/page/collective-bargaining-agreement None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:18:34 error https://web.archive.org/web/20260814180232id_/https://www.eldergrove.k12.mt.us/about-eg/employment/master-agreement None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:21:34 error https://web.archive.org/web/20010219043631id_/http://www.sheridan.k12.wy.us:80/manual/content-negotiation.html None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:24:20 error https://web.archive.org/web/20020620183617id_/http://www.crb2.k12.wy.us:80/salary.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:27:05 error https://web.archive.org/web/20020823141516id_/http://www.crb2.k12.wy.us:80/salary.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:30:00 error https://web.archive.org/web/20030308161144id_/http://www.crb2.k12.wy.us:80/prinsalary.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:33:05 error https://web.archive.org/web/20030708215431id_/http://www.crooknet.k12.wy.us:80/ccsd%20folder/ccsd/0304salary.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:35:49 error https://web.archive.org/web/20031229155832id_/http://www.crb2.k12.wy.us:80/activitysalary.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:38:24 error https://web.archive.org/web/20040705091006id_/http://www.new-boces.k12.wy.us:80/Human%20Resources/Classified%20Salary%20Schedule.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:41:19 progress 700 this run; 2752 of 69326
+2026-11-29 10:42:01 error https://web.archive.org/web/20050103080155id_/http://www.crb2.k12.wy.us:80/salary_class.htm None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:44:35 error https://web.archive.org/web/20050521064915id_/http://www.park1.k12.wy.us:80/_pdfs/salaries/psychologist.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:47:23 error https://web.archive.org/web/20051029072615id_/http://ncsdweb.ncsd.k12.wy.us:80/hr/Teacher%20Salary%2005-06.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:50:10 error https://web.archive.org/web/20051114105359id_/http://www.ac1.k12.wy.us/Salary%20Schedules/Maintenance%20and%20Operations%20.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:52:45 error https://web.archive.org/web/20051114105801id_/http://www.ac1.k12.wy.us/Salary%20Schedules/Paraprofessional%20Schedule.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 10:54:45 == stopping: chunk time limit (rerun to resume)
