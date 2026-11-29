@@ -1,0 +1,5 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+troutcreekeagles_org	MT/other	pay	20170822072945	http://www.troutcreekeagles.org:80/pdf/salaryschedule.xls	application/vnd.ms-excel	KMTZYRJJKTXC7YY4GNICHICZFUJ65MCP	200	29184	53279c452954ee2fe31c335023a0592d13eeb04f		0	0	0		format not extracted
+troutcreekeagles_org	MT/other	pay	20190711192916	http://www.troutcreekeagles.org/pdf/salaryschedule.xls	application/vnd.ms-excel	76VH6DMXTY5I7WOABHKTSSDM6WBB7L2H	200	33792	ffaa7f0d979e3a8fd9c009d539486cf5821faf47		0	0	0		format not extracted
+troutcreekeagles_org	MT/other	pay	20200518013014	http://www.troutcreekeagles.org/pdf/salaryschedule.xls	application/vnd.ms-excel	QUMOJFZ62VQQ4H6TZPO7XK6MCH42KJCN	200	55808	8518e4973ed5610e1fd3cbddfbabcc11f9a5244d		0	0	0		format not extracted
+troutcreekeagles_org	MT/other	pay	20240710051526	https://www.troutcreekeagles.org/documents/salaryschedule.xls	application/vnd.ms-excel	QUMOJFZ62VQQ4H6TZPO7XK6MCH42KJCN								https://web.archive.org/web/20200518013014id_/http://www.troutcreekeagles.org/pdf/salaryschedule.xls	

@@ -532,3 +532,101 @@
 2026-11-29 16:10:00 error https://web.archive.org/web/20200908042144id_/http://www.lincolncountymt.us/images/departments/clerk_recorder/Resolutions/2020-16_JP_Base_Salary.pdf None <urlopen error timed out>
 2026-11-29 16:14:17 error https://web.archive.org/web/20211024160336id_/http://lincolncountymt.us/images/departments/clerk_recorder/Resolutions/2019/2021-14_Elected_Base_Salari None <urlopen error timed out>
 2026-11-29 16:16:17 == stopping: chunk time limit (rerun to resume)
+2026-11-29 16:16:38 == run start: queue 69326, done 3290, to do 66036
+2026-11-29 16:18:14 error https://web.archive.org/web/20191020223315id_/https://www.loloschools.org/o/lolo-school/page/collective-bargaining-agreements--13 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:20:56 error https://web.archive.org/web/20200517204441id_/https://www.loloschools.org/o/lolo-school/page/collective-bargaining-agreements--13 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:24:27 error https://web.archive.org/web/20230603165647id_/https://www.loloschools.org/documents/board/collective-bargaining-agreements/72188 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:27:42 error https://web.archive.org/web/20161020153340id_/http://www.mcpsmt.org:80/cms/lib03/MT01001940/Centricity/Domain/836/MMCEO%20SALARY%20SCHEDULE%2013-14.pd None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:31:03 error https://web.archive.org/web/20150403210239id_/http://www.mea-mft.org/Articles/mea-mft_works_with_regents_to_prioritize_salaries.aspx None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:35:45 error https://web.archive.org/web/20160413092502id_/http://mea-mft.org/Articles/bill_to_roll_back_state_salaries.aspx None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:38:51 error https://web.archive.org/web/20181015121920id_/http://www.mea-mft.org:80/Articles/state_higher_ed_classified_employees_take_the_bargaining_survey.aspx None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:41:49 error https://web.archive.org/web/20181015123548id_/http://www.mea-mft.org:80/Articles/bill_to_roll_back_state_salaries.aspx None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:45:39 error https://web.archive.org/web/20190606002808id_/http://co.carbon.mt.us/wp-content/uploads/2018/09/18-19-Salary-Budget.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:48:22 error https://web.archive.org/web/20190606053327id_/https://www.ci.billings.mt.us/1128/Workers-Compensation None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:51:04 error https://web.archive.org/web/20190711203726id_/https://www.ci.billings.mt.us/410/Compensation None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:53:47 error https://web.archive.org/web/20190722120428id_/https://ci.billings.mt.us/403/Deferred-Compensation None <urlopen error [Errno 111] Connection refused>
+2026-11-29 16:56:30 error https://web.archive.org/web/20190915082448id_/http://co.carbon.mt.us/wp-content/uploads/2019/08/19-20-RES-Establish-Elected-Official-Salaries.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:02:55 error https://web.archive.org/web/20200522061845id_/https://www.ci.billings.mt.us/410/Compensation-and-Payroll None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 17:05:01 progress 100 this run; 3390 of 69326
+2026-11-29 17:06:25 error https://web.archive.org/web/20201019072438id_/https://ci.billings.mt.us/410/Compensation-and-Payroll None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:10:14 error https://web.archive.org/web/20201212150824id_/https://www.ci.billings.mt.us/2809/Hostage-Negotiators None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:13:17 error https://web.archive.org/web/20210115183854id_/https://ci.billings.mt.us/410/Compensation-and-Payroll None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:19:24 error https://web.archive.org/web/20210803020345id_/https://ci.billings.mt.us/410/Compensation-and-Payroll None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:23:06 error https://web.archive.org/web/20210910011536id_/https://www.ci.billings.mt.us/2809/Hostage-Negotiators None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:27:08 error https://web.archive.org/web/20211021093104id_/https://ci.billings.mt.us/410/Compensation-and-Payroll None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:29:52 error https://web.archive.org/web/20211109173851id_/https://www.ci.billings.mt.us/410/Compensation-and-Payroll None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:32:58 error https://web.archive.org/web/20211111003227id_/https://www.ci.billings.mt.us/2809/Hostage-Negotiators None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:35:45 error https://web.archive.org/web/20211115101349id_/https://ci.billings.mt.us/2809/Hostage-Negotiators None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:38:41 error https://web.archive.org/web/20211209103102id_/https://www.ci.billings.mt.us/410/Compensation-and-Payroll None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:41:20 error https://web.archive.org/web/20211210140701id_/https://www.ci.billings.mt.us/2809/Hostage-Negotiators None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:44:29 error https://web.archive.org/web/20220202105843id_/https://www.ci.billings.mt.us/410/Compensation-and-Payroll None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:48:31 error https://web.archive.org/web/20220502133108id_/https://www.ci.billings.mt.us/410/Compensation-and-Payroll None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:51:15 error https://web.archive.org/web/20220527163841id_/https://ci.billings.mt.us/410/Compensation-and-Payroll None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:54:16 error https://web.archive.org/web/20220630141202id_/https://www.ci.billings.mt.us/2809/Hostage-Negotiators None <urlopen error [Errno 111] Connection refused>
+2026-11-29 17:56:29 progress 200 this run; 3490 of 69326
+2026-11-29 17:57:15 error https://web.archive.org/web/20220802222050id_/https://www.ci.billings.mt.us/410/Compensation-and-Payroll None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:01:05 error https://web.archive.org/web/20240807211952id_/https://www.mtcityschool.net/District/Portal/Salary-matrix None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:03:54 error https://web.archive.org/web/20250104015820id_/https://www.mtcityschool.net/District/Portal/Salary-matrix None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:09:57 error https://web.archive.org/web/20101017003741id_/http://www.natronaschools.org:80/view_department.php?id=105&name=Employee+Compensation+%26+Occupational+ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:12:39 error https://web.archive.org/web/20101218115935id_/http://www.natronaschools.org:80/view_department.php?id=105&name=Employee+Compensation+%26amp;+Occupatio None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:15:20 error https://web.archive.org/web/20110226095629id_/http://www.natronaschools.org:80/view_department.php?id=105&name=Employee+Compensation+%26+Occupational+ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:18:29 error https://web.archive.org/web/20110815215830id_/http://www.natronaschools.org:80/view_department.php?id=100&name=Compensation None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:23:53 error https://web.archive.org/web/20121030170018id_/http://www.natronaschools.org/docs/060812661CERTIFIEDSALARYSCHEDULE2012-13.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:30:01 error https://web.archive.org/web/20140803031926id_/http://www.natronaschools.org:80/view_department.php?id=100&name=Compensation+%2F+Salary+Schedules+%2F+I None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:34:32 error https://web.archive.org/web/20150319030305id_/http://www.natronaschools.org:80/docs/070214621CERTIFIEDSALARYSCHEDULE14-15.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:39:08 progress 300 this run; 3590 of 69326
+2026-11-29 18:41:34 error https://web.archive.org/web/20150919004017id_/http://www.natronaschools.org/view_department.php?id=100&name=Compensation None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:45:00 error https://web.archive.org/web/20160309192924id_/http://natronaschools.org:80/wp-content/uploads/2015/10/CLASSIFIEDSUBSTITUTESALARYSCHEDULE15-16.pdf?e65a None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:47:58 error https://web.archive.org/web/20160804073146id_/http://natronaschools.org:80/wp-content/uploads/2015/10/CO-CURRICULARFLEXIBLESALARYSCHEDULE2015-16.pdf? None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:50:47 error https://web.archive.org/web/20161020013648id_/http://natronaschools.org:80/wp-content/uploads/2016/07/2016-17-CLASSIFIED-NON-EXEMPT-SALARY-SCHEDULE.pd None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:57:01 error https://web.archive.org/web/20210908180756id_/https://www.noxonschools.com/District/1123-Collective-Bargaining-Agreement.html None <urlopen error [Errno 111] Connection refused>
+2026-11-29 18:59:25 error https://web.archive.org/web/20210908180756id_/https://www.noxonschools.com/District/1123-Collective-Bargaining-Agreement.html None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:05:23 error https://web.archive.org/web/20220201200026id_/https://www.noxonschools.com/District/1123-Collective-Bargaining-Agreement.html None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:08:30 error https://web.archive.org/web/20220402035024id_/https://www.noxonschools.com/District/1123-Collective-Bargaining-Agreement.html None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:13:08 error https://web.archive.org/web/20240603095714id_/https://www.noxonschools.com/documents/our-district/collective-bargaining-agreement/-114.0030672 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:15:52 error https://web.archive.org/web/20240903072841id_/https://www.noxonschools.com/documents/our-district/collective-bargaining-agreement/308006 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:19:48 error https://web.archive.org/web/20250104000811id_/https://www.noxonschools.com/documents/our-district/collective-bargaining-agreement/308006 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:22:56 error https://web.archive.org/web/20250203222946id_/https://www.noxonschools.com/documents/our-district/collective-bargaining-agreement/308006 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:27:29 error https://web.archive.org/web/20150523183532id_/http://www.pcsd1.org:80/employment/salary-schedules None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:30:24 progress 400 this run; 3690 of 69326
+2026-11-29 19:30:48 error https://web.archive.org/web/20160824140814id_/http://www.pcsd1.org:80/employment/salary-schedules None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:33:47 error https://web.archive.org/web/20170225160404id_/http://www.pcsd1.org:80/employment/salary-schedules None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:36:48 error https://web.archive.org/web/20200920051623id_/https://www.pcsd1.org/Salary-Schedules None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:40:00 error https://web.archive.org/web/20230311233450id_/https://www.pcsd1.org/accnt_311585/site_311586/Documents/Coaches-Salary-Schedule.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:42:51 error https://web.archive.org/web/20230311233451id_/https://www.pcsd1.org/accnt_311585/site_311586/Documents/Certified-Salary-Schedule.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:46:27 error https://web.archive.org/web/20250613233418id_/https://www.pcsd1.org/page/salary-schedules None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:49:53 error https://web.archive.org/web/20260412124334id_/https://www.pcsd1.org/o/park-county-1/page/salary-schedules None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:52:45 error https://web.archive.org/web/20260719041523id_/https://www.pcsd1.org/page/salary-schedules None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:55:33 error https://web.archive.org/web/20210910003417id_/https://www.plainsschools.net/site/handlers/filedownload.ashx?moduleinstanceid=46&dataid=4204&FileName=c None <urlopen error [Errno 111] Connection refused>
+2026-11-29 19:58:26 error https://web.archive.org/web/20160512080608id_/http://platte1.org/wdistrict/Forms/Professional%20Staff%20Submission%20for%20Movement%20on%20Salary%20Sc None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:04:07 error https://web.archive.org/web/20150317100628id_/http://www.scsd2.com/download/classified-salary-schedule-2014-2015/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:07:50 error https://web.archive.org/web/20160608162115id_/http://www.scsd2.com:80/download/certified-salary-schedule-2014-2015 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:11:42 error https://web.archive.org/web/20190204073058id_/https://scsd2.com/download/classified-salary-schedule-2014-2015/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:14:33 error https://web.archive.org/web/20210119083623id_/https://scsd2.com/usnh-collective-bargaining-agreement None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:17:27 error https://web.archive.org/web/20210825040808id_/https://scsd2.com/download/gcb-professional-staff-contracts-and-compensation-plans/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:19:46 progress 500 this run; 3790 of 69326
+2026-11-29 20:20:10 error https://web.archive.org/web/20220811052527id_/https://scsd2.com/staff/swager-elizabeth-math None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:22:53 error https://web.archive.org/web/20180822220651id_/http://sgchs.com/news/classified-and-certified-negotiations None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:25:56 error https://web.archive.org/web/20131031154129id_/http://sleonline.org/pdf/Salary%20Schedule%202011%202013.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:28:57 error https://web.archive.org/web/20190619150213id_/https://www.sleonline.org/account/Bki0W98oaGWAgetYM1XguuEZHri0BIvpGiCXa0RsdWc.eyJpbnN0YW5jZUlkIjoiYTY5ZW None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:31:50 error https://web.archive.org/web/20220127165752id_/https://www.stevensvilleschools.org/collective-bargaining-agreements/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:34:33 error https://web.archive.org/web/20230201151157id_/https://www.stevensvilleschools.org/collective-bargaining-agreements/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:37:15 error https://web.archive.org/web/20240228215528id_/https://www.stevensvilleschools.org/collective-bargaining-agreements/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:40:16 error https://web.archive.org/web/20240617192450id_/https://www.stevensvilleschools.org/collective-bargaining-agreements/ None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:43:21 error https://web.archive.org/web/20220602010104id_/https://www.stregisschool.org/documents/master-agreement/171722 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:46:17 error https://web.archive.org/web/20221002042433id_/https://www.stregisschool.org/documents/master-agreement/171722 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:49:11 error https://web.archive.org/web/20230602230858id_/https://www.stregisschool.org/documents/master-agreement/171722 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:52:08 error https://web.archive.org/web/20240509014539id_/https://www.stregisschool.org/documents/master-agreement/171722 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:55:24 error https://web.archive.org/web/20240703085835id_/https://www.stregisschool.org/documents/master-agreement/171722 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 20:59:31 error https://web.archive.org/web/20250103115603id_/https://www.stregisschool.org/documents/master-agreement/171722 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 21:06:21 error https://web.archive.org/web/20160416203722id_/http://www.sublette9.org:80/employment/salary-information None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 21:09:49 error https://web.archive.org/web/20030126182220id_/http://www.tcsd.org:80/compensation_package.asp None <urlopen error [Errno 111] Connection refused>
+2026-11-29 21:12:30 error https://web.archive.org/web/20030402015714id_/http://tcsd.org:80/compensation_package.asp None <urlopen error [Errno 111] Connection refused>
+2026-11-29 21:15:11 error https://web.archive.org/web/20031113192837id_/http://www.tcsd.org:80/sub_salary_schedules.asp None <urlopen error [Errno 111] Connection refused>
+2026-11-29 21:18:28 error https://web.archive.org/web/20060822124154id_/http://www.tcsd.org:80/PDF/district_fy2007_compensation.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 21:20:52 progress 600 this run; 3890 of 69326
+2026-11-29 21:21:16 error https://web.archive.org/web/20070101142356id_/http://www.tcsd.org:80/district_substitute_salary_schedule.asp None <urlopen error [Errno 111] Connection refused>
+2026-11-29 21:24:32 error https://web.archive.org/web/20191119032815id_/https://www.thompsonfalls.net/cms/lib/MT15000216/Centricity/Domain/17/Salary%20Schedule%2020190624.pdf None <urlopen error [Errno 111] Connection refused>
+2026-11-29 21:27:17 error https://web.archive.org/web/20240112212835id_/https://www.thompsonfalls.net/cms/lib/MT15000216/Centricity/Domain/16/Classified%20negotiation%20Day%203 None <urlopen error [Errno 111] Connection refused>
+2026-11-29 21:32:42 error https://web.archive.org/web/20240113041921id_/https://www.thompsonfalls.net/cms/lib/MT15000216/Centricity/Domain/16/Negotiations%20Classified%20meetin None <urlopen error [Errno 111] Connection refused>
+2026-11-29 21:36:50 == stopping: chunk time limit (rerun to resume)

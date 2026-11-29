@@ -1,0 +1,10 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+park6_org	WY	pay	20050417010955	http://www.park6.org:80/adminsalary.htm	text/html	CAF2NV4QNZXXXBGEZGBD3AC6F5QTDJMA	200	16940	100ba6d7906e6f7b84c4c9823d805e2f6131a580		2025	5	19		
+park6_org	WY	pay	20060725053323	http://www.park6.org:80/adminsalary.pdf	application/pdf	FV67E6C55M62MUAKKOTTVJIVD7CVTSBI	200	54209	2d7df2785deb3da6500a53a73aa5151fc559c828		4998	6	21		
+park6_org	WY	pay	20060725053341	http://www.park6.org:80/teachersalary.pdf	application/pdf	7RFBLVRVDZDDUMHUTQLE4HCLIESPQ26U	200	1963991	fc4a15d6351e463a30f49c164e1c4b4124f86bd4		1	0	0		
+park6_org	WY	pay	20060726080045	http://www.park6.org:80/coachingsalary.pdf	application/pdf	M7OHA67IJBHYV3XJKKIAFONSO72MEMQ3	200	27590	67dc707be8484f8aeee9529002b9b277f4c2321b		3631	15	1		
+park6_org	WY	pay	20060726080116	http://www.park6.org:80/supportsalary.pdf	application/pdf	BZ5T3S4RL26Z25KZSCLFPYLBTPYI63RM	200	2145108	0e7b3dcb915ebd9d7559909657e1619bf08f6e2c		1	0	0		
+park6_org	WY	pay	20070729141648	http://www.park6.org/teachersalary.pdf	application/pdf	T6YRWWW4G3JIH5W3K3NCLHQTIUMYJ3XZ	200	30553	9fb11b5adc36d283f6db56da259e13451984eef9		4039	2	21		
+park6_org	WY	pay	20070729142641	http://www.park6.org/supportsalary.pdf	application/pdf	7U2X6V4HM2MFOZMZBQ5TJTSH7YVDZW4P	200	35728	fd357f578766985765990c3b34ce47fe2a3cdb8f		6804	3	30		
+park6_org	WY	pay	20080823214413	http://www.park6.org:80/Park_6/Employment_Salaries.html	text/html	RYLHNBY7SVHILO64Q2FUIWIDXM6VYS27	200	19340	8e1676871f954e85bbdc868b445903bb3d5c4b5f	Employment Salaries	414	7	0		
+park6_org	WY	pay	20080923130023	http://www.park6.org:80/Park_6/Employment_Salaries.html	text/html	NECDSTYTSA4OHM7WQFL6LZTBSI23ICIF	200	19340	6904394f139038e3b3f68157e5e6619235b40905	Employment Salaries	414	7	0		
