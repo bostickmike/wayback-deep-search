@@ -459,3 +459,76 @@
 2026-11-29 10:50:10 error https://web.archive.org/web/20051114105359id_/http://www.ac1.k12.wy.us/Salary%20Schedules/Maintenance%20and%20Operations%20.pdf None <urlopen error [Errno 111] Connection refused>
 2026-11-29 10:52:45 error https://web.archive.org/web/20051114105801id_/http://www.ac1.k12.wy.us/Salary%20Schedules/Paraprofessional%20Schedule.pdf None <urlopen error [Errno 111] Connection refused>
 2026-11-29 10:54:45 == stopping: chunk time limit (rerun to resume)
+2026-11-29 10:55:07 == run start: queue 69326, done 2772, to do 66554
+2026-11-29 10:59:14 error https://web.archive.org/web/20051222102816id_/http://ncsdweb.ncsd.k12.wy.us:80/hr/Classified%20Salary%2005-06.pdf None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 11:03:31 error https://web.archive.org/web/20060207000717id_/http://www.crb2.k12.wy.us:80/salary_cert.htm None <urlopen error timed out>
+2026-11-29 11:07:59 error https://web.archive.org/web/20060430050834id_/http://www.hotsprings.k12.wy.us:80/district/salary.html None <urlopen error timed out>
+2026-11-29 11:12:43 error https://web.archive.org/web/20060919131731id_/http://www.crb2.k12.wy.us:80/salary_class.htm None <urlopen error timed out>
+2026-11-29 11:17:23 error https://web.archive.org/web/20061005071801id_/http://www.bgh2.k12.wy.us/district/personnel/Admin%20Supervisor%20Salary%20Schedules%2006-07.pdf None <urlopen error timed out>
+2026-11-29 11:22:35 error https://web.archive.org/web/20070208081024id_/http://www.crb2.k12.wy.us:80/salary_cert.htm None <urlopen error timed out>
+2026-11-29 11:27:15 error https://web.archive.org/web/20070804100453id_/http://www.hotsprings.k12.wy.us:80/district/salary.html None <urlopen error timed out>
+2026-11-29 11:31:31 error https://web.archive.org/web/20080914041313id_/http://www.park1.k12.wy.us:80/Salary%20Schedules.htm None <urlopen error timed out>
+2026-11-29 11:35:48 error https://web.archive.org/web/20100511023444id_/http://www.hotsprings.k12.wy.us:80/pages/uploaded_files/Classified%20Salary%20Schedule%2010-11%20for%20s None <urlopen error timed out>
+2026-11-29 11:40:27 error https://web.archive.org/web/20110210103443id_/http://www.hotsprings.k12.wy.us:80/pages/uploaded_files/Admin%20Salary%20Sched%2010-11%20for%20staff.xls None <urlopen error timed out>
+2026-11-29 11:44:50 error https://web.archive.org/web/20120617024710id_/http://www.hotsprings.k12.wy.us:80/vnews/display.v/SEC/For%20Staff%7CSalary%20Schedules None <urlopen error timed out>
+2026-11-29 11:51:53 error https://web.archive.org/web/20130811032903id_/http://www.fremont14.k12.wy.us:80/Upload/DistrictDocs/Salary_Schedules/2013_2014School_Psychologist___Sp None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 11:56:36 error https://web.archive.org/web/20130903155714id_/http://www.fremont14.k12.wy.us:80/Upload/DistrictDocs/Salary_Schedules/2013_2014_Secretaries_Salary_Sche None <urlopen error timed out>
+2026-11-29 12:01:28 error https://web.archive.org/web/20131020213008id_/http://www.lusk.k12.wy.us:80/NCSD/Staff/12-13%20Classified%20Salary%20Schedule.pdf None <urlopen error timed out>
+2026-11-29 12:03:39 progress 100 this run; 2872 of 69326
+2026-11-29 12:07:31 error https://web.archive.org/web/20140906185507id_/http://www.fremont14.k12.wy.us:80/SalarySchedules.aspx None <urlopen error timed out>
+2026-11-29 12:11:48 error https://web.archive.org/web/20141024085050id_/http://www.park16.k12.wy.us:80/administration/business_office/salary_schedules None <urlopen error timed out>
+2026-11-29 12:16:16 error https://web.archive.org/web/20150222201702id_/http://www.park16.k12.wy.us:80/District/business_office/salary_schedules None <urlopen error timed out>
+2026-11-29 12:20:45 error https://web.archive.org/web/20150706184557id_/http://www.fremont14.k12.wy.us:80/SalarySchedules.aspx None <urlopen error timed out>
+2026-11-29 12:25:08 error https://web.archive.org/web/20160320064855id_/http://www.fremont14.k12.wy.us:80/SalarySchedules.aspx None <urlopen error timed out>
+2026-11-29 12:29:32 error https://web.archive.org/web/20160604014845id_/http://www.fremont14.k12.wy.us:80/SalarySchedules.aspx None <urlopen error timed out>
+2026-11-29 12:34:30 error https://web.archive.org/web/20160804003429id_/http://www.sheridan.k12.wy.us:80/userfiles/3/my%20files/district/2015-2016/gcba-e2%20certified%20salary% None <urlopen error timed out>
+2026-11-29 12:38:57 error https://web.archive.org/web/20161219104755id_/http://www.fremont14.k12.wy.us:80/SalarySchedules.aspx None <urlopen error timed out>
+2026-11-29 12:43:37 error https://web.archive.org/web/20180913045041id_/http://www.fremont14.k12.wy.us:80/SalarySchedules.aspx None <urlopen error timed out>
+2026-11-29 12:48:05 error https://web.archive.org/web/20210922213533id_/https://www.ccsd.k12.wy.us/cms/lib/WY02216360/Centricity/Domain/37/Non%20Exempt%20Salaried%202021-2022.p None <urlopen error timed out>
+2026-11-29 12:52:54 error https://web.archive.org/web/20240614220121id_/https://www.ccsd.k12.wy.us/cms/lib/WY02216360/Centricity/Domain/192/Admin%20Salary%20Schedule%202024-202 None <urlopen error timed out>
+2026-11-29 12:57:24 error https://web.archive.org/web/20250103225107id_/https://www.ccsd.k12.wy.us/staff/safety/workers-compensation? None <urlopen error timed out>
+2026-11-29 13:01:47 error https://web.archive.org/web/20250425083737id_/https://www.ccsd.k12.wy.us/departments/human-resources/compensation-salary-schedules None <urlopen error timed out>
+2026-11-29 13:06:04 error https://web.archive.org/web/20251013160315id_/https://employment.ccsd.k12.wy.us/salary None <urlopen error timed out>
+2026-11-29 13:10:37 error https://web.archive.org/web/20260713035919id_/https://employment.ccsd.k12.wy.us/salary None <urlopen error timed out>
+2026-11-29 13:14:57 error https://web.archive.org/web/20240207203922id_/https://www.lambertschool.net/site/handlers/filedownload.ashx?moduleinstanceid=309&dataid=415&FileName=N None <urlopen error timed out>
+2026-11-29 13:20:02 error https://web.archive.org/web/20150628170752id_/http://www.landerschools.org:80/BusinessOffice/salary-schedules/ None <urlopen error timed out>
+2026-11-29 13:22:30 progress 200 this run; 2972 of 69326
+2026-11-29 13:25:26 error https://web.archive.org/web/20160617024106id_/http://www.landerschools.org:80/BusinessOffice/salary-schedules/ None <urlopen error timed out>
+2026-11-29 13:29:46 error https://web.archive.org/web/20160823014959id_/http://www.landerschools.org:80/businessoffice/salary-schedules/ None <urlopen error timed out>
+2026-11-29 13:34:17 error https://web.archive.org/web/20160917080527id_/http://www.landerschools.org:80/BusinessOffice/salary-schedules/ None <urlopen error timed out>
+2026-11-29 13:38:42 error https://web.archive.org/web/20160928163148id_/http://www.landerschools.org:80/wp-content/Business/SalarySchedules/2013-2014_ClinicalOther.pdf None <urlopen error timed out>
+2026-11-29 13:43:05 error https://web.archive.org/web/20160928170051id_/http://www.landerschools.org:80/wp-content/Business/SalarySchedules/2012-2013_Classified.pdf None <urlopen error timed out>
+2026-11-29 13:47:45 error https://web.archive.org/web/20160928170345id_/http://www.landerschools.org:80/wp-content/Business/SalarySchedules/2012-2013_ExtraDuty.pdf None <urlopen error timed out>
+2026-11-29 13:52:05 error https://web.archive.org/web/20160928170414id_/http://www.landerschools.org:80/wp-content/Business/SalarySchedules/2014-2015_SalarySchedule_ExtraDutyLV None <urlopen error timed out>
+2026-11-29 13:57:17 error https://web.archive.org/web/20170420165518id_/http://www.landerschools.org:80/BusinessOffice/salary-schedules/ None <urlopen error timed out>
+2026-11-29 14:01:40 error https://web.archive.org/web/20170824222921id_/http://www.landerschools.org:80/BusinessOffice/salary-schedules/ None <urlopen error timed out>
+2026-11-29 14:06:09 error https://web.archive.org/web/20171227191900id_/http://www.landerschools.org:80/businessoffice/salary-schedules/ None <urlopen error timed out>
+2026-11-29 14:10:39 error https://web.archive.org/web/20180429044301id_/http://www.landerschools.org:80/businessoffice/salary-schedules/ None <urlopen error timed out>
+2026-11-29 14:15:34 error https://web.archive.org/web/20181213145426id_/http://www.landerschools.org:80/businessoffice/salary-schedules/ None <urlopen error timed out>
+2026-11-29 14:20:37 error https://web.archive.org/web/20220614201818id_/https://www.landerschools.org/accnt_471857/site_471858/Documents/2021-Classified-Salary-Schedule.pdf None <urlopen error timed out>
+2026-11-29 14:25:09 error https://web.archive.org/web/20220614201907id_/https://www.landerschools.org/accnt_471857/site_471858/Documents/Salary-Schedule-Administrative.pdf None <urlopen error timed out>
+2026-11-29 14:29:27 error https://web.archive.org/web/20220614201958id_/https://www.landerschools.org/accnt_471857/site_471858/Documents/Additional-Compensation.pdf None <urlopen error timed out>
+2026-11-29 14:34:08 error https://web.archive.org/web/20130217031201id_/http://laramie1.org/modules/groups/homepagefiles/cms/120925/File/Human%20Resources/salary%20nutrition%20 None <urlopen error timed out>
+2026-11-29 14:38:35 error https://web.archive.org/web/20130918042659id_/http://laramie1.org/modules/groups/homepagefiles/cms/120925/File/Human%20Resources/salary%20differential None <urlopen error timed out>
+2026-11-29 14:40:53 progress 300 this run; 3072 of 69326
+2026-11-29 14:45:43 error https://web.archive.org/web/20160508195637id_/http://www.laramie1.org:80/modules/groups/homepagefiles/cms/120925/File/Human%20Resources/salary%20tss%2 None <urlopen error timed out>
+2026-11-29 14:50:46 error https://web.archive.org/web/20130319091529id_/http://laramie2.org:80/modules/groups/homepagefiles/cms/358136/File/Employment/2012-2013%20EXTRA%20DUTY% None <urlopen error timed out>
+2026-11-29 14:55:16 error https://web.archive.org/web/20151006092003id_/http://www.laramie2.org/docs//district/salary%20schedules/2015-2016/2015-16%20classified%20salary%203.pd None <urlopen error timed out>
+2026-11-29 15:00:52 error https://web.archive.org/web/20210418230746id_/https://www.laramie2.org/docs/docs/district/salary%20schedules/2020-2021/lcsd2_specialist_salary%20sched None <urlopen error timed out>
+2026-11-29 15:05:33 error https://web.archive.org/web/20221128183050id_/https://www.laramie2.org/userfiles/389/my%20files/extra%20duty%20salary%20schedule.pdf?id=8535 None <urlopen error timed out>
+2026-11-29 15:08:02 progress 400 this run; 3172 of 69326
+2026-11-29 15:12:26 error https://web.archive.org/web/20170627114529id_/http://www.lcsd2.org/UserFiles/Servers/Server_949481/File/Documents/1718/2017-2018%20Salary%20Schedule%2 None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 15:16:44 error https://web.archive.org/web/20171210053918id_/http://lcsd2.org:80/extra-curricular-salary-schedules/ None <urlopen error timed out>
+2026-11-29 15:21:01 error https://web.archive.org/web/20180201101748id_/http://lcsd2.org:80/extra-curricular-salary-schedules/ None <urlopen error timed out>
+2026-11-29 15:26:01 error https://web.archive.org/web/20180610052048id_/http://lcsd2.org:80/certified-salary-schedules/ None <urlopen error timed out>
+2026-11-29 15:32:19 error https://web.archive.org/web/20180806035151id_/http://lcsd2.org:80/administration-salary-schedules/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-11-29 15:36:50 error https://web.archive.org/web/20180822165829id_/http://lcsd2.org:80/extra-curricular-salary-schedules/ None <urlopen error timed out>
+2026-11-29 15:44:24 error https://web.archive.org/web/20191025124552id_/http://lcsd2.org:80/employees/salary-schedules/ None <urlopen error timed out>
+2026-11-29 15:48:53 error https://web.archive.org/web/20201204074614id_/https://lcsd2.org/salary-schedules/ None <urlopen error timed out>
+2026-11-29 15:53:17 error https://web.archive.org/web/20210728004239id_/https://lcsd2.org/salary-schedules/ None <urlopen error timed out>
+2026-11-29 15:58:47 error https://web.archive.org/web/20240615233236id_/https://lcsd2.org/wordpress/wp-content/uploads/2024/05/2024-2025-Professional-Salary-Schedules-1.pdf None <urlopen error timed out>
+2026-11-29 16:03:33 error https://web.archive.org/web/20250504061854id_/https://lcsd2.org/wordpress/wp-content/uploads/2025/04/FINAL-2025-2026-Support-Staff-Salary-Schedules.pd None <urlopen error timed out>
+2026-11-29 16:06:12 progress 500 this run; 3272 of 69326
+2026-11-29 16:10:00 error https://web.archive.org/web/20200908042144id_/http://www.lincolncountymt.us/images/departments/clerk_recorder/Resolutions/2020-16_JP_Base_Salary.pdf None <urlopen error timed out>
+2026-11-29 16:14:17 error https://web.archive.org/web/20211024160336id_/http://lincolncountymt.us/images/departments/clerk_recorder/Resolutions/2019/2021-14_Elected_Base_Salari None <urlopen error timed out>
+2026-11-29 16:16:17 == stopping: chunk time limit (rerun to resume)
