@@ -1,0 +1,4 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+board:sheridancounty_tedk12_com	WY	posting_page	20240608070915	https://sheridancounty.tedk12.com/hire/ViewJob.aspx	text/html		200	77293	755a114a74bb587b860b2ae016a5043d94459fa6	View Job	661	7	0		
+board:sheridancounty_tedk12_com	WY	posting_page	20240609051527	https://sheridancounty.tedk12.com/hire/ViewJob.aspx	text/html		200	77293	f8487c87314963e4f2d6d34697fcc50055de393f	View Job	661	7	0		
+board:sheridancounty_tedk12_com	WY	posting_page	20240609203540	https://sheridancounty.tedk12.com/hire/ViewJob_Description.aspx	text/html		200	54549	5576f9071f34d2bfbe0223ef6deaeebe405ad765		0	0	0		

@@ -1,0 +1,3 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+applitrack:billings		applitrack_list	20110629175315	http://www.applitrack.com:80/billings/onlineapp/jobpostings/Output.asp	text/html	U3IIB74V7LRP3S5UM3EZWEKQLP4NWPDV	200	20739	a6d080ff95fae2fdcbb466c99b11505bf8db3c75		13919	16	0		
+applitrack:billings		applitrack_list	20111020122118	http://www.applitrack.com:80/billings/onlineapp/jobpostings/Output.asp	text/html	LSLUHV2XVGJMFPERQWS5MJCDWPGA5B3J	200	20730	5c9743d757a992c2bc9185a5d62443b3cc0e8769		13921	17	0		

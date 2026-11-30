@@ -1,0 +1,3 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+applitrack:fairview		applitrack_list	20150224223058	http://www.applitrack.com:80/fairview/onlineapp/jobpostings/Output.asp	text/javascript	3MZGBCSHKV5QBTKWLFDILAHMMNW57VPL	200	30281	db32608a47557b00cd5659468580ec636ddfd5eb		0	0	0		format not extracted
+applitrack:fairview		applitrack_list	20160418182500	http://www.applitrack.com:80/fairview/onlineapp/jobpostings/Output.asp	text/javascript	HRA2ZTOADR4XH2FQO3IDC2HN7C5SY2IF	200	37785	3c41accdc01c7973e8b076d03168edf8bb2c6905		0	0	0		format not extracted

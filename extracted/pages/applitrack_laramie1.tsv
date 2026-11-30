@@ -1,0 +1,4 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+applitrack:laramie1		applitrack_list	20210717054817	https://www.applitrack.com/laramie1/onlineapp/jobpostings/Output.asp?all=1	text/javascript	NVTX6QMVDRCQYZLWF6GJ47THWTXXCKJ2	200	6745793	6d677f41951c450c65762f8c9e7e67b4ef71293a		0	0	0		format not extracted
+applitrack:laramie1		applitrack_list	20220326032800	https://www.applitrack.com/laramie1/onlineapp/jobpostings/Output.asp?all=1	text/javascript	RDVBM3UZ3EBIIQZMGW6HJJ3AV6DRDZSO	200	5076980	88ea166e99d90284432c35bc74a760af8711e64e		0	0	0		format not extracted
+applitrack:laramie1		applitrack_list	20231107003219	https://www.applitrack.com/laramie1/onlineapp/jobpostings/Output.asp?Category=Classified+Job+Postings&	text/javascript	KZYSFWNOK5D3H2BC3AMHIVFJAXVS6PYE	200	36131	567122d9ae5747b3e822d8187454a905eb2f3f04		0	0	0		format not extracted

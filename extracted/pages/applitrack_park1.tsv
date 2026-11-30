@@ -1,0 +1,3 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+applitrack:park1		applitrack_list	20150217224014	http://www.applitrack.com:80/park1/onlineapp/JobPostings/Output.asp	text/javascript	VFVV6CEILNG5OFDR7ZOREQQ3BOVN24DI	200	24479	a96b5f08885b4dd71471fe5d12421b0baadd7068		0	0	0		format not extracted
+applitrack:park1		applitrack_list	20221207120115	https://www.applitrack.com/park1/onlineapp/jobpostings/Output.asp?all=1&	text/javascript	N7PN47JL5CQQOPTZMP2PHPZUD5UVQ6KY	200	59618	6fdede7d2be8a1073e7963f4f3bf341f69587958		0	0	0		format not extracted

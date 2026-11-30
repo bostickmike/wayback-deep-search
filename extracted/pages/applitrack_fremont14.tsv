@@ -1,0 +1,4 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+applitrack:fremont14		applitrack_list	20250529165616	https://www.applitrack.com/fremont14/onlineapp/jobpostings/Output.asp?Category=Student+Support+Services&	text/javascript	ZR3IZUVQUTS75ADREFG5MMV6UUQNSM5O	200	27363	cc768cd2b0a4e5fe8071214dd632bea520d933ae		0	0	0		format not extracted
+applitrack:fremont14		applitrack_list	20250529220239	https://www.applitrack.com/fremont14/onlineapp/jobpostings/Output.asp?Category=Support+Staff&	text/javascript	XOL6EK6LBLQWA2AIYN52Z6GW6JEQMVB3	200	40276	bb97e22bcb0ae1606808c37bacf8d6f24906543b		0	0	0		format not extracted
+applitrack:fremont14		applitrack_list	20250529220248	https://www.applitrack.com/fremont14/onlineapp/jobpostings/Output.asp?all=1&	text/javascript	YTEFBXZ22OWMKNHHQ72C6JB6F7QLU4X4	200	173956	c4c850df3ad3acc534e787f42f243e2fe0ba72fc		0	0	0		format not extracted

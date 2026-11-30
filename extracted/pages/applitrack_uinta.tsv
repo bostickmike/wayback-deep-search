@@ -1,0 +1,5 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+applitrack:uinta		applitrack_list	20080627021616	http://www.applitrack.com:80/uinta/onlineapp/jobpostings/Output.asp	text/html	EIFXG2MWM2MYP3PTYWPV4GVEIC2T77NW	200	8935	220b736996669987edf3c59f5e1aa440b53ffdb6		6286	7	0		
+applitrack:uinta		applitrack_list	20081027222841	http://www.applitrack.com:80/uinta/onlineapp/jobpostings/Output.asp	text/html	WYAOHGQNLDEWU3QXQYWPFO3ZWPHFPWX7	200	18080	b600e39a0d58c96a6e17862cf2bb79b3ce57daff		12787	6	0		
+applitrack:uinta		applitrack_list	20150319040819	http://www.applitrack.com:80/uinta/onlineapp/jobpostings/Output.asp	text/javascript	766MRCVZFKK3ZZRS6UZCUIRYUQDMG4JR	200	27092	ffbcc88ab92a95bce632f5322a2238a406c37131		0	0	0		format not extracted
+applitrack:uinta		applitrack_list	20150519000212	http://www.applitrack.com:80/uinta/onlineapp/jobpostings/Output.asp	text/javascript	U76JJQMIFVFRIDLNZI77E6MHNNFQ222B	200	24710	a7fc94c1882d4b140d6dca3ff279876b4b0d6b41		0	0	0		format not extracted
