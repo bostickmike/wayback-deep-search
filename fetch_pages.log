@@ -1086,3 +1086,120 @@
 2026-12-01 00:21:33 error https://web.archive.org/web/20220901234747id_/https://www.arleeschools.org/page/employment-opportunities None <urlopen error timed out>
 2026-12-01 00:26:05 error https://web.archive.org/web/20221002131127id_/https://www.arleeschools.org/documents/departments/district-office/employment-opportunities/162135 None <urlopen error timed out>
 2026-12-01 00:28:05 == stopping: chunk time limit (rerun to resume)
+2026-12-01 00:28:29 == run start: queue 69326, done 6590, to do 62736
+2026-12-01 00:29:15 error https://web.archive.org/web/20221128092306id_/https://www.arleeschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 00:31:49 error https://web.archive.org/web/20221204004532id_/https://www.arleeschools.org/documents/departments/district-office/employment-opportunities/162135 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 00:34:58 error https://web.archive.org/web/20230604224203id_/https://www.arleeschools.org/documents/departments/district-office/employment-opportunities/162135 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 00:38:28 error https://web.archive.org/web/20240221231025id_/https://www.arleeschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 00:42:05 error https://web.archive.org/web/20240803134843id_/https://www.arleeschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 00:44:59 error https://web.archive.org/web/20240903194432id_/https://www.arleeschools.org/documents/employment/293960 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 00:47:44 error https://web.archive.org/web/20241003150915id_/https://www.arleeschools.org/documents/departments/district-office/employment-opportunities/162135 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 00:50:32 error https://web.archive.org/web/20241203073500id_/https://www.arleeschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 00:53:21 error https://web.archive.org/web/20250203003910id_/https://www.arleeschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 00:56:07 error https://web.archive.org/web/20250624044659id_/https://www.arleeschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 00:58:47 error https://web.archive.org/web/20260606233529id_/https://www.arleeschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:01:36 error https://web.archive.org/web/20240810010930id_/https://www.arrowheadk8.com/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:04:13 error https://web.archive.org/web/20250520231130id_/https://www.arrowheadk8.com/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:06:47 error https://web.archive.org/web/20160608030019id_/http://www.augustaschool.org:80/employment-applications.html None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:09:59 error https://web.archive.org/web/20250324000644id_/https://www.augustaschool.org/required-postings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:12:52 error https://web.archive.org/web/20250707195700id_/https://www.augustaschool.org/required-postings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:15:41 progress 100 this run; 6690 of 69326
+2026-12-01 01:16:27 error https://web.archive.org/web/20240904121707id_/https://www.bainvilleschool.com/documents/employment/285513 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:19:10 error https://web.archive.org/web/20241103111828id_/https://www.bainvilleschool.com/documents/employment/285513 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:22:43 error https://web.archive.org/web/20250203103323id_/https://www.bainvilleschool.com/documents/our-district/job-openings/285522 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:25:31 error https://web.archive.org/web/20180118124656id_/http://www.bchsmt.com:80/position-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:29:30 error https://web.archive.org/web/20191117104322id_/https://www.bchsmt.com/o/bchs/page/position-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:32:37 error https://web.archive.org/web/20210102082007id_/https://www.bchsmt.com/o/bchs/page/position-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:35:17 error https://web.archive.org/web/20210511130825id_/https://www.bchsmt.com/page/position-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:38:39 error https://web.archive.org/web/20211008203559id_/https://www.bchsmt.com/page/position-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:41:12 error https://web.archive.org/web/20211108232814id_/https://www.bchsmt.com/page/safe-school-re-opening None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:43:45 error https://web.archive.org/web/20211209031631id_/https://www.bchsmt.com/page/safe-school-re-opening None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:46:19 error https://web.archive.org/web/20220201220330id_/https://www.bchsmt.com/page/safe-school-re-opening None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:48:52 error https://web.archive.org/web/20220301230334id_/https://www.bchsmt.com/page/safe-school-re-opening None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:51:27 error https://web.archive.org/web/20220501194347id_/https://www.bchsmt.com/page/position-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:55:18 progress 200 this run; 6790 of 69326
+2026-12-01 01:55:52 error https://web.archive.org/web/20221003002132id_/https://www.bchsmt.com/documents/position-announcements/274673 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 01:58:26 error https://web.archive.org/web/20221103042824id_/https://www.bchsmt.com/documents/position-announcements/274673 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:01:42 error https://web.archive.org/web/20230204152007id_/https://www.bchsmt.com/page/safe-school-re-opening None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:04:32 error https://web.archive.org/web/20230603173457id_/https://www.bchsmt.com/page/position-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:07:31 error https://web.archive.org/web/20231209113258id_/https://www.bchsmt.com/page/safe-school-re-opening None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:10:43 error https://web.archive.org/web/20240703165607id_/https://www.bchsmt.com/page/position-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:13:17 error https://web.archive.org/web/20240803112944id_/https://www.bchsmt.com/page/position-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:17:04 error https://web.archive.org/web/20241103121159id_/https://www.bchsmt.com/documents/position-announcements/274673 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:19:54 error https://web.archive.org/web/20241104032309id_/https://www.bchsmt.com/documents/position-announcements/11/3/2024 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:22:42 error https://web.archive.org/web/20241204234539id_/https://www.bchsmt.com/documents/position-announcements/12/3/2024 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:25:55 error https://web.archive.org/web/20250323023530id_/https://www.bchsmt.com/page/position-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:28:42 error https://web.archive.org/web/20260512060422id_/https://www.bchsmt.com/page/position-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:32:38 error https://web.archive.org/web/20190417153414id_/http://beaverheadcounty.org:80/departments/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:35:24 error https://web.archive.org/web/20190524213227id_/http://beaverheadcounty.org:80/wp-content/uploads/2019/05/PHN-job-posting.docx None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:38:09 error https://web.archive.org/web/20190605230315id_/http://beaverheadcounty.org/departments/human-resources/052219-facilities-custodian-job-advertisement-di None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:40:15 progress 300 this run; 6890 of 69326
+2026-12-01 02:41:05 error https://web.archive.org/web/20190606024735id_/http://beaverheadcounty.org/wp-includes/js/tinymce/plugins/hr/?C=M;O=A None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:43:38 error https://web.archive.org/web/20190606054529id_/http://beaverheadcounty.org/wp-includes/js/tinymce/plugins/hr/?C=M;O=D None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:46:12 error https://web.archive.org/web/20190606190715id_/http://beaverheadcounty.org/departments/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:49:28 error https://web.archive.org/web/20190823114553id_/http://beaverheadcounty.org/departments/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:52:40 error https://web.archive.org/web/20191119203942id_/http://beaverheadcounty.org:80/departments/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:55:40 error https://web.archive.org/web/20200523035019id_/https://beaverheadcounty.org/departments/test-page/fair-manager-job-description3005/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 02:58:30 error https://web.archive.org/web/20200605040931id_/https://beaverheadcounty.org/wp-includes/js/tinymce/plugins/hr/?C=D;O=A None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:01:04 error https://web.archive.org/web/20200920080425id_/https://beaverheadcounty.org/departments/test-page/fair-manager-job-description3005/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:03:56 error https://web.archive.org/web/20201013142152id_/https://beaverheadcounty.org/wp-includes/js/tinymce/plugins/hr/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:06:29 error https://web.archive.org/web/20201111035050id_/https://beaverheadcounty.org/category/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:09:19 error https://web.archive.org/web/20201122143217id_/https://beaverheadcounty.org/wp-includes/js/tinymce/plugins/hr/?C=N;O=D None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:11:53 error https://web.archive.org/web/20201122143420id_/https://beaverheadcounty.org/wp-includes/js/tinymce/plugins/hr/?C=D;O=A None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:14:27 error https://web.archive.org/web/20201211021719id_/https://beaverheadcounty.org/departments/test-page/fair-manager-job-description3005/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:18:12 error https://web.archive.org/web/20210926192524id_/https://beaverheadcounty.org/category/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:22:02 progress 400 this run; 6990 of 69326
+2026-12-01 03:24:18 error https://web.archive.org/web/20230727022904id_/https://beaverheadcounty.org/departments/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:26:51 error https://web.archive.org/web/20240714012319id_/https://beaverheadcounty.org/wp-content/uploads/2018/11/2018-December-NOTICE-FOR-POSITIONS-ON-COUNTY-BOA None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:29:25 error https://web.archive.org/web/20260113065720id_/https://beaverheadcounty.org/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:32:12 error https://web.archive.org/web/20220812062822id_/https://belfrybats.org/index.php/district-information/employment-information None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:36:32 error https://web.archive.org/web/20251005145520id_/https://belfrybats.org/index.php?view=article&id=209:employment-information&catid=2 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:39:37 error https://web.archive.org/web/20191116024032id_/http://www.beltschool.com/o/belt-public-school/page/employment-opportunities--35 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:42:36 error https://web.archive.org/web/20200812062135id_/https://www.beltschool.com/o/belt-public-school/page/employment-opportunities--35 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:45:36 error https://web.archive.org/web/20210908205537id_/https://www.beltschool.com/o/belt-public-school/page/employment-opportunities--35 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:48:19 error https://web.archive.org/web/20211208233815id_/https://www.beltschool.com/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:51:22 error https://web.archive.org/web/20220517145446id_/https://www.beltschool.com/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:54:16 error https://web.archive.org/web/20220818142602id_/https://www.beltschool.com/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:57:18 error https://web.archive.org/web/20230102142358id_/https://www.beltschool.com/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 03:59:54 progress 500 this run; 7090 of 69326
+2026-12-01 04:00:37 error https://web.archive.org/web/20240502215658id_/https://www.beltschool.com/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:03:27 error https://web.archive.org/web/20240603120056id_/https://www.beltschool.com/documents/district/employment-opportunities/4934 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:06:16 error https://web.archive.org/web/20240803235511id_/https://www.beltschool.com/documents/district/employment-opportunities/4934 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:09:56 error https://web.archive.org/web/20241203174725id_/https://www.beltschool.com/documents/district/employment-opportunities/4934 None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:13:04 error https://web.archive.org/web/20251211184423id_/https://www.beltschool.com/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:15:54 error https://web.archive.org/web/20250424172555id_/https://www.bgh2.org/o/bhcsd-2/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:19:07 error https://web.archive.org/web/20260721011803id_/https://bgh2.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:22:00 error https://web.archive.org/web/20171123055537id_/http://www.bigforkschools.org:80/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:24:57 error https://web.archive.org/web/20200418045251id_/https://www.bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:28:07 error https://web.archive.org/web/20201207023722id_/https://www.bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:31:17 error https://web.archive.org/web/20210421005222id_/https://www.bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:35:09 error https://web.archive.org/web/20211015224134id_/https://www.bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:38:00 error https://web.archive.org/web/20220101221239id_/https://www.bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:40:34 error https://web.archive.org/web/20220201194656id_/https://www.bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:42:53 progress 600 this run; 7190 of 69326
+2026-12-01 04:43:20 error https://web.archive.org/web/20220401181725id_/https://www.bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:45:53 error https://web.archive.org/web/20220501200218id_/https://www.bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:48:27 error https://web.archive.org/web/20220802020355id_/https://www.bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:51:00 error https://web.archive.org/web/20220902045441id_/https://www.bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:53:40 error https://web.archive.org/web/20221102014327id_/https://www.bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:56:37 error https://web.archive.org/web/20230604142708id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 04:59:10 error https://web.archive.org/web/20230606164744id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:01:44 error https://web.archive.org/web/20230703100107id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:04:17 error https://web.archive.org/web/20230925125617id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:07:04 error https://web.archive.org/web/20240602202647id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:10:32 error https://web.archive.org/web/20241112201752id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:13:06 error https://web.archive.org/web/20250103023239id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:15:41 error https://web.archive.org/web/20250319063632id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:18:21 error https://web.archive.org/web/20250502014103id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:21:09 error https://web.archive.org/web/20250802203411id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:24:27 error https://web.archive.org/web/20260201100322id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:27:11 error https://web.archive.org/web/20260615143550id_/https://bigforkschools.org/about/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:29:45 error https://web.archive.org/web/20240613162357id_/https://www.bighorn1.com/o/big-horn-1/page/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:32:47 error https://web.archive.org/web/20250515215344id_/https://www.bighorn1.com/o/big-horn-1/page/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:35:35 error https://web.archive.org/web/20260413074318id_/https://www.bighorn1.com/o/big-horn-1/page/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:38:35 error https://web.archive.org/web/20071231144002id_/http://www.billingsschools.org:80/job-openings.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:40:41 progress 700 this run; 7290 of 69326
+2026-12-01 05:41:48 error https://web.archive.org/web/20080527083126id_/http://www.billingsschools.org:80/job_listings/? None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:44:21 error https://web.archive.org/web/20090126054023id_/http://billingsschools.org:80/?page=employment_e None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:46:55 error https://web.archive.org/web/20100702230835id_/http://www.billingsschools.org:80/?page=employment_e None <urlopen error [Errno 111] Connection refused>
+2026-12-01 05:48:55 == stopping: chunk time limit (rerun to resume)
