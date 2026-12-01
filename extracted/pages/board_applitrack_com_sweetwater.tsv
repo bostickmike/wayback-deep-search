@@ -1,2 +1,5 @@
 target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
 board:applitrack_com_sweetwater_	WY	posting_page	20230922115422	https://www.applitrack.com/sweetwaterisd/onlineapp/JobPostings/view.asp?FromAdmin=true&AppliTrackJobId=2731	text/html		200	2349	51a1ff3521160da384b0029de50d34e7db5e25e4	Online Employment Application | Open Positions	191	1	0		
+board:applitrack_com_sweetwater_	WY	vacancy	20150718073321	http://www.applitrack.com:80/sweetwater/onlineapp/1BrowseFile.aspx?	text/html		200	175	a6883d1f2b960c45b684acc7df3205c4e6c98a1d		120	0	0		
+board:applitrack_com_sweetwater_	WY	vacancy	20160419200447	http://www.applitrack.com:80/sweetwater/onlineapp/1BrowseFile.aspx?	text/html		200	175	a6883d1f2b960c45b684acc7df3205c4e6c98a1d		120	0	0		
+board:applitrack_com_sweetwater_	WY	vacancy	20160521125839	http://www.applitrack.com:80/sweetwater/onlineapp/1BrowseFile.aspx?	text/html		200	175	a6883d1f2b960c45b684acc7df3205c4e6c98a1d		120	0	0		

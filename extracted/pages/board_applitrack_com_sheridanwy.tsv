@@ -1,3 +1,4 @@
 target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
 board:applitrack_com_sheridanwy	WY	posting_page	20160518032603	http://www.applitrack.com:80/sheridanwy/OnlineApp/default.aspx?AppliTrackJobID=199&ref=	text/html		200	38286	25f1902cdf64a4fc9f3a44f46cd4b1b9718b5c24	TRHS Head Basketball Coach - AppliTrack Recruitment	1432	15	0		
 board:applitrack_com_sheridanwy	WY	posting_page	20160518032608	http://www.applitrack.com:80/sheridanwy/OnlineApp/default.aspx?AppliTrackJobID=204&ref=	text/html		200	34321	415b6f15c8cdf63c1b68768d848e958c04d97680	Sheridan County School District 1 - AppliTrack Recruitment	1462	16	0		
+board:applitrack_com_sheridanwy	WY	vacancy	20160428002728	http://www.applitrack.com:80/sheridanwy/onlineapp/1BrowseFile.aspx?	text/html		200	175	a6883d1f2b960c45b684acc7df3205c4e6c98a1d		120	0	0		
