@@ -1780,3 +1780,117 @@
 2026-12-02 08:27:34 error https://web.archive.org/web/20250404145017id_/https://www.ccsd1.org/district/human_resources/careers None <urlopen error [Errno 111] Connection refused>
 2026-12-02 08:30:17 error https://web.archive.org/web/20250425152740id_/https://www.ccsd1.org/district/human_resources/careers None <urlopen error [Errno 111] Connection refused>
 2026-12-02 08:32:51 == stopping: chunk time limit (rerun to resume)
+2026-12-02 08:33:15 == run start: queue 69326, done 10608, to do 58718
+2026-12-02 08:33:50 error https://web.archive.org/web/20250622204824id_/https://www.ccsd1.org/district/human_resources/staff_leave_guidance/maternity_leave None <urlopen error [Errno 111] Connection refused>
+2026-12-02 08:36:37 error https://web.archive.org/web/20250715225830id_/https://www.ccsd1.org/page/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 08:39:42 error https://web.archive.org/web/20260208200448id_/https://dms.ccsd1.org/o/ccsd/page/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 08:43:07 error https://web.archive.org/web/20260812084925id_/https://activities.ccsd1.org/o/ccsd/page/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 08:46:20 error https://web.archive.org/web/20220518221438id_/https://www.cdckids.org/about-us-caa5ef18/job-opportunities-3501ff27 None <urlopen error [Errno 111] Connection refused>
+2026-12-02 08:49:07 error https://web.archive.org/web/20221007023552id_/https://www.cdckids.org/en-US/about-us-caa5ef18/job-opportunities-3501ff27 None <urlopen error [Errno 111] Connection refused>
+2026-12-02 08:51:40 error https://web.archive.org/web/20230401132525id_/https://www.cdckids.org/hiring-process-and-selection-9697741b None <urlopen error [Errno 111] Connection refused>
+2026-12-02 08:54:34 error https://web.archive.org/web/20240303193337id_/https://www.cdckids.org/en-US/hiring-process-and-selection-9697741b None <urlopen error [Errno 111] Connection refused>
+2026-12-02 08:57:50 error https://web.archive.org/web/20241204092017id_/https://www.cdckids.org/en-us/about-us-caa5ef18/job-opportunity-a293ed74 None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:00:42 error https://web.archive.org/web/20250226161607id_/https://www.cdckids.org/en-us/about-us-caa5ef18/job-opportunity-a293ed74 None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:04:03 error https://web.archive.org/web/20251213222825id_/https://cdckids.org/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:07:12 error https://web.archive.org/web/20161218231438id_/http://www.cfmtschools.net/employment/building_secretary None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:10:02 error https://web.archive.org/web/20161219004310id_/http://www.cfmtschools.net/employment/paraeducators None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:12:54 error https://web.archive.org/web/20170808045250id_/http://www.cfmtschools.net:80/employment/assistant_swim_team_coach None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:15:53 error https://web.archive.org/web/20170816235226id_/http://www.cfmtschools.net/employment/head_volleyball_coach None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:18:10 progress 100 this run; 10708 of 69326
+2026-12-02 09:18:48 error https://web.archive.org/web/20170817001431id_/http://www.cfmtschools.net/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:21:43 error https://web.archive.org/web/20170817003048id_/http://www.cfmtschools.net/employment/elementary_teacher None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:25:15 error https://web.archive.org/web/20171008073246id_/http://www.cfmtschools.net:80/employment/substitute_positions None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:28:20 error https://web.archive.org/web/20181130210725id_/http://cfmtschools.net:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:31:19 error https://web.archive.org/web/20191115162836id_/https://cfmtschools.net/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:34:54 error https://web.archive.org/web/20200916051517id_/http://cfmtschools.net/wp-content/uploads/2020/07/Job-Description-Sub-Hot-Lunch-Helper.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:37:28 error https://web.archive.org/web/20200920180712id_/http://cfmtschools.net/substitute-job-descriptions/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:41:06 error https://web.archive.org/web/20201009172914id_/https://cfmtschools.net/faculty/hr/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:43:56 error https://web.archive.org/web/20201010122710id_/http://cfmtschools.net/instructions-for-opening-payroll-forms2/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:46:55 error https://web.archive.org/web/20201010183358id_/https://cfmtschools.net/applicants/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:49:31 error https://web.archive.org/web/20201012160117id_/http://cfmtschools.net/wp-content/uploads/2018/06/job-board-3.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:52:03 error https://web.archive.org/web/20201012160334id_/http://cfmtschools.net/employment/job-board-3/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:54:40 error https://web.archive.org/web/20201012161218id_/http://cfmtschools.net/substitute-job-descriptions/oip/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:57:16 error https://web.archive.org/web/20201012162034id_/http://cfmtschools.net/applicants/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 09:59:50 error https://web.archive.org/web/20201025135024id_/http://cfmtschools.net/substitute-job-descriptions/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:02:28 error https://web.archive.org/web/20201107161236id_/https://cfmtschools.net/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:05:11 error https://web.archive.org/web/20201110185426id_/https://cfmtschools.net/substitute-job-descriptions/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:08:40 progress 200 this run; 10808 of 69326
+2026-12-02 10:12:35 error https://web.archive.org/web/20201126165651id_/http://cfmtschools.net/substitute-job-descriptions/oip/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:15:20 error https://web.archive.org/web/20201211015148id_/https://cfmtschools.net/applicants/jobs-2/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:18:28 error https://web.archive.org/web/20201211162357id_/https://cfmtschools.net/employment/job-board-2/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:21:01 error https://web.archive.org/web/20201212230925id_/https://cfmtschools.net/substitute-job-descriptions/oip/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:24:23 error https://web.archive.org/web/20210104115655id_/https://cfmtschools.net/substitute-job-descriptions-2/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:27:08 error https://web.archive.org/web/20210105142349id_/https://cfmtschools.net/applicants/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:29:42 error https://web.archive.org/web/20210105220712id_/https://cfmtschools.net/employment/job-board-4/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:32:42 error https://web.archive.org/web/20210107015444id_/https://cfmtschools.net/substitute-job-descriptions/oip/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:35:44 error https://web.archive.org/web/20210116084421id_/https://cfmtschools.net/substitute-job-descriptions-2/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:38:22 error https://web.archive.org/web/20210202111109id_/https://cfmtschools.net/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:41:10 error https://web.archive.org/web/20210205094440id_/https://cfmtschools.net/substitute-job-descriptions-2/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:43:57 error https://web.archive.org/web/20210207103422id_/https://cfmtschools.net/bus-routes/employment-icon/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:46:46 error https://web.archive.org/web/20210207165155id_/https://cfmtschools.net/employment/job-board-2/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:49:42 error https://web.archive.org/web/20210210042552id_/http://cfmtschools.net/substitute-job-descriptions/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:51:54 progress 300 this run; 10908 of 69326
+2026-12-02 10:52:51 error https://web.archive.org/web/20210211170824id_/http://cfmtschools.net/employment/job-board-2/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:55:43 error https://web.archive.org/web/20210213190058id_/http://cfmtschools.net/substitute-job-descriptions-2/capture-5/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 10:59:33 error https://web.archive.org/web/20210401211051id_/https://cfmtschools.net/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:02:24 error https://web.archive.org/web/20210423144312id_/http://cfmtschools.net/substitute-job-descriptions-2/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:05:33 error https://web.archive.org/web/20220630155936id_/https://cfmtschools.net/substitute-job-descriptions-2/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:08:38 error https://web.archive.org/web/20220902063609id_/https://www.cfmtschools.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:12:04 error https://web.archive.org/web/20221001113113id_/https://www.cfmtschools.net/departments/human-resources/online-portals None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:14:53 error https://web.archive.org/web/20221002054609id_/https://www.cfmtschools.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:17:57 error https://web.archive.org/web/20221002101939id_/https://www.cfmtschools.net/departments/human-resources/online-portals None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:20:30 error https://web.archive.org/web/20221102072256id_/https://www.cfmtschools.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:23:17 error https://web.archive.org/web/20221102084616id_/https://www.cfmtschools.net/departments/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:25:55 error https://web.archive.org/web/20221102085049id_/https://www.cfmtschools.net/departments/human-resources/online-portals None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:29:54 error https://web.archive.org/web/20230102223244id_/https://www.cfmtschools.net/departments/human-resources/online-portals None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:32:33 error https://web.archive.org/web/20230129084555id_/https://www.cfmtschools.net/departments/employment/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:35:25 error https://web.archive.org/web/20230330074322id_/https://www.cfmtschools.net/departments/employment/superintendent-position-advertisement None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:37:51 progress 400 this run; 11008 of 69326
+2026-12-02 11:39:21 error https://web.archive.org/web/20230603070630id_/https://www.cfmtschools.net/departments/employment/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:42:05 error https://web.archive.org/web/20230603205612id_/https://www.cfmtschools.net/departments/employment/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:44:50 error https://web.archive.org/web/20230922003605id_/https://www.cfmtschools.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:50:24 error https://web.archive.org/web/20240503133417id_/https://www.cfmtschools.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:55:01 error https://web.archive.org/web/20240705224106id_/https://www.cfmtschools.net/departments/human-resources/employee-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 11:59:17 error https://web.archive.org/web/20240903090430id_/https://www.cfmtschools.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:01:46 progress 500 this run; 11108 of 69326
+2026-12-02 12:02:28 error https://web.archive.org/web/20241003020932id_/https://www.cfmtschools.net/departments/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:08:17 error https://web.archive.org/web/20250103000908id_/https://www.cfmtschools.net/departments/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:11:24 error https://web.archive.org/web/20250117001112id_/https://www.cfmtschools.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:14:02 error https://web.archive.org/web/20250203005912id_/https://www.cfmtschools.net/departments/employment/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:18:20 error https://web.archive.org/web/20250715232329id_/https://www.cfmtschools.net/departments/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:20:56 error https://web.archive.org/web/20250908143716id_/https://www.cfmtschools.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:23:49 error https://web.archive.org/web/20251013214934id_/https://www.cfmtschools.net/programs/career-and-technical-education None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:27:12 error https://web.archive.org/web/20260120120825id_/https://www.cfmtschools.net/departments/employment/studentresident-teacher-process None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:30:09 error https://web.archive.org/web/20260401224242id_/https://www.cfmtschools.net/programs/career-and-technical-education None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:32:33 progress 600 this run; 11208 of 69326
+2026-12-02 12:32:57 error https://web.archive.org/web/20260514033848id_/https://www.cfmtschools.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:35:30 error https://web.archive.org/web/20260717230147id_/https://www.cfmtschools.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:38:16 error https://web.archive.org/web/20261112170322id_/https://www.cfmtschools.net/departments/human-resources/employee-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:40:50 error https://web.archive.org/web/20130916175405id_/http://www.chinookschools.org/Documents/Mrs.%20Maz/Career%20Syllabus.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:43:37 error https://web.archive.org/web/20181119233126id_/http://chinookschools.org/wp-content/plugins/wp-job-manager/assets/font/jm-logo/jm.eot None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:46:12 error https://web.archive.org/web/20190711210928id_/http://chinookschools.org/wp-content/uploads/2018/04/Career-Spring-Syllabus.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:49:11 error https://web.archive.org/web/20190807202908id_/http://chinookschools.org:80/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:51:57 error https://web.archive.org/web/20191119003432id_/http://chinookschools.org/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:54:43 error https://web.archive.org/web/20200418083816id_/http://chinookschools.org/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:58:01 error https://web.archive.org/web/20200423231329id_/http://chinookschools.org/?taxonomy=job_listing_type&term=part-time None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:00:47 error https://web.archive.org/web/20200429183854id_/http://chinookschools.org/job/junior-high-football-coach/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:03:45 error https://web.archive.org/web/20200523145024id_/http://chinookschools.org/job/7-12-math-teacher/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:07:46 error https://web.archive.org/web/20200921212711id_/http://chinookschools.org/?taxonomy=job_listing_type&term=temporary None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:10:19 error https://web.archive.org/web/20201011074738id_/http://chinookschools.org/?taxonomy=job_listing_type&term=freelance None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:12:52 error https://web.archive.org/web/20201011091026id_/http://chinookschools.org/?taxonomy=job_listing_type&term=part-time None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:15:38 error https://web.archive.org/web/20201113030050id_/http://chinookschools.org/?post_type=job_listing None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:18:49 error https://web.archive.org/web/20201113042908id_/http://chinookschools.org/?taxonomy=job_listing_type&term=part-time None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:21:39 error https://web.archive.org/web/20201126074150id_/http://chinookschools.org/job/high-school-special-education-paraprofessional/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:24:32 progress 700 this run; 11308 of 69326
+2026-12-02 13:24:56 error https://web.archive.org/web/20201211125334id_/http://chinookschools.org/?taxonomy=job_listing_type&term=part-time None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:27:30 error https://web.archive.org/web/20210103163208id_/http://chinookschools.org/district/employment/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:30:14 error https://web.archive.org/web/20210106085952id_/http://chinookschools.org/?taxonomy=job_listing_type&term=internship None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:33:09 error https://web.archive.org/web/20210201205339id_/http://chinookschools.org/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:36:13 error https://web.archive.org/web/20210207070415id_/http://chinookschools.org/?taxonomy=job_listing_type&term=internship None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:38:46 error https://web.archive.org/web/20210212043849id_/http://chinookschools.org/job/high-school-science-teacher/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:41:48 error https://web.archive.org/web/20210401195328id_/http://chinookschools.org/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:44:24 error https://web.archive.org/web/20210402030300id_/http://chinookschools.org/?post_type=job_listing&p=1644 None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:46:58 error https://web.archive.org/web/20210402030331id_/http://chinookschools.org/job/wrestling-coach-cheer-coach-pep-club-advisor/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:49:31 error https://web.archive.org/web/20210402064205id_/http://chinookschools.org/wp-content/uploads/2021/03/Job-coaching.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:52:36 error https://web.archive.org/web/20210701200926id_/http://chinookschools.org/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 13:54:36 == stopping: chunk time limit (rerun to resume)
