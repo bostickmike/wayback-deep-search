@@ -1894,3 +1894,109 @@
 2026-12-02 13:49:31 error https://web.archive.org/web/20210402064205id_/http://chinookschools.org/wp-content/uploads/2021/03/Job-coaching.pdf None <urlopen error [Errno 111] Connection refused>
 2026-12-02 13:52:36 error https://web.archive.org/web/20210701200926id_/http://chinookschools.org/district/employment/ None <urlopen error [Errno 111] Connection refused>
 2026-12-02 13:54:36 == stopping: chunk time limit (rerun to resume)
+2026-12-02 14:15:27 == run start: queue 69326, done 11351, to do 57975
+2026-12-02 14:16:21 error https://web.archive.org/web/20210919052153id_/http://chinookschools.org/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 14:19:02 error https://web.archive.org/web/20211108182638id_/http://chinookschools.org/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 14:21:57 error https://web.archive.org/web/20211226032528id_/http://chinookschools.org/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 14:24:54 error https://web.archive.org/web/20220201213326id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 14:27:31 error https://web.archive.org/web/20220401235304id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 14:30:36 error https://web.archive.org/web/20220601210834id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 14:33:30 error https://web.archive.org/web/20220802040149id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 14:38:28 error https://web.archive.org/web/20220925204709id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 14:40:33 error https://web.archive.org/web/20220925204709id_/https://chinookschools.org/employment/ 503 HTTP Error 503: Service Unavailable
+2026-12-02 14:44:49 error https://web.archive.org/web/20221002002144id_/https://chinookschools.org/employment/ 503 HTTP Error 503: Service Unavailable
+2026-12-02 14:46:54 error https://web.archive.org/web/20221002002144id_/https://chinookschools.org/employment/ 503 HTTP Error 503: Service Unavailable
+2026-12-02 14:51:45 error https://web.archive.org/web/20221002002210id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 14:54:26 error https://web.archive.org/web/20221202054128id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 14:57:34 error https://web.archive.org/web/20230102031021id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:00:47 error https://web.archive.org/web/20230602083428id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:04:20 error https://web.archive.org/web/20240407214530id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:07:20 error https://web.archive.org/web/20240603103925id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:10:33 error https://web.archive.org/web/20240709233706id_/https://chinookschools.org/2023/03/21/chinook-schools-has-job-openings/?nocache=1720568170&jet_blog_ajax None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:13:08 error https://web.archive.org/web/20240718211355id_/https://chinookschools.org/2023/03/21/chinook-schools-has-job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:15:43 error https://web.archive.org/web/20240804193055id_/https://chinookschools.org/2023/03/21/chinook-schools-has-job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:18:47 error https://web.archive.org/web/20240910004130id_/https://chinookschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:21:11 progress 100 this run; 11451 of 69326
+2026-12-02 15:21:45 error https://web.archive.org/web/20241005151730id_/https://chinookschools.org/employment/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:24:48 error https://web.archive.org/web/20250103091659id_/https://www.chinookschools.org/documents/employment/707928 None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:27:25 error https://web.archive.org/web/20250203002007id_/https://www.chinookschools.org/documents/employment/707928 None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:30:41 error https://web.archive.org/web/20200519205839id_/https://www.circleschools.org/employment-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:33:30 error https://web.archive.org/web/20200921072451id_/http://www.circleschools.org/employment-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:37:57 error https://web.archive.org/web/20210731002624id_/http://www.circleschools.org/employment-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:40:59 error https://web.archive.org/web/20211109082446id_/http://www.circleschools.org/employment-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:44:29 error https://web.archive.org/web/20220402032407id_/http://www.circleschools.org/employment-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:46:37 error https://web.archive.org/web/20220502010549id_/http://www.circleschools.org/employment-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:50:33 error https://web.archive.org/web/20221102104557id_/http://www.circleschools.org/employment-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:53:38 error https://web.archive.org/web/20230602113220id_/http://www.circleschools.org/employment-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:56:52 error https://web.archive.org/web/20240504124914id_/https://www.circleschools.org/employment-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 15:59:41 error https://web.archive.org/web/20240805011556id_/https://www.circleschools.org/employment-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:02:39 error https://web.archive.org/web/20241103104308id_/https://www.circleschools.org/employment-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:05:31 progress 200 this run; 11551 of 69326
+2026-12-02 16:06:20 error https://web.archive.org/web/20150614032438id_/http://clancyschool.org:80/home/applications-for-employment/classified-job-application/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:09:05 error https://web.archive.org/web/20151008003721id_/http://clancyschool.org:80/home/applications-for-employment/certified-application-and-job-descriptions/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:12:14 error https://web.archive.org/web/20160329034954id_/http://clancyschool.org/home/applications-for-employment/certified-application-and-job-descriptions/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:15:28 error https://web.archive.org/web/20161016121029id_/http://clancyschool.org/home/applications-for-employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:18:17 error https://web.archive.org/web/20170701082406id_/http://clancyschool.org/home/applications-for-employment/substitute-application/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:21:16 error https://web.archive.org/web/20250203171026id_/https://clancyschool.org/District/30-EMPLOYMENT-APPLICATIONS-AND-SCHOOL-FORMS.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:23:59 error https://web.archive.org/web/20100129051327id_/http://www.clarkforkschool.org:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:26:49 error https://web.archive.org/web/20120908181132id_/http://www.clarkforkschool.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:29:24 error https://web.archive.org/web/20130504164552id_/http://www.clarkforkschool.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:32:08 error https://web.archive.org/web/20140904045621id_/http://www.clarkforkschool.org/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:35:05 error https://web.archive.org/web/20150929213338id_/http://www.clarkforkschool.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:37:05 error https://web.archive.org/web/20150929213338id_/http://www.clarkforkschool.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:41:56 error https://web.archive.org/web/20160628122841id_/http://www.clarkforkschool.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:44:35 error https://web.archive.org/web/20170426141943id_/http://www.clarkforkschool.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:47:10 error https://web.archive.org/web/20190718203343id_/https://www.clarkforkschool.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:49:48 error https://web.archive.org/web/20191112221832id_/https://www.clarkforkschool.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:53:26 error https://web.archive.org/web/20110907033751id_/http://clintoncougars.com:80/Employment.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:56:02 error https://web.archive.org/web/20121208120758id_/http://www.clintoncougars.com:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 16:59:07 error https://web.archive.org/web/20140904135232id_/http://clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:01:42 error https://web.archive.org/web/20150711133204id_/http://www.clintoncougars.com:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:03:42 error https://web.archive.org/web/20150711133204id_/http://www.clintoncougars.com:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:08:41 error https://web.archive.org/web/20160322194509id_/http://www.clintoncougars.com:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:11:17 error https://web.archive.org/web/20160525081444id_/http://www.clintoncougars.com:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:13:31 progress 300 this run; 11651 of 69326
+2026-12-02 17:13:53 error https://web.archive.org/web/20160813224841id_/http://www.clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:16:27 error https://web.archive.org/web/20171029171821id_/http://www.clintoncougars.com:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:21:34 error https://web.archive.org/web/20210401162439id_/https://www.clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:24:35 error https://web.archive.org/web/20210601173009id_/https://clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:27:39 error https://web.archive.org/web/20210801172104id_/https://clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:31:07 error https://web.archive.org/web/20211108162848id_/https://clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:34:38 error https://web.archive.org/web/20220401185124id_/https://clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:37:14 error https://web.archive.org/web/20220501192645id_/https://clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:39:52 error https://web.archive.org/web/20220702023638id_/https://clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:42:59 error https://web.archive.org/web/20220902031249id_/https://clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:47:12 error https://web.archive.org/web/20230930052646id_/https://clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:50:01 error https://web.archive.org/web/20240413120454id_/https://clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:53:14 error https://web.archive.org/web/20241102171051id_/https://clintoncougars.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:56:15 progress 400 this run; 11751 of 69326
+2026-12-02 17:56:42 error https://web.archive.org/web/20151128081821id_/http://colstrippublicschools.org:80/district/employment-opportunities/job-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 17:59:57 error https://web.archive.org/web/20160326081457id_/http://colstrippublicschools.org/trustee-positions-open/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:02:58 error https://web.archive.org/web/20160509213312id_/http://colstrippublicschools.org:80/district/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:06:25 error https://web.archive.org/web/20160812145616id_/http://colstrippublicschools.org:80/district/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:10:00 error https://web.archive.org/web/20170517160820id_/http://colstrippublicschools.org:80/district/employment-opportunities/job-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:14:57 error https://web.archive.org/web/20180731180255id_/http://colstrippublicschools.org:80/district/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:19:54 error https://web.archive.org/web/20190618184912id_/http://colstrippublicschools.org/cpsData/uploads/2019/05/AoVACANCY-FBMS-Principal-5.13.19.docx None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:22:29 error https://web.archive.org/web/20190618190456id_/https://colstrippublicschools.org/district/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:25:21 error https://web.archive.org/web/20190618191902id_/http://colstrippublicschools.org/district/employment-opportunities/job-opportunities/kitchen-5-24-2019/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:28:49 error https://web.archive.org/web/20190618200138id_/http://colstrippublicschools.org/district/employment-opportunities/job-opportunities/kitchen-5-24-2019/e None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:31:19 progress 500 this run; 11851 of 69326
+2026-12-02 18:32:21 error https://web.archive.org/web/20191019074904id_/http://colstrippublicschools.org/district/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:39:29 error https://web.archive.org/web/20200621011714id_/https://colstrippublicschools.org/district/employment-opportunities/job-opportunities/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:43:10 error https://web.archive.org/web/20200919055355id_/http://colstrippublicschools.org/cpsData/uploads/2015/08/ANNOUNCEMENT-OF-VACANCY-Tech-Coordinator-11.15. None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:48:25 error https://web.archive.org/web/20200927135730id_/https://colstrippublicschools.org/district/employment-opportunities/job-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:51:41 progress 600 this run; 11951 of 69326
+2026-12-02 18:52:15 error https://web.archive.org/web/20201011042501id_/https://colstrippublicschools.org/district/employment-opportunities/job-opportunities/custodian-8-hr-8_2 None <urlopen error [Errno 111] Connection refused>
+2026-12-02 18:58:10 error https://web.archive.org/web/20201118010939id_/https://colstrippublicschools.org/district/employment-opportunities/job-opportunities/custodian-8-hr-8_2 None <urlopen error [Errno 111] Connection refused>
+2026-12-02 19:01:02 error https://web.archive.org/web/20201204140003id_/https://colstrippublicschools.org/job-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 19:04:35 error https://web.archive.org/web/20201211221716id_/https://colstrippublicschools.org/district/employment-opportunities/job-opportunities/kitchen-10-5-2020/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 19:07:57 error https://web.archive.org/web/20210103125558id_/https://colstrippublicschools.org/district/employment-opportunities/job-opportunities/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-02 19:11:19 error https://web.archive.org/web/20210104214006id_/https://colstrippublicschools.org/district/employment-opportunities/job-opportunities/water-safety-instr None <urlopen error [Errno 111] Connection refused>
+2026-12-02 19:16:04 error https://web.archive.org/web/20210205050657id_/https://colstrippublicschools.org/district/employment-opportunities/job-opportunities/water-safety-instr None <urlopen error [Errno 111] Connection refused>
+2026-12-02 19:18:24 progress 700 this run; 12051 of 69326
+2026-12-02 19:19:39 error https://web.archive.org/web/20210208074825id_/https://colstrippublicschools.org/district/employment-opportunities/job-opportunities/home-school-liaiso None <urlopen error [Errno 111] Connection refused>
+2026-12-02 19:22:24 error https://web.archive.org/web/20210208075251id_/https://colstrippublicschools.org/district/employment-opportunities/job-opportunities/custodian-8-hr-8_2 None <urlopen error [Errno 111] Connection refused>
+2026-12-02 19:25:59 error https://web.archive.org/web/20210305174502id_/https://colstrippublicschools.org/district/employment-opportunities/job-opportunities/k-12-general-ed-1- None <urlopen error [Errno 111] Connection refused>
+2026-12-02 19:29:44 error https://web.archive.org/web/20211207131818id_/https://www.colstrippublicschools.org/page/job-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-02 19:32:35 error https://web.archive.org/web/20220402120531id_/https://www.colstrippublicschools.org/page/job-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-02 19:35:30 == stopping: chunk time limit (rerun to resume)
