@@ -2119,3 +2119,117 @@
 2026-12-03 00:51:29 error https://web.archive.org/web/20201030101010id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/food-se None <urlopen error [Errno 111] Connection refused>
 2026-12-03 00:54:13 error https://web.archive.org/web/20210116015846id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/special None <urlopen error [Errno 111] Connection refused>
 2026-12-03 00:56:13 == stopping: chunk time limit (rerun to resume)
+2026-12-03 00:56:37 == run start: queue 69326, done 12751, to do 56575
+2026-12-03 00:57:20 error https://web.archive.org/web/20210116032606id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/pool-jo None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:00:05 error https://web.archive.org/web/20210117183047id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:02:55 error https://web.archive.org/web/20210120215815id_/https://www.crb1.net/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:06:22 error https://web.archive.org/web/20210410184513id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:09:14 error https://web.archive.org/web/20210410193826id_/https://www.crb1.net/departments/human-resources/suicide-prevention None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:11:50 error https://web.archive.org/web/20210410194758id_/https://www.crb1.net/departments/human-resources/exit-forms None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:15:31 error https://web.archive.org/web/20210620065102id_/https://www.crb1.net/~board/crb1-news/post/carbon1-job-openings-052321 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:19:07 error https://web.archive.org/web/20210924234233id_/https://www.crb1.net/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:21:51 error https://web.archive.org/web/20210924235703id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/technol None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:24:47 error https://web.archive.org/web/20210925005328id_/https://www.crb1.net/employment/vacancies None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:28:19 error https://web.archive.org/web/20211102204437id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/central None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:31:31 error https://web.archive.org/web/20211102210855id_/https://www.crb1.net/departments/human-resources/exit-forms None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:33:55 progress 100 this run; 12851 of 69326
+2026-12-03 01:34:29 error https://web.archive.org/web/20211118165316id_/https://www.crb1.net/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:37:22 error https://web.archive.org/web/20211118165353id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/technol None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:42:11 error https://web.archive.org/web/20220125133803id_/https://www.crb1.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:44:52 error https://web.archive.org/web/20220125134936id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/technol None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:49:10 error https://web.archive.org/web/20220703142838id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:52:09 error https://web.archive.org/web/20220703150927id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/transpo None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:55:17 error https://web.archive.org/web/20221006144522id_/https://www.crb1.net/employment/vacancies None <urlopen error [Errno 111] Connection refused>
+2026-12-03 01:59:00 error https://web.archive.org/web/20221127053618id_/https://www.crb1.net/~board/crb1-news/post/mental-health-aide-job-in-carbon-county-apply-today None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:01:59 error https://web.archive.org/web/20221127062210id_/https://www.crb1.net/~board/crb1-news/post/carbon1-job-openings-010621 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:04:22 progress 200 this run; 12951 of 69326
+2026-12-03 02:05:06 error https://web.archive.org/web/20230321035051id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/special None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:08:14 error https://web.archive.org/web/20230321042228id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/technol None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:11:12 error https://web.archive.org/web/20230321051005id_/https://www.crb1.net/~board/crb1-news/post/carbon1-jobs-apply-today-join-the-team-031323 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:14:21 error https://web.archive.org/web/20230530103220id_/https://www.crb1.net/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:17:54 error https://web.archive.org/web/20230924132449id_/https://www.crb1.net/departments/human-resources/job-descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:20:53 error https://web.archive.org/web/20230924142204id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/transpo None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:24:11 error https://web.archive.org/web/20231129060544id_/https://www.crb1.net/employment/vacancies None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:27:03 error https://web.archive.org/web/20240228054053id_/https://www.crb1.net/departments/human-resources/job-descriptions/certified-job-descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:30:39 error https://web.archive.org/web/20240228072003id_/https://www.crb1.net/~board/crb1-news/post/carbon1-job-openings-apply-today None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:33:27 error https://web.archive.org/web/20240422041216id_/https://www.crb1.net/employment/substitute-teaching None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:36:26 error https://web.archive.org/web/20240525092025id_/https://www.crb1.net/departments/human-resources/travel None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:39:24 error https://web.archive.org/web/20240603005057id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/transpo None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:41:42 progress 300 this run; 13051 of 69326
+2026-12-03 02:42:10 error https://web.archive.org/web/20240623134235id_/https://www.crb1.net/departments/human-resources/recognitions None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:44:46 error https://web.archive.org/web/20240623135744id_/https://www.crb1.net/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:47:50 error https://web.archive.org/web/20240623152439id_/https://www.crb1.net/departments/human-resources/exit-forms None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:50:26 error https://web.archive.org/web/20240706170909id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/pool-jo None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:53:26 error https://web.archive.org/web/20240706212551id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/special None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:56:02 error https://web.archive.org/web/20240712163448id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions/central None <urlopen error [Errno 111] Connection refused>
+2026-12-03 02:59:01 error https://web.archive.org/web/20240809171533id_/https://www.crb1.net/departments/human-resources/job-descriptions/support-staff-job-descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:01:37 error https://web.archive.org/web/20240809173252id_/https://www.crb1.net/~board/crb1-news/post/carbon1-job-openings-aug-2023-apply-today None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:04:43 error https://web.archive.org/web/20250121185714id_/https://www.crb1.net/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:07:19 error https://web.archive.org/web/20260722011510id_/https://www.crb1.net/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:10:11 error https://web.archive.org/web/20120502170702id_/http://www.crook1.com:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:13:38 error https://web.archive.org/web/20150401025819id_/http://www.crook1.com/uploads/7/1/5/5/7155968/non-school_employment_by_professional_staff_gcqa.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:16:24 error https://web.archive.org/web/20150401040401id_/http://www.crook1.com/uploads/7/1/5/5/7155968/professional_staff_resignation_and_termination_of_employme None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:19:20 error https://web.archive.org/web/20150714050333id_/http://www.crook1.com:80/se-staff-listpositions.html None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:22:25 error https://web.archive.org/web/20151211004109id_/http://www.crook1.com:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:25:12 error https://web.archive.org/web/20160321195347id_/http://www.crook1.com:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:28:29 error https://web.archive.org/web/20230331125659id_/https://www.crook1.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:31:05 error https://web.archive.org/web/20240613172702id_/https://www.crook1.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:33:18 progress 400 this run; 13151 of 69326
+2026-12-03 03:33:41 error https://web.archive.org/web/20040109133804id_/http://www.cskt.org:80/services/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:37:10 error https://web.archive.org/web/20060217081121id_/http://www.cskt.org:80/employment/joblist.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:40:13 error https://web.archive.org/web/20060628010123id_/http://www.cskt.org:80/employment/adult.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:43:00 error https://web.archive.org/web/20060628010438id_/http://www.cskt.org:80/employment/community.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:47:59 error https://web.archive.org/web/20070812184409id_/http://www.cskt.org/documents/employment/jobapplication.doc None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:50:45 error https://web.archive.org/web/20070812184457id_/http://www.cskt.org/documents/joblistings/it_networkadmin_open05-07.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:53:29 error https://web.archive.org/web/20070812184609id_/http://www.cskt.org/documents/joblistings/accounting_comptroller070607.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 03:57:55 error https://web.archive.org/web/20090116151426id_/http://www.cskt.org/employment/indianpref.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:00:49 error https://web.archive.org/web/20090409064354id_/http://www.cskt.org:80/employment/joblist.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:03:27 progress 500 this run; 13251 of 69326
+2026-12-03 04:05:40 error https://web.archive.org/web/20110304101033id_/http://www.cskt.org:80/employment/joblistings/khjc_CareerTransitionSpecialist030311.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:08:20 error https://web.archive.org/web/20110928021203id_/http://www.cskt.org/employment/community.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:12:32 error https://web.archive.org/web/20120224060216id_/http://www.cskt.org/employment/docs/09jobapplication.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:15:27 error https://web.archive.org/web/20120705013545id_/http://www.cskt.org:80/employment/youth.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:18:24 error https://web.archive.org/web/20120914104608id_/http://www.cskt.org/employment/joblistings/thhs_dentalopticalreceptionistdentalassistant091312.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:24:31 error https://web.archive.org/web/20150426152623id_/http://www.cskt.org:80/employment/joblist.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:27:13 error https://web.archive.org/web/20150612073008id_/http://www.cskt.org/employment/joblistings/KHJC_BasicEducationTeacherMath040915.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:29:19 progress 600 this run; 13351 of 69326
+2026-12-03 04:30:08 error https://web.archive.org/web/20150612082112id_/http://www.cskt.org/employment/joblistings/THHS_ClinicalSupervisorPsychologist2014.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:32:49 error https://web.archive.org/web/20150612090659id_/http://www.cskt.org/employment/indianpref_ordancerules-Feb2009.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:35:33 error https://web.archive.org/web/20150612111159id_/http://www.cskt.org/employment/joblistings/TSSD_HomeVisitingParentEducator040215.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:38:25 error https://web.archive.org/web/20150612112154id_/http://www.cskt.org/employment/joblistings/TSSD_MIECHVParentEducator040215.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:41:19 error https://web.archive.org/web/20150812103758id_/http://www.cskt.org/employment/joblist.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:44:11 error https://web.archive.org/web/20150905085306id_/http://www.cskt.org/employment/joblistings/TSSD_TCIProgramDirector091015.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:47:06 error https://web.archive.org/web/20150905092743id_/http://www.cskt.org/employment/joblistings/khjc_oncallstaffcook2015.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:49:51 error https://web.archive.org/web/20150905095907id_/http://www.cskt.org/employment/docs/indianpref_businessapp2014.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:52:37 error https://web.archive.org/web/20180812192444id_/http://www.cskt.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:55:18 error https://web.archive.org/web/20230102021659id_/https://cskt.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 04:58:25 error https://web.archive.org/web/20230102213607id_/https://cskt.org/component/rsfiles/files?folder=Job+Listing&Itemid=101 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:01:05 error https://web.archive.org/web/20230102213634id_/https://cskt.org/component/rsfiles/download-file/files?path=Job%2BListing%252FNMC%2BMonitor%2B12.15.2022 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:03:52 error https://web.archive.org/web/20230102213716id_/https://cskt.org/component/rsfiles/details?path=Job%2BListing%252FGROUNDSKEEPER.pdf&Itemid=101 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:06:33 error https://web.archive.org/web/20230103064749id_/https://cskt.org/component/rsfiles/download?path=Job+Listing%2FGROUNDSKEEPER.pdf&Itemid=101 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:09:15 error https://web.archive.org/web/20230103084135id_/https://cskt.org/component/rsfiles/download?path=Job+Listing%2FNMC+Monitor+12.15.20222.pdf&Itemid=101 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:11:56 error https://web.archive.org/web/20230103105839id_/https://cskt.org/component/rsfiles/download?path=Job+Listing%2FInfastructure+Technician.pdf&Itemid=101 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:14:42 error https://web.archive.org/web/20241209192137id_/https://cskt.org/category/department-of-human-resources-development-dhrd/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:17:07 progress 700 this run; 13451 of 69326
+2026-12-03 05:17:28 error https://web.archive.org/web/20241225051618id_/https://cskt.org/personnel/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:20:36 error https://web.archive.org/web/20250301005532id_/https://cskt.org/personnel/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:23:21 error https://web.archive.org/web/20250320084536id_/https://cskt.org/personnel/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:25:57 error https://web.archive.org/web/20250320215735id_/https://cskt.org/tag/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:28:34 error https://web.archive.org/web/20250417190613id_/https://cskt.org/community-support-services-department-of-human-resources-development/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:31:20 error https://web.archive.org/web/20250418170536id_/https://cskt.org/personnel/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:35:09 error https://web.archive.org/web/20250717030934id_/https://cskt.org/events/category/department-of-human-resources-development-dhrd/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:37:54 error https://web.archive.org/web/20250819155435id_/https://cskt.org/personnel/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:40:56 error https://web.archive.org/web/20251011103820id_/https://cskt.org/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:43:37 error https://web.archive.org/web/20251028045258id_/https://cskt.org/category/personnel/apply/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:46:13 error https://web.archive.org/web/20251115210430id_/https://cskt.org/category/department-of-human-resources-development-dhrd/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:48:55 error https://web.archive.org/web/20251115220227id_/https://cskt.org/personnel/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:52:09 error https://web.archive.org/web/20260112212443id_/https://cskt.org/community-support-services-department-of-human-resources-development/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:54:53 error https://web.archive.org/web/20260209030505id_/https://cskt.org/category/personnel/apply/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 05:57:55 error https://web.archive.org/web/20260417121208id_/https://cskt.org/personnel/cskt-job-listings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 06:01:17 error https://web.archive.org/web/20260616211154id_/https://cskt.org/nicwa-is-hiring-help-us-find-great-candidates/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 06:04:10 error https://web.archive.org/web/20260616220227id_/https://cskt.org/personnel/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 06:06:21 progress 800 this run; 13551 of 69326
+2026-12-03 06:07:19 error https://web.archive.org/web/20260811235458id_/https://cskt.org/tag/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-03 06:12:08 error https://web.archive.org/web/20250315095052id_/https://www.culbertsonschool.com/about-us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 06:15:29 error https://web.archive.org/web/20260203051606id_/https://www.culbertsonschool.com/about-us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-03 06:17:29 == stopping: chunk time limit (rerun to resume)
