@@ -2324,3 +2324,116 @@
 2026-12-03 16:35:41 progress 2000 this run; 16062 of 69326
 2026-12-03 16:52:53 progress 2100 this run; 16162 of 69326
 2026-12-03 17:02:45 == stopping: chunk time limit (rerun to resume)
+2026-12-03 17:03:18 == run start: queue 69326, done 16218, to do 53107
+2026-12-03 17:03:57 error https://web.archive.org/web/20170226234441id_/http://ekalaka.net/index.php/departments/human-resources?format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:08:03 error https://web.archive.org/web/20190711192054id_/http://www.ekalaka.net/index.php/staff/human-resources/applications None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:11:16 error https://web.archive.org/web/20190711193654id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=night&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:14:12 error https://web.archive.org/web/20190711193658id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast2 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:16:49 error https://web.archive.org/web/20190711193659id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast2&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:19:50 error https://web.archive.org/web/20190711193704id_/http://www.ekalaka.net/index.php/staff/human-resources?width=fixed None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:22:35 error https://web.archive.org/web/20190711193706id_/http://www.ekalaka.net/index.php/staff/human-resources?width=wide None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:25:24 error https://web.archive.org/web/20190711193709id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=70 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:28:16 error https://web.archive.org/web/20190711193712id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=100 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:31:03 error https://web.archive.org/web/20190711193714id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=130 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:33:39 error https://web.archive.org/web/20190711193716id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=130&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:36:44 error https://web.archive.org/web/20190711193737id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?contrast=highcontrast2 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:39:30 error https://web.archive.org/web/20190711193740id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?fontsize=70 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:42:29 error https://web.archive.org/web/20190716035457id_/http://ekalaka.net/index.php/staff/human-resources/applications None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:47:50 error https://web.archive.org/web/20200419234600id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=normal None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:50:54 error https://web.archive.org/web/20200419235108id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=night&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:53:48 error https://web.archive.org/web/20200419235309id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:56:36 error https://web.archive.org/web/20200419235455id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast2&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 17:59:13 error https://web.archive.org/web/20200419235650id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast3&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:01:57 error https://web.archive.org/web/20200419235932id_/http://www.ekalaka.net/index.php/staff/human-resources?width=fixed&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:04:58 error https://web.archive.org/web/20200420000146id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=70 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:07:29 progress 100 this run; 16318 of 69326
+2026-12-03 18:07:54 error https://web.archive.org/web/20200420000536id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=100&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:10:44 error https://web.archive.org/web/20200420000754id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=130&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:13:29 error https://web.archive.org/web/20200420001350id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?contrast=night None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:17:55 error https://web.archive.org/web/20200420004344id_/http://www.ekalaka.net/index.php/staff/human-resources/applications-classified?width=wide None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:20:36 error https://web.archive.org/web/20200420004528id_/http://www.ekalaka.net/index.php/staff/human-resources/applications-classified?fontsize=70 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:23:21 error https://web.archive.org/web/20200420004704id_/http://www.ekalaka.net/index.php/staff/human-resources/applications-classified?fontsize=100 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:25:53 error https://web.archive.org/web/20200420004843id_/http://www.ekalaka.net/index.php/staff/human-resources/applications-classified?fontsize=130 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:28:28 error https://web.archive.org/web/20200518022036id_/http://www.ekalaka.net/index.php/staff/human-resources?format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:31:17 error https://web.archive.org/web/20200518022123id_/http://www.ekalaka.net/index.php/staff/human-resources/applications-classified None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:34:27 error https://web.archive.org/web/20200520123826id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=night&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:37:17 error https://web.archive.org/web/20200520124032id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:40:06 error https://web.archive.org/web/20200520124245id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast2&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:42:48 error https://web.archive.org/web/20200520124452id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast3&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:45:47 error https://web.archive.org/web/20200520124709id_/http://www.ekalaka.net/index.php/staff/human-resources?width=wide None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:48:42 error https://web.archive.org/web/20200520125148id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=70&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:51:33 error https://web.archive.org/web/20200520125334id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=100&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:54:17 error https://web.archive.org/web/20200520125528id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=130&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 18:57:03 error https://web.archive.org/web/20200520125725id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?contrast=normal None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:00:50 error https://web.archive.org/web/20200520131838id_/http://www.ekalaka.net/index.php/staff/human-resources/applications-classified?contrast=normal None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:05:33 error https://web.archive.org/web/20200618184654id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=normal&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:08:34 error https://web.archive.org/web/20200618184828id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:11:32 error https://web.archive.org/web/20200618185034id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast2&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:14:32 error https://web.archive.org/web/20200618185154id_/http://www.ekalaka.net/index.php/staff/human-resources?width=fixed None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:17:04 progress 200 this run; 16418 of 69326
+2026-12-03 19:17:41 error https://web.archive.org/web/20200618185405id_/http://www.ekalaka.net/index.php/staff/human-resources?width=wide&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:20:18 error https://web.archive.org/web/20200618185508id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=70&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:23:21 error https://web.archive.org/web/20200618185714id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=130 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:26:15 error https://web.archive.org/web/20200618190102id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?contrast=night None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:29:15 error https://web.archive.org/web/20200618205758id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?fontsize=70 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:33:49 error https://web.archive.org/web/20200706172622id_/http://www.ekalaka.net/index.php/staff/human-resources/applications None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:36:36 error https://web.archive.org/web/20200810145758id_/http://www.ekalaka.net/index.php/staff/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:39:42 error https://web.archive.org/web/20200907100132id_/http://www.ekalaka.net/index.php/staff/human-resources/applications None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:42:46 error https://web.archive.org/web/20200908121452id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=night None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:45:23 error https://web.archive.org/web/20200908125950id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=night&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:48:07 error https://web.archive.org/web/20200908130049id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:50:53 error https://web.archive.org/web/20200908151201id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast2&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:53:28 error https://web.archive.org/web/20200908151247id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast3&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:56:19 error https://web.archive.org/web/20200908151344id_/http://www.ekalaka.net/index.php/staff/human-resources?width=fixed&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 19:59:23 error https://web.archive.org/web/20200908151532id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=70 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:02:37 error https://web.archive.org/web/20200908151733id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=100&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:05:25 error https://web.archive.org/web/20200908151829id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=130&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:08:00 error https://web.archive.org/web/20200908152027id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?contrast=night None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:11:26 error https://web.archive.org/web/20200908152637id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?fontsize=130 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:14:09 error https://web.archive.org/web/20200908153002id_/http://www.ekalaka.net/index.php/staff/human-resources/applications-classified?contrast=highcontrast2 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:17:43 error https://web.archive.org/web/20201007063155id_/http://www.ekalaka.net/index.php/staff/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:20:28 error https://web.archive.org/web/20201007063247id_/http://www.ekalaka.net/index.php/staff/human-resources/applications None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:23:04 error https://web.archive.org/web/20201008084246id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=normal None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:25:17 progress 300 this run; 16518 of 69326
+2026-12-03 20:25:53 error https://web.archive.org/web/20201008084330id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=night None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:29:01 error https://web.archive.org/web/20201008084443id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:32:11 error https://web.archive.org/web/20201008084529id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast3 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:35:09 error https://web.archive.org/web/20201008084708id_/http://www.ekalaka.net/index.php/staff/human-resources?width=fixed&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:37:57 error https://web.archive.org/web/20201008084745id_/http://www.ekalaka.net/index.php/staff/human-resources?width=wide&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:41:00 error https://web.archive.org/web/20201008084827id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=100 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:43:40 error https://web.archive.org/web/20201008084901id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=100&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:46:24 error https://web.archive.org/web/20201008084939id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=130&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:49:30 error https://web.archive.org/web/20201008093756id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?contrast=highcontrast2 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:52:54 error https://web.archive.org/web/20201008094340id_/http://www.ekalaka.net/index.php/staff/human-resources/applications-classified?contrast=highcontrast None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:57:01 error https://web.archive.org/web/20201107080523id_/http://www.ekalaka.net/index.php/staff/human-resources?format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 20:59:38 error https://web.archive.org/web/20201108200707id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=normal None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:02:25 error https://web.archive.org/web/20201108200809id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=night None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:05:22 error https://web.archive.org/web/20201108201116id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:08:29 error https://web.archive.org/web/20201108223517id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast3 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:11:04 error https://web.archive.org/web/20201108223603id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast3&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:13:51 error https://web.archive.org/web/20201108223705id_/http://www.ekalaka.net/index.php/staff/human-resources?width=wide None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:16:41 error https://web.archive.org/web/20201108224513id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=70&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:19:42 error https://web.archive.org/web/20201109004844id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=130&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:22:34 error https://web.archive.org/web/20201109005245id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?contrast=highcontrast2 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:25:21 error https://web.archive.org/web/20201109005717id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?fontsize=100 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:28:37 progress 400 this run; 16618 of 69326
+2026-12-03 21:29:07 error https://web.archive.org/web/20201207043309id_/http://www.ekalaka.net/index.php/staff/human-resources?format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:31:57 error https://web.archive.org/web/20201208065951id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=normal&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:34:33 error https://web.archive.org/web/20201208070000id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=night None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:37:17 error https://web.archive.org/web/20201208070122id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:40:06 error https://web.archive.org/web/20201208074118id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast2&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:42:59 error https://web.archive.org/web/20201208074207id_/http://www.ekalaka.net/index.php/staff/human-resources?width=fixed&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:45:47 error https://web.archive.org/web/20201208074250id_/http://www.ekalaka.net/index.php/staff/human-resources?width=wide&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:48:30 error https://web.archive.org/web/20201208074328id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=70&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:51:18 error https://web.archive.org/web/20201208074409id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=100&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:53:55 error https://web.archive.org/web/20201208074414id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=130 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 21:56:01 error https://web.archive.org/web/20201208074414id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=130 503 HTTP Error 503: Service Unavailable
+2026-12-03 22:01:15 error https://web.archive.org/web/20210102061755id_/http://www.ekalaka.net/index.php/staff/human-resources/applications 503 HTTP Error 503: Service Unavailable
+2026-12-03 22:03:31 error https://web.archive.org/web/20210102061755id_/http://www.ekalaka.net/index.php/staff/human-resources/applications None <urlopen error [Errno 111] Connection refused>
+2026-12-03 22:08:40 error https://web.archive.org/web/20210103084719id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=night None <urlopen error [Errno 111] Connection refused>
+2026-12-03 22:11:17 error https://web.archive.org/web/20210103084821id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=night&format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-03 22:13:56 error https://web.archive.org/web/20210103084921id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 22:16:56 error https://web.archive.org/web/20210103084938id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast2 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 22:19:47 error https://web.archive.org/web/20210103085038id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast3 None <urlopen error [Errno 111] Connection refused>
+2026-12-03 22:22:52 error https://web.archive.org/web/20210103085220id_/http://www.ekalaka.net/index.php/staff/human-resources?width=fixed&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-03 22:24:52 == stopping: chunk time limit (rerun to resume)
