@@ -2233,3 +2233,71 @@
 2026-12-03 06:12:08 error https://web.archive.org/web/20250315095052id_/https://www.culbertsonschool.com/about-us/employment None <urlopen error [Errno 111] Connection refused>
 2026-12-03 06:15:29 error https://web.archive.org/web/20260203051606id_/https://www.culbertsonschool.com/about-us/employment None <urlopen error [Errno 111] Connection refused>
 2026-12-03 06:17:29 == stopping: chunk time limit (rerun to resume)
+2026-12-03 06:17:56 == run start: queue 69326, done 13593, to do 55733
+2026-12-03 06:20:13 error https://web.archive.org/web/20260319231956id_/https://www.culbertsonschool.com/about-us/employment None <urlopen error timed out>
+2026-12-03 06:24:43 error https://web.archive.org/web/20190701200633id_/https://www.custerschools.org/site/handlers/filedownload.ashx?moduleinstanceid=11&dataid=123&FileName=Ma None <urlopen error timed out>
+2026-12-03 06:30:26 error https://web.archive.org/web/20220503104921id_/https://www.custerschools.org/site/handlers/filedownload.ashx?moduleinstanceid=11&dataid=380&FileName=Ma None <urlopen error timed out>
+2026-12-03 06:34:57 error https://web.archive.org/web/20220705052148id_/https://www.custerschools.org//cms/lib/MT02210913/Centricity/Domain/88/Custer%20Re-Opening%20Plan%20Upda None <urlopen error timed out>
+2026-12-03 06:41:16 error https://web.archive.org/web/20250124002501id_/https://www.custerschools.org/school-info/custer-schools-re-opening-plan-updated-june-2023/home None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-03 06:46:35 error https://web.archive.org/web/20250219074635id_/https://www.custerschools.org/school-info/custer-schools-re-opening-plan-updated-june-2023 None <urlopen error timed out>
+2026-12-03 06:52:14 error https://web.archive.org/web/20251111225016id_/https://www.custerschools.org/employment None <urlopen error timed out>
+2026-12-03 06:56:43 error https://web.archive.org/web/20260209052004id_/https://www.custerschools.org/employment None <urlopen error timed out>
+2026-12-03 07:01:05 error https://web.archive.org/web/20260413083239id_/https://www.custerschools.org/employment/application-materials None <urlopen error timed out>
+2026-12-03 07:05:38 error https://web.archive.org/web/20260814171850id_/https://www.custerschools.org/school-info/custer-schools-re-opening-plan-updated-june-2023/home None <urlopen error timed out>
+2026-12-03 07:11:21 error https://web.archive.org/web/20191101093310id_/http://daytonschool.net:80/employment None <urlopen error timed out>
+2026-12-03 07:16:00 error https://web.archive.org/web/20200418130124id_/http://daytonschool.net/employment None <urlopen error timed out>
+2026-12-03 07:20:39 error https://web.archive.org/web/20210506024919id_/https://daytonschool.net/wp-content/uploads/2021/02/1113-Vacancies.pdf None <urlopen error timed out>
+2026-12-03 07:25:06 error https://web.archive.org/web/20210506043322id_/https://daytonschool.net/events/notice-of-candidate-opening/ None <urlopen error timed out>
+2026-12-03 07:27:42 progress 100 this run; 13693 of 69326
+2026-12-03 07:29:53 error https://web.archive.org/web/20221206145959id_/https://daytonschool.net/employment/ None <urlopen error timed out>
+2026-12-03 07:34:32 error https://web.archive.org/web/20230330232308id_/https://daytonschool.net/wp-content/uploads/2021/05/1910-Personnel-Use-of-Leave.pdf None <urlopen error timed out>
+2026-12-03 07:40:20 error https://web.archive.org/web/20231203045046id_/https://daytonschool.net/events/re-opening-plan/ None <urlopen error timed out>
+2026-12-03 07:44:43 error https://web.archive.org/web/20240504115716id_/https://daytonschool.net/events/re-opening-plan/ None <urlopen error timed out>
+2026-12-03 07:49:54 error https://web.archive.org/web/20240712053651id_/https://daytonschool.net/employment/embed/ None <urlopen error timed out>
+2026-12-03 07:54:33 error https://web.archive.org/web/20240809075338id_/https://daytonschool.net/events/re-opening-plan/embed/ None <urlopen error timed out>
+2026-12-03 07:58:59 error https://web.archive.org/web/20241003061134id_/https://daytonschool.net/employment/ None <urlopen error timed out>
+2026-12-03 08:03:26 error https://web.archive.org/web/20241203121641id_/https://daytonschool.net/employment/ None <urlopen error timed out>
+2026-12-03 08:11:08 error https://web.archive.org/web/20191111204406id_/https://www.dchsglendive.com/o/gps/page/current-openings--12 None <urlopen error timed out>
+2026-12-03 08:15:48 error https://web.archive.org/web/20210225020114id_/https://www.dchsglendive.com/o/gps/page/recruitment None <urlopen error timed out>
+2026-12-03 08:22:14 error https://web.archive.org/web/20240608041907id_/https://www.deerlodgeschools.org/page/employment None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-03 08:29:22 error https://web.archive.org/web/20240804144931id_/https://www.deerlodgeschools.org/documents/powell-county-high-school/employment/63141 None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-03 08:36:33 error https://web.archive.org/web/20241104023039id_/https://www.deerlodgeschools.org/documents/employment-applications/-111.9863826 None <urlopen error timed out>
+2026-12-03 08:38:52 progress 200 this run; 13793 of 69326
+2026-12-03 08:42:29 error https://web.archive.org/web/20241204213735id_/https://www.deerlodgeschools.org/documents/employment-applications/-112.4966727 None <urlopen error timed out>
+2026-12-03 08:50:57 error https://web.archive.org/web/20210122103716id_/https://desmetschool.org/2019/05/21/school-board-trustee-vacancy/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-03 08:56:03 error https://web.archive.org/web/20210212190510id_/https://desmetschool.org/2019/05/21/school-board-trustee-vacancy/ None <urlopen error timed out>
+2026-12-03 09:00:40 error https://web.archive.org/web/20210414022506id_/https://desmetschool.org/2017/11/14/desmet-school-board-trustee-vacancy/ None <urlopen error timed out>
+2026-12-03 09:08:08 error https://web.archive.org/web/20210801222951id_/https://desmetschool.org/available-employment-opportunities/ None <urlopen error timed out>
+2026-12-03 09:12:43 error https://web.archive.org/web/20210802143143id_/https://desmetschool.org/employment/ None <urlopen error timed out>
+2026-12-03 09:17:22 error https://web.archive.org/web/20210909030958id_/https://desmetschool.org/2021/06/15/2021-2022-school-opening-plan/ None <urlopen error timed out>
+2026-12-03 09:22:12 error https://web.archive.org/web/20211009054837id_/https://desmetschool.org/2021/06/15/2021-2022-school-opening-plan/ None <urlopen error timed out>
+2026-12-03 09:27:31 error https://web.archive.org/web/20211019150246id_/https://desmetschool.org/employment/ None <urlopen error timed out>
+2026-12-03 09:31:58 error https://web.archive.org/web/20211109042242id_/https://desmetschool.org/available-employment-opportunities/ None <urlopen error timed out>
+2026-12-03 09:36:23 error https://web.archive.org/web/20211109194920id_/https://desmetschool.org/2021/06/15/2021-2022-school-opening-plan/ None <urlopen error timed out>
+2026-12-03 09:38:36 progress 300 this run; 13893 of 69326
+2026-12-03 09:40:58 error https://web.archive.org/web/20211111070009id_/https://desmetschool.org/2017/11/14/desmet-school-board-trustee-vacancy/ None <urlopen error timed out>
+2026-12-03 09:45:14 error https://web.archive.org/web/20211208172749id_/https://desmetschool.org/available-employment-opportunities/ None <urlopen error timed out>
+2026-12-03 09:49:52 error https://web.archive.org/web/20220101190651id_/https://desmetschool.org/available-employment-opportunities/ None <urlopen error timed out>
+2026-12-03 09:54:27 error https://web.archive.org/web/20220201224252id_/https://desmetschool.org/available-employment-opportunities/ None <urlopen error timed out>
+2026-12-03 09:59:02 error https://web.archive.org/web/20220302031839id_/https://desmetschool.org/available-employment-opportunities/ None <urlopen error timed out>
+2026-12-03 10:04:08 error https://web.archive.org/web/20220502070939id_/https://desmetschool.org/2021/06/15/2021-2022-school-opening-plan/ None <urlopen error timed out>
+2026-12-03 10:08:39 error https://web.archive.org/web/20220528144840id_/https://desmetschool.org/2017/11/14/desmet-school-board-trustee-vacancy/ None <urlopen error timed out>
+2026-12-03 10:13:48 error https://web.archive.org/web/20220704154021id_/https://desmetschool.org/2021/06/15/2021-2022-school-opening-plan/ None <urlopen error timed out>
+2026-12-03 10:19:17 error https://web.archive.org/web/20221102045218id_/https://desmetschool.org/available-employment-opportunities/ None <urlopen error timed out>
+2026-12-03 10:25:02 error https://web.archive.org/web/20230104153535id_/https://desmetschool.org/2021/06/15/2021-2022-school-opening-plan/ None <urlopen error timed out>
+2026-12-03 10:32:52 error https://web.archive.org/web/20241203155817id_/https://desmetschool.org/available-employment-opportunities/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-03 10:37:44 error https://web.archive.org/web/20251121210252id_/https://desmetschool.org/wp-content/uploads/2017/11/DeSmet-School-Board-Trustee-Vacancy.pdf None <urlopen error timed out>
+2026-12-03 10:42:28 error https://web.archive.org/web/20160309022949id_/http://es.dillonschools.org/apps/jobs/ None <urlopen error timed out>
+2026-12-03 10:46:54 error https://web.archive.org/web/20190621194732id_/https://dillonschools.org/apps/jobs/ None <urlopen error timed out>
+2026-12-03 10:51:16 error https://web.archive.org/web/20190621195258id_/https://dillonschools.org/apps/jobs/show_job.jsp?REC_ID=18831 None <urlopen error timed out>
+2026-12-03 10:55:38 error https://web.archive.org/web/20190621195457id_/https://dillonschools.org/ourpages/auto/2019/5/10/42241221/Vacancy%20Announcement%202%20-%20summer-fall% None <urlopen error timed out>
+2026-12-03 11:00:02 error https://web.archive.org/web/20190621195622id_/https://www.dillonschools.org/apps/jobs/show_job.jsp?REC_ID=18831 None <urlopen error timed out>
+2026-12-03 11:02:18 progress 400 this run; 13993 of 69326
+2026-12-03 11:05:02 error https://web.archive.org/web/20200418230819id_/https://www.dillonschools.org/apps/jobs/show_job.jsp?REC_ID=19436 None <urlopen error timed out>
+2026-12-03 11:09:43 error https://web.archive.org/web/20200419120505id_/https://dillonschools.org/apps/jobs/show_job.jsp?REC_ID=19523 None <urlopen error timed out>
+2026-12-03 11:14:05 error https://web.archive.org/web/20200517171806id_/https://dillonschools.org/apps/jobs/ None <urlopen error timed out>
+2026-12-03 11:19:14 error https://web.archive.org/web/20200617192104id_/https://www.dillonschools.org/ourpages/auto/2020/6/3/47020841/External%20Vacancy%20Announcement%201st%20 None <urlopen error timed out>
+2026-12-03 11:23:45 error https://web.archive.org/web/20200907072009id_/https://www.dillonschools.org/apps/jobs/ None <urlopen error timed out>
+2026-12-03 11:30:17 error https://web.archive.org/web/20201007203754id_/https://www.dillonschools.org/ourpages/auto/2020/9/28/54526288/Vacancy%20Announcement%20-%20Student%20In None <urlopen error timed out>
+2026-12-03 11:39:52 error https://web.archive.org/web/20210402045402id_/https://dillonschools.org/apps/jobs/show_job.jsp?REC_ID=20130 None <urlopen error timed out>
+2026-12-03 11:41:52 == stopping: chunk time limit (rerun to resume)
