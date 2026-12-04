@@ -2437,3 +2437,44 @@
 2026-12-03 22:19:47 error https://web.archive.org/web/20210103085038id_/http://www.ekalaka.net/index.php/staff/human-resources?contrast=highcontrast3 None <urlopen error [Errno 111] Connection refused>
 2026-12-03 22:22:52 error https://web.archive.org/web/20210103085220id_/http://www.ekalaka.net/index.php/staff/human-resources?width=fixed&format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
 2026-12-03 22:24:52 == stopping: chunk time limit (rerun to resume)
+2026-12-03 22:25:50 == run start: queue 69326, done 16670, to do 52655
+2026-12-03 22:26:52 error https://web.archive.org/web/20210103085328id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=70 503 HTTP Error 503: Service Unavailable
+2026-12-03 22:29:53 error https://web.archive.org/web/20210103085517id_/http://www.ekalaka.net/index.php/staff/human-resources?fontsize=100&format=feed&type=rss 503 HTTP Error 503: Service Unavailable
+2026-12-03 22:34:48 error https://web.archive.org/web/20210103090327id_/http://www.ekalaka.net/index.php/staff/human-resources/applications?fontsize=100 503 HTTP Error 503: Service Unavailable
+2026-12-03 22:37:54 error https://web.archive.org/web/20210103090713id_/http://www.ekalaka.net/index.php/staff/human-resources/applications-classified?contrast=highcontrast2 503 HTTP Error 503: Service Unavailable
+2026-12-03 22:48:14 progress 100 this run; 16770 of 69326
+2026-12-03 23:01:46 progress 200 this run; 16870 of 69326
+2026-12-03 23:12:59 progress 300 this run; 16970 of 69326
+2026-12-03 23:21:37 progress 400 this run; 17070 of 69326
+2026-12-03 23:31:08 progress 500 this run; 17170 of 69326
+2026-12-03 23:40:13 progress 600 this run; 17270 of 69326
+2026-12-03 23:49:21 progress 700 this run; 17370 of 69326
+2026-12-03 23:58:55 progress 800 this run; 17470 of 69326
+2026-12-04 00:08:22 progress 900 this run; 17570 of 69326
+2026-12-04 00:18:17 progress 1000 this run; 17670 of 69326
+2026-12-04 00:27:44 progress 1100 this run; 17770 of 69326
+2026-12-04 00:37:02 progress 1200 this run; 17870 of 69326
+2026-12-04 00:45:54 progress 1300 this run; 17970 of 69326
+2026-12-04 00:55:10 progress 1400 this run; 18070 of 69326
+2026-12-04 01:04:25 progress 1500 this run; 18170 of 69326
+2026-12-04 01:14:05 progress 1600 this run; 18270 of 69326
+2026-12-04 01:23:45 progress 1700 this run; 18370 of 69326
+2026-12-04 01:33:28 progress 1800 this run; 18470 of 69326
+2026-12-04 01:42:40 progress 1900 this run; 18570 of 69326
+2026-12-04 01:51:49 progress 2000 this run; 18670 of 69326
+2026-12-04 02:01:32 progress 2100 this run; 18770 of 69326
+2026-12-04 02:11:16 progress 2200 this run; 18870 of 69326
+2026-12-04 02:21:01 progress 2300 this run; 18970 of 69326
+2026-12-04 02:30:31 progress 2400 this run; 19070 of 69326
+2026-12-04 02:39:49 progress 2500 this run; 19170 of 69326
+2026-12-04 02:49:22 progress 2600 this run; 19270 of 69326
+2026-12-04 02:58:56 progress 2700 this run; 19370 of 69326
+2026-12-04 03:00:31 error https://web.archive.org/web/20221206065832id_/https://www.ftsd.org/documents/departments/counseling-and-career-services/150631 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 03:04:31 error https://web.archive.org/web/20221206065832id_/https://www.ftsd.org/documents/departments/counseling-and-career-services/150631 None <urlopen error timed out>
+2026-12-04 03:17:29 error https://web.archive.org/web/20230608074401id_/https://www.ftsd.org/documents/departments/counseling-and-career-services/registration-materials/150635 None <urlopen error timed out>
+2026-12-04 03:21:29 error https://web.archive.org/web/20230608074401id_/https://www.ftsd.org/documents/departments/counseling-and-career-services/registration-materials/150635 None <urlopen error timed out>
+2026-12-04 03:26:38 progress 2800 this run; 19470 of 69326
+2026-12-04 03:32:19 error https://web.archive.org/web/20241205225133id_/https://www.ftsd.org/documents/employment/152621 None <urlopen error timed out>
+2026-12-04 03:36:19 error https://web.archive.org/web/20241205225133id_/https://www.ftsd.org/documents/employment/152621 None <urlopen error timed out>
+2026-12-04 03:42:20 error https://web.archive.org/web/20241205225133id_/https://www.ftsd.org/documents/employment/152621 None <urlopen error timed out>
+2026-12-04 03:42:20 == stopping: throttled 3 times in a row (rerun to resume)
