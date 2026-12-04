@@ -2708,3 +2708,112 @@
 2026-12-04 14:34:18 error https://web.archive.org/web/20220501223235id_/https://helenaschools.org/departments/human-resources/join-our-team/ None <urlopen error [Errno 111] Connection refused>
 2026-12-04 14:37:00 error https://web.archive.org/web/20220502012040id_/https://helenaschools.org/notice-of-trustee-vacancies-12_10_21/ None <urlopen error [Errno 111] Connection refused>
 2026-12-04 14:39:00 == stopping: chunk time limit (rerun to resume)
+2026-12-04 14:39:58 priority srvs.k12.mt.us/apps/pages/index.jsp?uREC_ID=628624 0 versions
+2026-12-04 14:39:58 == run start: queue 69326, done 21040, to do 48285
+2026-12-04 14:40:27 error https://web.archive.org/web/20220502034041id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 14:43:18 error https://web.archive.org/web/20220521082014id_/https://helenaschools.org/departments/human-resources/employee-portal/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 14:46:17 error https://web.archive.org/web/20220522223305id_/https://hhs.helenaschools.org/counseling-and-career-guidance/suicide-awareness/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 14:49:04 error https://web.archive.org/web/20220522234553id_/https://hhs.helenaschools.org/counseling-and-career-guidance/resources-for-parents/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 14:51:49 error https://web.archive.org/web/20220527055531id_/https://helenaschools.org/departments/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 14:54:33 error https://web.archive.org/web/20220602011237id_/https://helenaschools.org/departments/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 14:57:11 error https://web.archive.org/web/20220602011932id_/https://helenaschools.org/departments/human-resources/join-our-team/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:00:11 error https://web.archive.org/web/20220602074240id_/https://helenaschools.org/departments/human-resources/pcap-information-forms/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:02:51 error https://web.archive.org/web/20220602074331id_/https://helenaschools.org/departments/human-resources/non-discrimination-notice/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:05:28 error https://web.archive.org/web/20220624214625id_/https://hhs.helenaschools.org/counseling-and-career-guidance/act-advanced-placement-and-psat-nmsqt-infor None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:08:49 error https://web.archive.org/web/20220624232404id_/https://hhs.helenaschools.org/counseling-and-career-guidance/job-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:11:36 error https://web.archive.org/web/20220703092051id_/https://helenaschools.org/departments/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:14:21 error https://web.archive.org/web/20220703105125id_/https://helenaschools.org/departments/human-resources/substitute-information/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:17:16 error https://web.archive.org/web/20220703105410id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:20:26 error https://web.archive.org/web/20220802073328id_/https://helenaschools.org/notice-of-trustee-vacancies-12_10_21/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:23:48 error https://web.archive.org/web/20220812182508id_/https://chs.helenaschools.org/2022/03/14/congratulations-to-chs-science-bowl-team-great-job-at-state/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:26:49 error https://web.archive.org/web/20220902101823id_/https://helenaschools.org/notice-of-trustee-vacancies-12_10_21/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:29:20 progress 100 this run; 21140 of 69326
+2026-12-04 15:30:00 error https://web.archive.org/web/20220902134241id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 15:34:00 error https://web.archive.org/web/20220902134241id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ None <urlopen error timed out>
+2026-12-04 15:40:00 error https://web.archive.org/web/20220902134241id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ None <urlopen error timed out>
+2026-12-04 15:46:00 gave up https://web.archive.org/web/20220902134241id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/
+2026-12-04 15:46:05 error https://web.archive.org/web/20220925232341id_/https://chs.helenaschools.org/about/chs-course-registration/course-catalog/specialized-courses/8530-assi 503 HTTP Error 503: Service Unavailable
+2026-12-04 15:46:05 == stopping: throttled 3 times in a row (rerun to resume)
+2026-12-04 16:01:06 == run start: queue 69326, done 21144, to do 48181
+2026-12-04 16:01:11 error https://web.archive.org/web/20220902134241id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ 503 HTTP Error 503: Service Unavailable
+2026-12-04 16:03:16 error https://web.archive.org/web/20220902134241id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ 503 HTTP Error 503: Service Unavailable
+2026-12-04 16:07:21 error https://web.archive.org/web/20220902134241id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ 503 HTTP Error 503: Service Unavailable
+2026-12-04 16:07:21 == stopping: throttled 3 times in a row (rerun to resume)
+2026-12-04 16:22:21 == run start: queue 69326, done 21144, to do 48181
+2026-12-04 16:22:27 error https://web.archive.org/web/20220902134241id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ 503 HTTP Error 503: Service Unavailable
+2026-12-04 16:24:32 error https://web.archive.org/web/20220902134241id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ 503 HTTP Error 503: Service Unavailable
+2026-12-04 16:28:37 error https://web.archive.org/web/20220902134241id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ 503 HTTP Error 503: Service Unavailable
+2026-12-04 16:28:37 == stopping: throttled 3 times in a row (rerun to resume)
+2026-12-04 16:43:37 == run start: queue 69326, done 21144, to do 48181
+2026-12-04 16:44:45 error https://web.archive.org/web/20221001232625id_/https://hhs.helenaschools.org/counseling-and-career-guidance/parent-nights/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 16:47:33 error https://web.archive.org/web/20221002001056id_/https://hhs.helenaschools.org/counseling-and-career-guidance/registration-materials/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 16:50:12 error https://web.archive.org/web/20221002002803id_/https://hhs.helenaschools.org/counseling-and-career-guidance/trades-apprenticeships/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 16:53:10 error https://web.archive.org/web/20221002010239id_/https://hhs.helenaschools.org/counseling-and-career-guidance/grief-support-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 16:56:29 error https://web.archive.org/web/20221002095116id_/https://helenaschools.org/departments/human-resources/pcap-information-forms/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 16:59:23 error https://web.archive.org/web/20221002140648id_/https://helenaschools.org/?dm=f1a91aacd82b4e01f669f7a7671b1a1f&action=load&blogid=31&siteid=1&t=61965187 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:02:15 error https://web.archive.org/web/20221004133448id_/https://helenaschools.org/departments/human-resources/substitute-information/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:05:08 error https://web.archive.org/web/20221102174852id_/https://helenaschools.org/departments/human-resources/substitute-information/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:08:00 error https://web.archive.org/web/20221102175418id_/https://helenaschools.org/departments/human-resources/pcap-information-forms/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:10:38 error https://web.archive.org/web/20221201195444id_/https://helenaschools.org/departments/human-resources/non-discrimination-notice/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:13:19 error https://web.archive.org/web/20221209051128id_/https://hhs.helenaschools.org/counseling-and-career-guidance/suicide-awareness/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:16:10 error https://web.archive.org/web/20230102105703id_/https://helenaschools.org/departments/human-resources/join-our-team/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:18:58 error https://web.archive.org/web/20230102183729id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:21:49 error https://web.archive.org/web/20230103023948id_/https://helenaschools.org/2022/12/07/notice-of-trustee-vacancies/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:24:29 error https://web.archive.org/web/20230128044018id_/https://hhs.helenaschools.org/departments/career-and-technical-education/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:27:05 error https://web.archive.org/web/20230207014414id_/https://helenaschools.org/2022/12/07/notice-of-trustee-vacancies/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:30:02 error https://web.archive.org/web/20230320125414id_/https://hhs.helenaschools.org/counseling-and-career-guidance/junior-parent-night/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:33:13 error https://web.archive.org/web/20230324211747id_/https://helenaschools.org/departments/human-resources/pcap-information-forms/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:35:31 progress 100 this run; 21244 of 69326
+2026-12-04 17:35:59 error https://web.archive.org/web/20230325132600id_/https://hhs.helenaschools.org/counseling-and-career-guidance/suicide-awareness/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:39:33 error https://web.archive.org/web/20230325143728id_/https://hhs.helenaschools.org/counseling-and-career-guidance/resources-for-parents/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:42:38 error https://web.archive.org/web/20230328013739id_/https://hhs.helenaschools.org/counseling-and-career-guidance/parent-nights/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:45:16 error https://web.archive.org/web/20230328021751id_/https://hhs.helenaschools.org/counseling-and-career-guidance/senior-parent-night/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:48:12 error https://web.archive.org/web/20230328022946id_/https://hhs.helenaschools.org/counseling-and-career-guidance/internships/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:52:31 error https://web.archive.org/web/20230602074135id_/https://helenaschools.org/departments/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:55:40 error https://web.archive.org/web/20230603234440id_/https://helenaschools.org/departments/human-resources/pcap-information-forms/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 17:58:24 error https://web.archive.org/web/20230603234732id_/https://helenaschools.org/departments/human-resources/non-discrimination-notice/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:01:04 error https://web.archive.org/web/20230604031932id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:04:34 error https://web.archive.org/web/20230703143259id_/https://helenaschools.org/departments/human-resources/tuition-and-fees-reimbursement/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:07:31 error https://web.archive.org/web/20230925184006id_/https://hhs.helenaschools.org/counseling-and-career-guidance/new-student-information/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:10:23 error https://web.archive.org/web/20230925191527id_/https://hhs.helenaschools.org/counseling-and-career-guidance/college-planning/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:12:59 error https://web.archive.org/web/20230925195528id_/https://hhs.helenaschools.org/counseling-and-career-guidance/registration-materials/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:15:35 error https://web.archive.org/web/20230925200156id_/https://hhs.helenaschools.org/counseling-and-career-guidance/internships/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:18:22 error https://web.archive.org/web/20230925203949id_/https://hhs.helenaschools.org/wp-content/uploads/sites/20/2023/09/Meta-Major-Career-Panel-Schedule-AY-23 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:21:09 error https://web.archive.org/web/20230928064430id_/https://helenaschools.org/departments/human-resources/pcap-information-forms/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:23:45 error https://web.archive.org/web/20231201060819id_/https://helenaschools.org/departments/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:26:41 error https://web.archive.org/web/20231201140836id_/https://chs.helenaschools.org/extracurricular/clubs-activities/fccla-family-career-community-leaders-of- None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:29:13 progress 200 this run; 21344 of 69326
+2026-12-04 18:29:43 error https://web.archive.org/web/20231208094607id_/https://hhs.helenaschools.org/counseling-and-career-guidance/trades-apprenticeships/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:32:29 error https://web.archive.org/web/20240201233302id_/https://helenaschools.org/departments/human-resources/join-our-team/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:35:33 error https://web.archive.org/web/20240405012610id_/https://helenaschools.org/departments/human-resources/join-our-team/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:38:27 error https://web.archive.org/web/20240412175316id_/https://helenaschools.org/departments/human-resources/substitute-information/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:41:23 error https://web.archive.org/web/20240418014621id_/https://hhs.helenaschools.org/counseling-and-career-guidance/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:44:22 error https://web.archive.org/web/20240520082830id_/https://hhs.helenaschools.org/counseling-and-career-guidance/parent-nights/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:47:08 error https://web.archive.org/web/20240520091119id_/https://hhs.helenaschools.org/counseling-and-career-guidance/scholarship-list/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:49:53 error https://web.archive.org/web/20240520094553id_/https://hhs.helenaschools.org/counseling-and-career-guidance/resources-for-parents/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:52:29 error https://web.archive.org/web/20240520095342id_/https://hhs.helenaschools.org/counseling-and-career-guidance/grief-support-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:55:16 error https://web.archive.org/web/20240621212350id_/https://helenaschools.org/departments/human-resources/join-our-team/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 18:58:05 error https://web.archive.org/web/20240701014755id_/https://hhs.helenaschools.org/wp-content/uploads/sites/20/2021/02/Health-Careers.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:00:45 error https://web.archive.org/web/20240725153224id_/https://helenaschools.org/departments/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:03:31 error https://web.archive.org/web/20240803105921id_/https://helenaschools.org/departments/human-resources/join-our-team/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:06:07 error https://web.archive.org/web/20240808130139id_/https://helenaschools.org/departments/human-resources/pcap-information-forms/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:08:43 error https://web.archive.org/web/20240808145532id_/https://helenaschools.org/wp-content/uploads/2024/02/5040-Personnel-Records-.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:11:33 error https://web.archive.org/web/20240906043519id_/https://helenaschools.org/departments/human-resources/non-discrimination-notice/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:14:29 error https://web.archive.org/web/20240911175925id_/https://chs.helenaschools.org/extracurricular/clubs-activities/fccla-family-career-community-leaders-of- None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:17:18 error https://web.archive.org/web/20241003222510id_/https://hhs.helenaschools.org/counseling-and-career-guidance/parent-nights/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:20:17 error https://web.archive.org/web/20241003231809id_/https://hhs.helenaschools.org/counseling-and-career-guidance/trades-apprenticeships/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:22:56 error https://web.archive.org/web/20241003234611id_/https://hhs.helenaschools.org/counseling-and-career-guidance/summer-programs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:25:36 error https://web.archive.org/web/20241003235325id_/https://hhs.helenaschools.org/counseling-and-career-guidance/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:28:35 progress 300 this run; 21444 of 69326
+2026-12-04 19:28:51 error https://web.archive.org/web/20241003235406id_/https://hhs.helenaschools.org/counseling-and-career-guidance/sharpen-your-study-habits/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:31:50 error https://web.archive.org/web/20241010194200id_/https://chs.helenaschools.org/about/chs-course-registration/course-catalog/specialized-courses/8530-assi None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:35:05 error https://web.archive.org/web/20241108124341id_/https://hhs.helenaschools.org/departments/career-and-technical-education/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:37:45 error https://web.archive.org/web/20241204145514id_/https://hhs.helenaschools.org/counseling-and-career-guidance/current-new-student-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:40:45 error https://web.archive.org/web/20250113060158id_/https://hhs.helenaschools.org/counseling-and-career-guidance/act-advanced-placement-and-psat-nmsqt-infor None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:43:32 error https://web.archive.org/web/20250113064642id_/https://hhs.helenaschools.org/counseling-and-career-guidance/summer-school-information/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:46:30 error https://web.archive.org/web/20250113071609id_/https://hhs.helenaschools.org/counseling-and-career-guidance/trades-apprenticeships/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:49:13 error https://web.archive.org/web/20250113080456id_/https://hhs.helenaschools.org/counseling-and-career-guidance/career-post-secondary-planning/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:52:47 error https://web.archive.org/web/20250210220524id_/https://hhs.helenaschools.org/counseling-and-career-guidance/parent-nights/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:55:24 error https://web.archive.org/web/20250210232444id_/https://hhs.helenaschools.org/counseling-and-career-guidance/college-planning/college-visits/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 19:58:08 error https://web.archive.org/web/20250215011033id_/https://helenaschools.org/departments/human-resources/employee-portal/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 20:00:08 == stopping: chunk time limit (rerun to resume)
