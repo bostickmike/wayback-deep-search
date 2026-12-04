@@ -58,7 +58,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A extracted fetched.tsv fetch_pages.log
-          for f in failed.tsv queue_extra.tsv applitrack_done.txt FETCH_FINISHED; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in failed.tsv queue_extra.tsv applitrack_done.txt cdx_priority_done.txt FETCH_FINISHED; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -q -m "Wayback page fetch progress: $(wc -l < fetched.tsv 2>/dev/null || echo 0) versions handled"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done

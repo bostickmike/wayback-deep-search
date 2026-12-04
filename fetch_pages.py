@@ -6,7 +6,8 @@ extract.py, and dropped: no page body is written anywhere. Versions with the sam
 
 Stage A: for each AppliTrack board (applitrack_slugs.txt), ask the CDX index for its archived job-listing pages
 (onlineapp/jobpostings/Output.asp: the titles that the board's front page loads by script) -> queue_extra.tsv.
-Stage B: fetch in order pay documents, single posting pages, AppliTrack listings, then vacancy pages.
+Stage A2: URL prefixes in cdx_priority.txt (one-off lookups) -> queue_extra.tsv, fetched before the rest.
+Stage B: fetch in order priority pages, pay documents, single posting pages, AppliTrack listings, then vacancy pages.
 
 Outputs (per target, so no file grows past GitHub's limits):
   extracted/pages/<target>.tsv  one row per fetched version: status, size, sha1, title, counts, note
@@ -76,11 +77,31 @@ for slug in slugs:
     with open('applitrack_done.txt', 'a') as d: d.write(slug + '\n')
     log('applitrack', slug, len(data[1:]) if data else 0, 'listing versions')
 
+# ---- stage A2: priority pages (cdx_priority.txt: target<TAB>url prefix; queued ahead of everything else) -------
+done_p = set(l.strip() for l in open('cdx_priority_done.txt')) if os.path.exists('cdx_priority_done.txt') else set()
+prio = [l.rstrip('\n').split('\t') for l in open('cdx_priority.txt') if l.strip() and not l.startswith('#')] \
+    if os.path.exists('cdx_priority.txt') else []
+for target, prefix in prio:
+    if prefix in done_p: continue
+    q = [('url', prefix), ('matchType', 'prefix'), ('output', 'json'), ('fl', 'timestamp,original,mimetype,digest'),
+         ('filter', 'statuscode:200'), ('collapse', 'digest'), ('limit', '20000')]
+    status, body = request('https://web.archive.org/cdx/search/cdx?' + urllib.parse.urlencode(q), 240)
+    if status != 200: log('priority cdx failed', prefix, status); continue
+    data = json.loads(body) if body.strip() else []
+    new = not os.path.exists('queue_extra.tsv')
+    with open('queue_extra.tsv', 'a') as out:
+        if new: out.write('\t'.join(QCOLS) + '\n')
+        for ts, orig, mime, dig in data[1:]:
+            out.write('\t'.join([target, 'MT' if '.mt.' in prefix else '', 'priority', ts, orig, mime, dig,
+                                 f'https://web.archive.org/web/{ts}id_/{orig}']) + '\n')
+    with open('cdx_priority_done.txt', 'a') as d: d.write(prefix + '\n')
+    log('priority', prefix, len(data[1:]) if data else 0, 'versions')
+
 # ---- stage B: fetch and extract ----------------------------------------------------------------------------------
 queue = []
 for f in ('fetch_queue.tsv', 'queue_extra.tsv'):
     if os.path.exists(f): queue += list(csv.DictReader(open(f), delimiter='\t'))
-ORDER = {'pay': 0, 'posting_page': 1, 'applitrack_list': 2, 'vacancy': 3}
+ORDER = {'priority': -1, 'pay': 0, 'posting_page': 1, 'applitrack_list': 2, 'vacancy': 3}
 queue.sort(key=lambda r: (ORDER.get(r['class'], 9), r['target'], r['timestamp']))
 fetched = set(l.split('\t')[0].strip() for l in open('fetched.tsv')) if os.path.exists('fetched.tsv') else set()
 by_digest = {}   # digest -> target file rows already written (same content: record the version, don't refetch)

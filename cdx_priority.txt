@@ -1,0 +1,2 @@
+# target<TAB>CDX url prefix: looked up once, fetched ahead of the main queue
+srvs_k12_mt_us	srvs.k12.mt.us/apps/pages/index.jsp?uREC_ID=628624
