@@ -2478,3 +2478,117 @@
 2026-12-04 03:36:19 error https://web.archive.org/web/20241205225133id_/https://www.ftsd.org/documents/employment/152621 None <urlopen error timed out>
 2026-12-04 03:42:20 error https://web.archive.org/web/20241205225133id_/https://www.ftsd.org/documents/employment/152621 None <urlopen error timed out>
 2026-12-04 03:42:20 == stopping: throttled 3 times in a row (rerun to resume)
+2026-12-04 03:57:57 == run start: queue 69326, done 19507, to do 49818
+2026-12-04 03:58:35 error https://web.archive.org/web/20250203132245id_/https://www.ftsd.org/documents/employment/152621 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:01:24 error https://web.archive.org/web/20250713172359id_/https://www.ftsd.org/documents/employment/job-descriptions/hs-education-media-arts-teachers/152624 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:04:16 error https://web.archive.org/web/20030731095801id_/http://gallatingatewayschool.com:80/news2/jobs.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:06:56 error https://web.archive.org/web/20050507200943id_/http://www.gallatingatewayschool.com:80/news2/jobs/job1.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:09:29 error https://web.archive.org/web/20050507201459id_/http://www.gallatingatewayschool.com:80/news2/jobs/sub.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:12:01 error https://web.archive.org/web/20050930220000id_/http://www.gallatingatewayschool.com:80/news2/jobs.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:16:52 error https://web.archive.org/web/20150421214605id_/http://www.gallatingatewayschool.com/about/employment.php None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:19:37 error https://web.archive.org/web/20150912180516id_/http://www.gallatingatewayschool.com/about/job.php?jobID=8 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:22:15 error https://web.archive.org/web/20151023115954id_/http://www.gallatingatewayschool.com/media/bin/budget/Administrator%20Job%20Descriptions.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:25:51 error https://web.archive.org/web/20170626152925id_/http://gallatingatewayschool.com:80/about/employment.php None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:29:01 error https://web.archive.org/web/20190821060917id_/https://www.gallatingatewayschool.com/Employment/Athletic-Director/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:32:12 error https://web.archive.org/web/20201124224414id_/https://www.gallatingatewayschool.com/Employment/Elementary-Teacher/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:34:44 error https://web.archive.org/web/20210117222902id_/https://www.gallatingatewayschool.com/documents/Employment/Elementary%20Teacher%20Application.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:37:29 progress 100 this run; 19607 of 69326
+2026-12-04 04:38:13 error https://web.archive.org/web/20210623051554id_/https://www.gallatingatewayschool.com/Employment/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:44:16 error https://web.archive.org/web/20220126060115id_/https://www.gallatingatewayschool.com/Employment/Instructional-Paraprofessional/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:47:01 error https://web.archive.org/web/20220521065929id_/https://www.gallatingatewayschool.com/Employment/Assistant-Cook/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:51:00 error https://web.archive.org/web/20221004013009id_/https://www.gallatingatewayschool.com/documents/Employment/Elementary-Teacher.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:53:15 error https://web.archive.org/web/20221004013009id_/https://www.gallatingatewayschool.com/documents/Employment/Elementary-Teacher.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-04 04:57:48 error https://web.archive.org/web/20221004013655id_/https://www.gallatingatewayschool.com/Employment/Instructional-Paraprofessional/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:02:30 error https://web.archive.org/web/20240409024908id_/https://www.gallatingatewayschool.com/documents/Employment/Athletic-Director.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:05:03 error https://web.archive.org/web/20240505085541id_/https://www.gallatingatewayschool.com/Employment/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:07:37 error https://web.archive.org/web/20240603233427id_/https://www.gallatingatewayschool.com/Employment/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:09:48 progress 200 this run; 19707 of 69326
+2026-12-04 05:10:34 error https://web.archive.org/web/20240613030521id_/https://www.gallatingatewayschool.com/Employment/Administrative-Assistant-to-the-District-Clerk/index.ht None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:13:06 error https://web.archive.org/web/20240707014744id_/https://www.gallatingatewayschool.com/Employment/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:16:13 error https://web.archive.org/web/20240809121436id_/https://www.gallatingatewayschool.com/Employment/TeacherStudent-Support-Specialist/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:19:12 error https://web.archive.org/web/20240920105722id_/https://www.gallatingatewayschool.com/Employment/1-0-FTE-Music-Teacher/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:22:05 error https://web.archive.org/web/20241203141601id_/https://www.gallatingatewayschool.com/Employment/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:24:48 error https://web.archive.org/web/20241206071043id_/https://www.gallatingatewayschool.com/Employment/Instructional-Paraprofessional/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:30:32 error https://web.archive.org/web/20260507165054id_/https://www.gallatingatewayschool.com/Employment/Substitute-Teacher/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:33:20 error https://web.archive.org/web/20180228032849id_/http://gardiner.org:80/district/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:36:05 error https://web.archive.org/web/20240802203556id_/https://www.gardiner.org/job-openings.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:38:50 error https://web.archive.org/web/20241102175230id_/https://www.gardiner.org/job-openings.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:41:24 error https://web.archive.org/web/20250102190252id_/https://www.gardiner.org/job-openings.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:44:13 error https://web.archive.org/web/20250521054205id_/https://www.gardiner.org/uploads/1/0/2/4/102472730/certified_employment_application25-26.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:46:55 error https://web.archive.org/web/20260508151815id_/https://www.gardiner.org/page/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:49:14 progress 300 this run; 19807 of 69326
+2026-12-04 05:50:09 error https://web.archive.org/web/20150126050328id_/http://www.glendiveschools.com:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:52:43 error https://web.archive.org/web/20150523044555id_/http://glendiveschools.com:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:56:10 error https://web.archive.org/web/20170202160934id_/http://www.glendiveschools.com:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 05:59:02 error https://web.archive.org/web/20170815195140id_/http://glendiveschools.com:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:01:47 error https://web.archive.org/web/20171217175951id_/http://glendiveschools.com:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:04:34 error https://web.archive.org/web/20180608111103id_/http://www.glendiveschools.com:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:07:20 error https://web.archive.org/web/20180912174215id_/http://www.glendiveschools.com:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:10:28 error https://web.archive.org/web/20200418113436id_/https://www.glendiveschools.com/o/gps/page/current-openings--12 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:13:22 error https://web.archive.org/web/20200616145544id_/https://www.glendiveschools.com/o/gps/page/recruitment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:16:35 error https://web.archive.org/web/20201127045924id_/https://www.glendiveschools.com/o/gps/page/current-openings--12 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:19:22 error https://web.archive.org/web/20210102003229id_/https://www.glendiveschools.com/o/gps/page/recruitment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:21:56 error https://web.archive.org/web/20210202021908id_/https://www.glendiveschools.com/o/gps/page/current-openings--12 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:24:35 error https://web.archive.org/web/20210402012407id_/https://www.glendiveschools.com/o/gps/page/current-openings--12 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:27:13 error https://web.archive.org/web/20210410115114id_/https://www.glendiveschools.com/o/gps/page/recruitment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:29:47 error https://web.archive.org/web/20210514102524id_/https://www.glendiveschools.com/page/current-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:32:44 error https://web.archive.org/web/20210908161931id_/https://www.glendiveschools.com/page/current-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:35:57 progress 400 this run; 19907 of 69326
+2026-12-04 06:36:31 error https://web.archive.org/web/20220702074828id_/https://www.glendiveschools.com/page/current-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:39:20 error https://web.archive.org/web/20221102115859id_/https://www.glendiveschools.com/page/current-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:42:01 error https://web.archive.org/web/20230321013742id_/https://www.glendiveschools.com/page/current-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:44:50 error https://web.archive.org/web/20230702162718id_/https://www.glendiveschools.com/page/current-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:47:24 error https://web.archive.org/web/20240407215157id_/https://www.glendiveschools.com/page/current-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:51:31 error https://web.archive.org/web/20241111110156id_/https://www.glendiveschools.com/page/current-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:54:45 error https://web.archive.org/web/20250202205744id_/https://www.glendiveschools.com/page/recruitment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 06:57:57 error https://web.archive.org/web/20260123112334id_/https://www.glendiveschools.com/page/current-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:00:43 error https://web.archive.org/web/20260716150513id_/https://www.glendiveschools.com/page/recruitment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:03:17 error https://web.archive.org/web/20191022184713id_/https://gojhawks.com/index.php/district-information/important-clicks/employment-information None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:06:28 error https://web.archive.org/web/20220519210409id_/https://gojhawks.com/index.php/district-information/important-clicks/employment-information None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:09:27 error https://web.archive.org/web/20230324230843id_/https://gojhawks.com/district-information/important-clicks/employment-information.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:13:37 progress 500 this run; 20007 of 69326
+2026-12-04 07:14:18 error https://web.archive.org/web/20260512162955id_/https://gojhawks.com/district-information/important-clicks/employment-information.html None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:16:52 error https://web.archive.org/web/20210928064104id_/https://goshen1.org/i_want_to/apply/employment_opportunities/index.php None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:19:53 error https://web.archive.org/web/20220526195727id_/https://goshen1.org/i_want_to/apply/employment_opportunities/index.php None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:22:41 error https://web.archive.org/web/20220813093904id_/https://goshen1.org/district_offices/human_resources.php None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:25:15 error https://web.archive.org/web/20221207103333id_/https://goshen1.org/district_offices/human_resources.php None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:27:49 error https://web.archive.org/web/20230205103917id_/https://goshen1.org/about_us/career_and_technical_education_annual_public_notification_of_nondiscriminat None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:30:44 error https://web.archive.org/web/20231208182639id_/https://goshen1.org/i_want_to/apply/employment_opportunities/index.php None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:33:17 error https://web.archive.org/web/20240413150810id_/https://goshen1.org/i_want_to/apply/employment_opportunities/index.php None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:36:19 error https://web.archive.org/web/20240714033421id_/https://www.goshen1.org/district_offices/human_resources.php None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:39:11 error https://web.archive.org/web/20261023123810id_/https://www.goshen1.org/district-offices/human-resources/substitute-information None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:41:57 error https://web.archive.org/web/20241110110801id_/https://www.greybullschools.com/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:44:57 error https://web.archive.org/web/20250804065211id_/https://www.greybullschools.com/documents/resources/for-staff/job-descriptions/569721 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:48:07 error https://web.archive.org/web/20150216044225id_/http://www.growingluskleaders.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:51:16 error https://web.archive.org/web/20201129195433id_/https://www.growingluskleaders.org/o/ncsd/page/human-resources--236 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:54:14 error https://web.archive.org/web/20231201185809id_/https://www.growingluskleaders.org/page/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-04 07:57:18 error https://web.archive.org/web/20260306045804id_/https://www.growingluskleaders.org/page/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:00:06 error https://web.archive.org/web/20140806200835id_/http://www.dev.guernseysunrise.org:80/about-us/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:02:31 progress 600 this run; 20107 of 69326
+2026-12-04 08:03:25 error https://web.archive.org/web/20150220232203id_/http://www.guernseysunrise.org:80/about-us/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:06:00 error https://web.archive.org/web/20150423062537id_/http://www.guernseysunrise.org:80/about-us/human-resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:09:32 error https://web.archive.org/web/20160306090012id_/http://www.guernseysunrise.org:80/about-us/district-standards/careervocational/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:13:56 error https://web.archive.org/web/20220630033814id_/http://www.guernseysunrise.org/wp-content/uploads/2021/03/GDE-R-SUBSTITUTE-CDLASSIFIED-EMPLOYMENT.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:16:45 error https://web.archive.org/web/20220630040210id_/http://www.guernseysunrise.org/wp-content/uploads/2021/03/GCP-PROFESSIONAL-STAFF-RESIGNATION-AND-TERMINA None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:19:27 error https://web.archive.org/web/20220630043428id_/http://www.guernseysunrise.org/wp-content/uploads/2021/03/GBA-EQUAL-EMPLOYMENT-OPPORTUNITY-TITLE-1X-IMMI None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:23:59 error https://web.archive.org/web/20250126121356id_/https://www.guernseysunrise.org/o/pcsd/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:27:14 error https://web.archive.org/web/20251018072934id_/https://www.guernseysunrise.org/documents/employment/522907 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:30:04 error https://web.archive.org/web/20260419084102id_/https://www.guernseysunrise.org/o/pcsd/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:33:30 progress 700 this run; 20207 of 69326
+2026-12-04 08:34:05 error https://web.archive.org/web/20210102131637id_/http://heartbutteschool.com/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:36:38 error https://web.archive.org/web/20200517161510id_/http://www.helenaflats.org/documents/Certified%20teaching%20position20-21.docx None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:39:24 error https://web.archive.org/web/20210201222230id_/https://www.helenaflats.org/documents/Certified%20teaching%20positions2019.docx None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:41:57 error https://web.archive.org/web/20210501192349id_/https://helenaflats.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:44:30 error https://web.archive.org/web/20210801154259id_/https://www.helenaflats.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:47:09 error https://web.archive.org/web/20211008184737id_/https://www.helenaflats.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:49:49 error https://web.archive.org/web/20220501225719id_/https://www.helenaflats.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:52:41 error https://web.archive.org/web/20220702071434id_/https://www.helenaflats.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:55:15 error https://web.archive.org/web/20220902000642id_/https://www.helenaflats.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 08:57:51 error https://web.archive.org/web/20221002031632id_/https://www.helenaflats.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-04 09:00:24 error https://web.archive.org/web/20230602093855id_/https://www.helenaflats.org/documents/school/employment/396880 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 09:03:48 error https://web.archive.org/web/20240903093217id_/https://www.helenaflats.org/documents/school/employment/396880 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 09:06:24 error https://web.archive.org/web/20241002211711id_/https://www.helenaflats.org/documents/school/forms/employment/397094 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 09:09:35 error https://web.archive.org/web/20241104021622id_/https://www.helenaflats.org/documents/school/employment/11/3/-114.2405249 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 09:13:03 error https://web.archive.org/web/20241205060808id_/https://www.helenaflats.org/documents/school/employment/12/3/12/3/2024 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 09:16:30 error https://web.archive.org/web/20250104144327id_/https://www.helenaflats.org/documents/school/forms/employment/1/3/2025 None <urlopen error [Errno 111] Connection refused>
+2026-12-04 09:18:30 == stopping: chunk time limit (rerun to resume)
