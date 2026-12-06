@@ -1,0 +1,5 @@
+arm	gap_s	backoff_s	note
+A	5	120	baseline: the pacing used through 2026-12-06
+B	15	120	slower requests, same wait after a failure
+C	15	300	slower requests, longer wait after a failure
+D	30	300	slowest

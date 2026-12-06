@@ -14,8 +14,12 @@ Outputs (per target, so no file grows past GitHub's limits):
   extracted/lines/<target>.tsv  one row per candidate line: kind (job/pay), text, date in text, link
   fetched.tsv                   wayback_url of every version handled (resume list); log: fetch_pages.log
   failed.tsv                    one line per failed try; a version that failed in two runs is left out
-Polite: 5 s between requests, backs off on 429/503/504, stops after 3 throttled answers in a row; DEADLINE (epoch
+Polite: GAP s between requests, backs off on 429/503/504, stops after 3 throttled answers in a row; DEADLINE (epoch
 seconds, set by the workflow) ends a run between requests. Run: python3 -I fetch_pages.py
+
+Pacing experiment (from 2026-12-06): each GitHub run takes one arm of pace_arms.tsv in turn (gap between requests,
+wait after a failed try), and every invocation appends its counts to pace_stats.tsv, so the arms' fetch rates and
+refusal rates can be compared. Outside Actions (no GITHUB_RUN_ID) the first arm is used.
 """
 import csv, hashlib, json, os, re, sys, time, urllib.parse, urllib.request
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
@@ -28,30 +32,61 @@ MAX_BYTES = 25 * 1024 * 1024
 LOG = open('fetch_pages.log', 'a')
 def log(*a): print(time.strftime('%F %T'), *a, file=LOG, flush=True)
 
+# ---- pacing arm --------------------------------------------------------------------------------------------------
+ARMS = list(csv.DictReader(open('pace_arms.tsv'), delimiter='\t'))
+RUN_ID = os.environ.get('GITHUB_RUN_ID', 'local')
+SCOLS = ['run_id', 'arm', 'gap_s', 'backoff_s', 'start_utc', 'end_utc', 'seconds', 'versions_handled', 'requests',
+         'ok', 'refused', 'timed_out', 'other_errors', 'gave_up', 'end_reason']
+prior = list(csv.DictReader(open('pace_stats.tsv'), delimiter='\t')) if os.path.exists('pace_stats.tsv') else []
+same = [r['arm'] for r in prior if r['run_id'] == RUN_ID]
+runs = list(dict.fromkeys(r['run_id'] for r in prior if r['run_id'] != 'local'))
+ARM = next((a for a in ARMS if a['arm'] == same[0]), None) if same else None
+if ARM is None: ARM = ARMS[0] if RUN_ID == 'local' else ARMS[len(runs) % len(ARMS)]
+GAP, BACKOFF = float(ARM['gap_s']), float(ARM['backoff_s'])
+STATS = dict(run_id=RUN_ID, arm=ARM['arm'], gap_s=ARM['gap_s'], backoff_s=ARM['backoff_s'],
+             start_utc=time.strftime('%F %T', time.gmtime()), versions_handled=0, requests=0, ok=0, refused=0,
+             timed_out=0, other_errors=0, gave_up=0, end_reason='')
+T0 = time.time()
+def write_stats():
+    STATS['end_utc'] = time.strftime('%F %T', time.gmtime()); STATS['seconds'] = round(time.time() - T0)
+    new = not os.path.exists('pace_stats.tsv')
+    with open('pace_stats.tsv', 'a', newline='') as out:
+        w = csv.writer(out, delimiter='\t', lineterminator='\n')
+        if new: w.writerow(SCOLS)
+        w.writerow([STATS.get(c, '') for c in SCOLS])
+import atexit; atexit.register(write_stats)
+log(f'== pacing arm {ARM["arm"]}: {GAP:g} s between requests, {BACKOFF:g} s wait after a failed try')
+
 throttled = 0
 def request(url, timeout=120):
     """(status, body) or (None, None) after 3 failed tries; exits on deadline or 3 throttles in a row."""
     global throttled
     for k in range(3):
         if DEADLINE and time.time() > DEADLINE:
+            STATS['end_reason'] = 'deadline'
             log('== stopping: chunk time limit (rerun to resume)'); sys.exit(0)
+        STATS['requests'] += 1
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
                 body = r.read(MAX_BYTES + 1)
                 status = r.status
-            throttled = 0; time.sleep(5)
+            throttled = 0; STATS['ok'] += 1; time.sleep(GAP)
             return status, body
         except urllib.error.HTTPError as e:
             if e.code in (404, 403, 410):   # capture missing or blocked: a result, not a failure
-                throttled = 0; time.sleep(5); return e.code, b''
+                throttled = 0; STATS['ok'] += 1; time.sleep(GAP); return e.code, b''
             code = e.code; msg = str(e)
         except Exception as e:
             code = None; msg = str(e)
         log('error', url[:150], code, msg[:120])
+        kind = 'refused' if 'refused' in msg.lower() else 'timed_out' if 'timed out' in msg.lower() else 'other_errors'
+        STATS[kind] += 1
         if code in (429, 503, 504) or 'timed out' in msg.lower() or 'offline' in msg.lower():
             throttled += 1
-            if throttled >= 3: log('== stopping: throttled 3 times in a row (rerun to resume)'); sys.exit(0)
-        time.sleep(120 * (k + 1))
+            if throttled >= 3:
+                STATS['end_reason'] = 'throttled'
+                log('== stopping: throttled 3 times in a row (rerun to resume)'); sys.exit(0)
+        time.sleep(BACKOFF * (k + 1))
     return None, None
 
 def safe(name): return re.sub(r'[^A-Za-z0-9]+', '_', name).strip('_')[:80] or 'unknown'
@@ -142,7 +177,7 @@ for r in todo:
     else:
         status, body = request(url)
         if status is None:
-            log('gave up', url[:150])
+            log('gave up', url[:150]); STATS['gave_up'] += 1
             with open('failed.tsv', 'a') as d: d.write(f"{url}\t{time.strftime('%F %T')}\n")
             continue
         page['http_status'] = status
@@ -158,7 +193,8 @@ for r in todo:
         append(f'extracted/pages/{name}.tsv', PCOLS, [page])
         if dig: by_digest[dig] = url
     with open('fetched.tsv', 'a') as d: d.write(f"{url}\t{dig}\n")
-    fetched.add(url); n += 1
+    fetched.add(url); n += 1; STATS['versions_handled'] = n
     if n % 100 == 0: log('progress', n, 'this run;', len(fetched), 'of', len(queue))
 left = {q['wayback_url'] for q in queue} - fetched - gave_up
+STATS['end_reason'] = 'finished' if not left else 'queue pass done'
 log('== finished: every queued version fetched' if not left else f'== run end: {len(left)} left')
