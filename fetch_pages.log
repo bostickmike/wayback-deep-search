@@ -3757,3 +3757,52 @@
 2026-12-06 14:44:11 error https://web.archive.org/web/20090113215552id_/http://www.helena.k12.mt.us:80/parents/recruitm/index.dhtm None <urlopen error [Errno 111] Connection refused>
 2026-12-06 14:46:48 error https://web.archive.org/web/20090125012503id_/http://denton.k12.mt.us:80/job_openings.htm None <urlopen error [Errno 111] Connection refused>
 2026-12-06 14:49:11 == stopping: chunk time limit (rerun to resume)
+2026-12-06 14:49:39 == pacing arm B: 15 s between requests, 120 s wait after a failed try
+2026-12-06 14:49:39 == run start: queue 69326, done 25242, to do 44082
+2026-12-06 14:56:10 error https://web.archive.org/web/20090225061659id_/http://www.belgrade.k12.mt.us:80/admin/employment.html None <urlopen error timed out>
+2026-12-06 15:01:53 error https://web.archive.org/web/20090226052435id_/http://denton.k12.mt.us:80/job_openings.htm None <urlopen error timed out>
+2026-12-06 15:07:40 error https://web.archive.org/web/20090303234230id_/http://www.havre.k12.mt.us:80/jobs/jobs.htm None <urlopen error timed out>
+2026-12-06 15:13:39 error https://web.archive.org/web/20090304001324id_/http://www.havre.k12.mt.us:80/jobs/newpage16.htm None <urlopen error timed out>
+2026-12-06 15:17:57 error https://web.archive.org/web/20090304002955id_/http://www.havre.k12.mt.us:80/jobs/newpage1.htm None <urlopen error timed out>
+2026-12-06 15:22:15 error https://web.archive.org/web/20090304003000id_/http://www.havre.k12.mt.us:80/jobs/newpage13.htm None <urlopen error timed out>
+2026-12-06 15:26:49 error https://web.archive.org/web/20090304003010id_/http://www.havre.k12.mt.us:80/jobs/newpage19.htm None <urlopen error timed out>
+2026-12-06 15:31:07 error https://web.archive.org/web/20090304003015id_/http://www.havre.k12.mt.us:80/jobs/newpage2.htm None <urlopen error timed out>
+2026-12-06 15:35:42 error https://web.archive.org/web/20090304003025id_/http://www.havre.k12.mt.us:80/jobs/newpage4.htm None <urlopen error timed out>
+2026-12-06 15:40:18 error https://web.archive.org/web/20090304003035id_/http://www.havre.k12.mt.us:80/jobs/substitutes.htm None <urlopen error timed out>
+2026-12-06 15:44:55 error https://web.archive.org/web/20090304140821id_/http://www.laurel.k12.mt.us:80/~hs/counselorcorner/anotherrevision/cc_careers.shtml None <urlopen error timed out>
+2026-12-06 16:03:33 error https://web.archive.org/web/20090315221223id_/http://www.gfps.k12.mt.us:80/Departments/HumanResources/HumanResources.html None <urlopen error timed out>
+2026-12-06 16:12:04 error https://web.archive.org/web/20090323051341id_/http://www.havre.k12.mt.us:80/jobs/job1.html None <urlopen error timed out>
+2026-12-06 16:18:02 error https://web.archive.org/web/20090323051707id_/http://www.havre.k12.mt.us:80/jobs/newpage5.htm None <urlopen error timed out>
+2026-12-06 16:22:19 error https://web.archive.org/web/20090324013518id_/http://www.havre.k12.mt.us:80/jobs/newpage110.htm None <urlopen error timed out>
+2026-12-06 16:26:37 error https://web.archive.org/web/20090324023049id_/http://www.havre.k12.mt.us:80/jobs/newpage9.htm None <urlopen error timed out>
+2026-12-06 16:30:54 error https://web.archive.org/web/20090330021104id_/http://www.helena.k12.mt.us:80/schools/highscho/helenahi/hhsstaff/careeran/summerma/seniorma/index.dhtm None <urlopen error timed out>
+2026-12-06 16:39:25 error https://web.archive.org/web/20090430134701id_/http://www.frenchtown.k12.mt.us:80/job_listings.asp None <urlopen error timed out>
+2026-12-06 16:46:51 error https://web.archive.org/web/20090515143530id_/http://www.helena.k12.mt.us:80/parents/recruitm/index.dhtm None <urlopen error timed out>
+2026-12-06 16:51:29 error https://web.archive.org/web/20090519214304id_/http://www.corvallis.k12.mt.us:80/apps/employment/ None <urlopen error timed out>
+2026-12-06 16:56:23 error https://web.archive.org/web/20090714000710id_/http://www.helena.k12.mt.us:80/employment/currentp/index.dhtm None <urlopen error timed out>
+2026-12-06 17:02:06 error https://web.archive.org/web/20090721024612id_/http://www.gfps.k12.mt.us:80/Employment/Classified.html None <urlopen error timed out>
+2026-12-06 17:11:33 error https://web.archive.org/web/20090722062601id_/http://www.gfps.k12.mt.us:80/Employment/JobListings/Tech_Supp_Tech%20AIM%207_2009.htm None <urlopen error timed out>
+2026-12-06 17:17:16 error https://web.archive.org/web/20090722132112id_/http://www.gfps.k12.mt.us:80/Employment/Certified.html None <urlopen error timed out>
+2026-12-06 17:21:50 error https://web.archive.org/web/20090722132125id_/http://www.gfps.k12.mt.us:80/Employment/JobListings/Tech_Supp_Tech_7_2009.htm None <urlopen error timed out>
+2026-12-06 17:27:51 error https://web.archive.org/web/20090725075221id_/http://www.havre.k12.mt.us:80/jobs/newpage19.htm None <urlopen error timed out>
+2026-12-06 17:32:25 error https://web.archive.org/web/20090821214103id_/http://www.gfps.k12.mt.us:80/Employment/Employment.html None <urlopen error timed out>
+2026-12-06 17:38:25 error https://web.archive.org/web/20090901041803id_/http://www.frenchtown.k12.mt.us:80/job_listings.asp None <urlopen error timed out>
+2026-12-06 17:51:21 error https://web.archive.org/web/20091001003307id_/http://www.helena.k12.mt.us:80/schools/highscho/helenahi/hhsstaff/careeran/index.dhtm None <urlopen error timed out>
+2026-12-06 17:55:55 error https://web.archive.org/web/20091007044023id_/http://www.helena.k12.mt.us:80/parents/recruitm/index.dhtm None <urlopen error timed out>
+2026-12-06 18:00:26 error https://web.archive.org/web/20091011104253id_/http://libby.k12.mt.us:80/node/?q=employment None <urlopen error timed out>
+2026-12-06 18:10:29 error https://web.archive.org/web/20091108024007id_/http://www.gfps.k12.mt.us:80/Employment/JobListings/Early_Rd_Coach_11_09.htm None <urlopen error timed out>
+2026-12-06 18:15:00 error https://web.archive.org/web/20091206215412id_/http://www.helena.k12.mt.us:80/parents/recruitm/index.dhtm None <urlopen error timed out>
+2026-12-06 18:19:31 error https://web.archive.org/web/20091208071357id_/http://www.helena.k12.mt.us:80/employment/certifie/index.dhtm None <urlopen error timed out>
+2026-12-06 18:22:02 progress 100 this run; 25342 of 69326
+2026-12-06 18:24:02 error https://web.archive.org/web/20091211200423id_/http://www.helena.k12.mt.us:80/employment/index.dhtm None <urlopen error timed out>
+2026-12-06 18:40:44 error https://web.archive.org/web/20100108075025id_/http://www.chs.helena.k12.mt.us:80/departments/career.htm None <urlopen error timed out>
+2026-12-06 18:45:02 error https://web.archive.org/web/20100108075028id_/http://www.gfps.k12.mt.us:80/Employment/Administrative.html None <urlopen error timed out>
+2026-12-06 18:51:05 error https://web.archive.org/web/20100109040330id_/http://www.helena.k12.mt.us:80/employment/currentp/index.dhtm None <urlopen error timed out>
+2026-12-06 19:04:10 error https://web.archive.org/web/20100210125327id_/http://www.helena.k12.mt.us:80/employment/currentp/index.dhtm None <urlopen error timed out>
+2026-12-06 19:24:29 error https://web.archive.org/web/20100425063852id_/http://www.butte.k12.mt.us:80/employment.html None <urlopen error timed out>
+2026-12-06 19:31:38 error https://web.archive.org/web/20100507140242id_/http://www.broadview.k12.mt.us:80/Sports/Coop%20vacancies.htm None <urlopen error timed out>
+2026-12-06 19:36:12 error https://web.archive.org/web/20100508150321id_/http://www.butte.k12.mt.us:80/employment/SECRETARY,%20Human%20Resources.pdf None <urlopen error timed out>
+2026-12-06 19:42:12 error https://web.archive.org/web/20100607172301id_/http://www.corvallis.k12.mt.us:80/apps/employment/ None <urlopen error timed out>
+2026-12-06 19:54:31 error https://web.archive.org/web/20100608194945id_/http://www.corvallis.k12.mt.us:80/apps/employment/description.asp?ID=165 None <urlopen error timed out>
+2026-12-06 19:58:50 error https://web.archive.org/web/20100608194950id_/http://www.corvallis.k12.mt.us:80/apps/employment/description.asp?ID=166 None <urlopen error timed out>
+2026-12-06 20:11:01 == stopping: chunk time limit (rerun to resume)
