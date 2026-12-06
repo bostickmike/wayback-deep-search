@@ -1,0 +1,2 @@
+run_id	arm	gap_s	backoff_s	start_utc	end_utc	seconds	versions_handled	requests	ok	refused	timed_out	other_errors	gave_up	end_reason
+47633322387	A	5	120	2026-12-06 09:29:08	2026-12-06 14:49:11	19202	314	419	294	125	0	0	0	deadline
