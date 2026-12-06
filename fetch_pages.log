@@ -3421,3 +3421,77 @@
 2026-12-05 22:42:14 error https://web.archive.org/web/20031125073856id_/http://www.bozeman.k12.mt.us:80/personnel/sub/specneeds3.html None <urlopen error [Errno 111] Connection refused>
 2026-12-05 22:44:53 error https://web.archive.org/web/20031126123554id_/http://www.bozeman.k12.mt.us:80/personnel/sub/PDF/disc3.pdf None <urlopen error [Errno 111] Connection refused>
 2026-12-05 22:46:53 == stopping: chunk time limit (rerun to resume)
+2026-12-05 22:47:19 == run start: queue 69326, done 24202, to do 45122
+2026-12-05 22:49:42 error https://web.archive.org/web/20031126194502id_/http://www.bozeman.k12.mt.us:80/personnel/sub/PDF/specneeds8.pdf None <urlopen error timed out>
+2026-12-05 22:54:01 error https://web.archive.org/web/20031205135825id_/http://www.bps.k12.mt.us:80/jobs/app/temp_appl_files/header.htm None <urlopen error timed out>
+2026-12-05 22:58:19 error https://web.archive.org/web/20031210231106id_/http://www.bozeman.k12.mt.us:80/personnel/ None <urlopen error timed out>
+2026-12-05 23:02:41 error https://web.archive.org/web/20031218071352id_/http://suse.bigfork.k12.mt.us:80/district/jobs1.htm None <urlopen error timed out>
+2026-12-05 23:07:11 error https://web.archive.org/web/20031226053035id_/http://glasgow.k12.mt.us:80/employment/ None <urlopen error timed out>
+2026-12-05 23:11:55 error https://web.archive.org/web/20040101090920id_/http://www.bozeman.k12.mt.us:80/personnel/index.lhtml?-database=personnel&-layout=Entry&-response=%2fper None <urlopen error timed out>
+2026-12-05 23:16:26 error https://web.archive.org/web/20040105151701id_/http://www.helena.k12.mt.us:80/pdfs/2003-2004Goals/RECRUIT-SELECT-RETAIN-GOAL-10-28.pdf None <urlopen error timed out>
+2026-12-05 23:20:55 error https://web.archive.org/web/20040112184534id_/http://skyview.billings.k12.mt.us:80/?s=curriculum/specialed/careervistas2 None <urlopen error timed out>
+2026-12-05 23:25:19 error https://web.archive.org/web/20040114001637id_/http://gfps.k12.mt.us:80/job%20lists/In_district_teaching.htm None <urlopen error timed out>
+2026-12-05 23:30:03 error https://web.archive.org/web/20040127170417id_/http://www.colstrip.k12.mt.us:80/subwebs/communityed/jobs.htm None <urlopen error timed out>
+2026-12-05 23:34:21 error https://web.archive.org/web/20040201065735id_/http://cascade.k12.mt.us:80/newspaper/Jan2001/stories/summer%20job.htm None <urlopen error timed out>
+2026-12-05 23:38:43 error https://web.archive.org/web/20040204045544id_/http://www.bozeman.k12.mt.us:80/personnel/ None <urlopen error timed out>
+2026-12-05 23:43:26 error https://web.archive.org/web/20040211002243id_/http://www.ehps.k12.mt.us:80/Cenoff/jobs.html None <urlopen error timed out>
+2026-12-05 23:47:45 error https://web.archive.org/web/20040215174549id_/http://www.bozeman.k12.mt.us:80/personnel/sub/07_ProfessionalJudgment.html None <urlopen error timed out>
+2026-12-05 23:52:09 error https://web.archive.org/web/20040223190430id_/http://www.helena.k12.mt.us:80/hr/transfer.html None <urlopen error timed out>
+2026-12-05 23:56:30 error https://web.archive.org/web/20040304130837id_/http://www.lewistown.k12.mt.us:80/Technology/liaison_job_description.htm None <urlopen error timed out>
+2026-12-06 00:01:05 error https://web.archive.org/web/20040315125117id_/http://www.bps.k12.mt.us:80/jobs/descriptions/coord_media_brdcast.pdf None <urlopen error timed out>
+2026-12-06 00:05:45 error https://web.archive.org/web/20040403222155id_/http://www.denton.k12.mt.us:80/job_openings.htm None <urlopen error timed out>
+2026-12-06 00:10:55 error https://web.archive.org/web/20040415101052id_/http://jhs.k12.mt.us:80/jobs.htm None <urlopen error timed out>
+2026-12-06 00:15:25 error https://web.archive.org/web/20040428094033id_/http://www.gfps.k12.mt.us:80/job%20lists/certified.htm None <urlopen error timed out>
+2026-12-06 00:17:54 progress 100 this run; 24302 of 69326
+2026-12-06 00:19:54 error https://web.archive.org/web/20040530072342id_/http://senior.billings.k12.mt.us:80/assignments/careers/hsteacher.sxi None <urlopen error timed out>
+2026-12-06 00:24:13 error https://web.archive.org/web/20040601133414id_/http://www.helena.k12.mt.us:80/hr/jobs.php None <urlopen error timed out>
+2026-12-06 00:28:31 error https://web.archive.org/web/20040608020604id_/http://www.florence.k12.mt.us:80/High_School/CourseGuide/Careers.htm None <urlopen error timed out>
+2026-12-06 00:33:01 error https://web.archive.org/web/20040611040127id_/http://www.jhs.k12.mt.us:80/jobs.htm None <urlopen error timed out>
+2026-12-06 00:37:31 error https://web.archive.org/web/20040617163727id_/http://www.hellgate.k12.mt.us:80/bldg1/grade5/bixby/Lesson/RTF/Chap1/career.htm None <urlopen error timed out>
+2026-12-06 00:41:56 error https://web.archive.org/web/20040619182925id_/http://www.bps.k12.mt.us:80/jobs/descriptions/job_des_classified.htm None <urlopen error timed out>
+2026-12-06 00:46:19 error https://web.archive.org/web/20040620042521id_/http://www.bps.k12.mt.us:80/jobs/descriptions/job_des_teacher.htm None <urlopen error timed out>
+2026-12-06 00:50:38 error https://web.archive.org/web/20040627101331id_/http://www.billings.k12.mt.us:80/Adulted/LOC/career.html None <urlopen error timed out>
+2026-12-06 00:54:56 error https://web.archive.org/web/20040704043124id_/http://www.ehps.k12.mt.us:80/cenoff/jobs/parapro.1.htm None <urlopen error timed out>
+2026-12-06 00:59:48 error https://web.archive.org/web/20040719134021id_/http://www.frenchtown.k12.mt.us:80/job_listings.asp None <urlopen error timed out>
+2026-12-06 01:04:16 error https://web.archive.org/web/20040803170326id_/http://www.gfps.k12.mt.us:80/employment.htm None <urlopen error timed out>
+2026-12-06 01:13:00 error https://web.archive.org/web/20040807212203id_/http://www.bozeman.k12.mt.us:80/counter/counter.php?page=personnel&digit=coolset None <urlopen error timed out>
+2026-12-06 01:17:35 error https://web.archive.org/web/20040807212506id_/http://www.bozeman.k12.mt.us:80/humanresources/index.lhtml?-database=personnel&-layout=Entry&-response=% None <urlopen error timed out>
+2026-12-06 01:22:56 error https://web.archive.org/web/20040807221943id_/http://www.bps.k12.mt.us:80/jobs/05jobs/hs_principal_04-1.pdf None <urlopen error timed out>
+2026-12-06 01:29:55 error https://web.archive.org/web/20040811142823id_/http://www2.helena.k12.mt.us:80/HR/pdfs/PCAP%20Career%20Development%20Plan%20Form.PDF None <urlopen error timed out>
+2026-12-06 01:33:18 progress 200 this run; 24402 of 69326
+2026-12-06 01:35:48 error https://web.archive.org/web/20040909090413id_/http://www.helena.k12.mt.us:80/hr/jobinfo.php?id=99 None <urlopen error timed out>
+2026-12-06 01:40:06 error https://web.archive.org/web/20040909122636id_/http://www.gfps.k12.mt.us:80/job%20lists/JobPostings/Library-AVAide-PGMS.htm None <urlopen error timed out>
+2026-12-06 01:44:31 error https://web.archive.org/web/20040914095037id_/http://www.billings.k12.mt.us:80/adulted/LOC/career.html None <urlopen error timed out>
+2026-12-06 01:48:51 error https://web.archive.org/web/20040928215450id_/http://www.bozeman.k12.mt.us:80/history/community/posting.php?mode=quote&amp None <urlopen error timed out>
+2026-12-06 01:53:24 error https://web.archive.org/web/20041009212958id_/http://belgrade.k12.mt.us:80/admin/employment.html None <urlopen error timed out>
+2026-12-06 01:58:12 error https://web.archive.org/web/20041018183844id_/http://www.helena.k12.mt.us:80/hr/jobs.php None <urlopen error timed out>
+2026-12-06 02:02:38 error https://web.archive.org/web/20041024173059id_/http://www.helena.k12.mt.us:80/hr/alternativecomp.php None <urlopen error timed out>
+2026-12-06 02:07:35 error https://web.archive.org/web/20041028180543id_/http://www.colstrip.k12.mt.us:80/PBES/JOBPROGRAM_files/preview.wmf None <urlopen error timed out>
+2026-12-06 02:11:56 error https://web.archive.org/web/20041028180729id_/http://www.colstrip.k12.mt.us:80/PBES/JOBPROGRAM_files/frame.htm None <urlopen error timed out>
+2026-12-06 02:16:17 error https://web.archive.org/web/20041030145958id_/http://www.colstrip.k12.mt.us:80/PBES/JOBPROGRAM_files/master09.htm None <urlopen error timed out>
+2026-12-06 02:20:38 error https://web.archive.org/web/20041101171255id_/http://www.billings.k12.mt.us:80/psreports/Career.pdf None <urlopen error timed out>
+2026-12-06 02:24:59 error https://web.archive.org/web/20041101202701id_/http://www.colstrip.k12.mt.us:80/PBES/JOBPROGRAM_files/slide0005.htm None <urlopen error timed out>
+2026-12-06 02:27:24 progress 300 this run; 24502 of 69326
+2026-12-06 02:29:31 error https://web.archive.org/web/20041101203146id_/http://www.colstrip.k12.mt.us:80/PBES/JOBPROGRAM_files/slide0001.htm None <urlopen error timed out>
+2026-12-06 02:33:54 error https://web.archive.org/web/20041104040152id_/http://www.colstrip.k12.mt.us:80/PBES/JOBPROGRAM_files/slide0014.htm None <urlopen error timed out>
+2026-12-06 02:38:13 error https://web.archive.org/web/20041104040520id_/http://www.colstrip.k12.mt.us:80/PBES/JOBPROGRAM_files/slide0010.htm None <urlopen error timed out>
+2026-12-06 02:42:37 error https://web.archive.org/web/20041104040815id_/http://www.colstrip.k12.mt.us:80/PBES/JOBPROGRAM_files/slide0011.htm None <urlopen error timed out>
+2026-12-06 02:47:06 error https://web.archive.org/web/20041106074806id_/http://www.helena.k12.mt.us:80/kessler/parents/jobsprogram.htm None <urlopen error timed out>
+2026-12-06 02:51:31 error https://web.archive.org/web/20041113210139id_/http://www.gfps.k12.mt.us:80/job%20lists/10-25-04-Classified.htm None <urlopen error timed out>
+2026-12-06 02:56:02 error https://web.archive.org/web/20041129042323id_/http://www.colstrip.k12.mt.us:80/pbes/JOBPROGRAM_files/slide0003.htm None <urlopen error timed out>
+2026-12-06 03:00:31 error https://web.archive.org/web/20041129042425id_/http://www.colstrip.k12.mt.us:80/pbes/JOBPROGRAM_files/slide0004.htm None <urlopen error timed out>
+2026-12-06 03:04:51 error https://web.archive.org/web/20041129231855id_/http://www.colstrip.k12.mt.us:80/pbes/JOBPROGRAM_files/slide0018.htm None <urlopen error timed out>
+2026-12-06 03:09:20 error https://web.archive.org/web/20041129231914id_/http://www.colstrip.k12.mt.us:80/pbes/JOBPROGRAM_files/slide0019.htm None <urlopen error timed out>
+2026-12-06 03:13:44 error https://web.archive.org/web/20041130152545id_/http://www.colstrip.k12.mt.us:80/pbes/JOBPROGRAM_files/slide0022.htm None <urlopen error timed out>
+2026-12-06 03:18:02 error https://web.archive.org/web/20041130153048id_/http://www.colstrip.k12.mt.us:80/pbes/JOBPROGRAM_files/slide0021.htm None <urlopen error timed out>
+2026-12-06 03:25:42 error https://web.archive.org/web/20041212155409id_/http://www.helena.k12.mt.us:80/HR/pdfs/EightKeyElements.PDF None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-06 03:30:20 error https://web.archive.org/web/20041222122551id_/http://www.gfps.k12.mt.us:80/job%20lists/In_district_teaching.htm None <urlopen error timed out>
+2026-12-06 03:34:39 error https://web.archive.org/web/20041226220134id_/http://www.butte.k12.mt.us:80/new%20pages/jobs.html None <urlopen error timed out>
+2026-12-06 03:39:10 error https://web.archive.org/web/20050109173813id_/http://www.bps.k12.mt.us:80/jobs/descriptions/senior_advisor.pdf None <urlopen error timed out>
+2026-12-06 03:43:30 error https://web.archive.org/web/20050117074128id_/http://www.bozeman.k12.mt.us:80/humanresources/sub/03_Maps.html None <urlopen error timed out>
+2026-12-06 03:48:03 error https://web.archive.org/web/20050117075558id_/http://www.bozeman.k12.mt.us:80/humanresources/sub/15_101ways.html None <urlopen error timed out>
+2026-12-06 03:52:29 error https://web.archive.org/web/20050117080023id_/http://www.bozeman.k12.mt.us:80/humanresources/sub/05_SubGrabBag.html None <urlopen error timed out>
+2026-12-06 03:56:55 error https://web.archive.org/web/20050118120419id_/http://www.bozeman.k12.mt.us:80/humanresources/sub/para.html None <urlopen error timed out>
+2026-12-06 04:01:13 error https://web.archive.org/web/20050118121052id_/http://www.bozeman.k12.mt.us:80/humanresources/sub/harass.html None <urlopen error timed out>
+2026-12-06 04:05:32 error https://web.archive.org/web/20050118121702id_/http://www.bozeman.k12.mt.us:80/humanresources/sub/crisis.html None <urlopen error timed out>
+2026-12-06 04:07:32 == stopping: chunk time limit (rerun to resume)
