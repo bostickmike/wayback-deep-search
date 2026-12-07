@@ -3806,3 +3806,59 @@
 2026-12-06 19:54:31 error https://web.archive.org/web/20100608194945id_/http://www.corvallis.k12.mt.us:80/apps/employment/description.asp?ID=165 None <urlopen error timed out>
 2026-12-06 19:58:50 error https://web.archive.org/web/20100608194950id_/http://www.corvallis.k12.mt.us:80/apps/employment/description.asp?ID=166 None <urlopen error timed out>
 2026-12-06 20:11:01 == stopping: chunk time limit (rerun to resume)
+2026-12-06 20:11:26 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-06 20:11:26 == run start: queue 69326, done 25403, to do 43921
+2026-12-06 20:12:47 error https://web.archive.org/web/20100609115218id_/http://www.corvallis.k12.mt.us:80/apps/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-06 20:18:47 error https://web.archive.org/web/20100610052852id_/http://www.helena.k12.mt.us:80/employment/substitu/index.dhtm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 20:24:28 error https://web.archive.org/web/20100612191731id_/http://www.corvallis.k12.mt.us:80/apps/employment/SUB%20APPLICATION.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-06 20:31:41 error https://web.archive.org/web/20100725114941id_/http://gfps.k12.mt.us:80/Employment/JobListings/TeacherAide%20CMR%202010.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 20:38:31 error https://web.archive.org/web/20100725160709id_/http://gfps.k12.mt.us:80/Employment/JobListings/TeacherAide%20CMR%202010_files/filelist.xml None <urlopen error [Errno 111] Connection refused>
+2026-12-06 20:44:11 error https://web.archive.org/web/20100725174137id_/http://gfps.k12.mt.us:80/Employment/JobListings/School%20to%20Home%207-2010_files/filelist.xml None <urlopen error [Errno 111] Connection refused>
+2026-12-06 20:49:51 error https://web.archive.org/web/20100725174153id_/http://gfps.k12.mt.us:80/Employment/JobListings/Trans%20Prog%20Assist%207-2010_files/filelist.xml None <urlopen error [Errno 111] Connection refused>
+2026-12-06 20:55:31 error https://web.archive.org/web/20100725182614id_/http://gfps.k12.mt.us:80/Employment/ApplicationMaterials/Inserts/ADULT_ED%20.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 21:01:29 error https://web.archive.org/web/20100725182717id_/http://gfps.k12.mt.us:80/Employment/JobListings/Off%20Asst%20%20%20CM%20%20%2007-19-10.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 21:07:27 error https://web.archive.org/web/20100725232509id_/http://gfps.k12.mt.us:80/Employment/JobListings/ParaPros%20Paris%2007-2010_files/filelist.xml None <urlopen error [Errno 111] Connection refused>
+2026-12-06 21:13:07 error https://web.archive.org/web/20100726015809id_/http://gfps.k12.mt.us:80/Departments/HumanResources/HumanResources.html None <urlopen error [Errno 111] Connection refused>
+2026-12-06 21:18:48 error https://web.archive.org/web/20100728070427id_/http://www.belgrade.k12.mt.us:80/admin/Vacancys/SUBSTITUTETEACHERPacket.doc None <urlopen error [Errno 111] Connection refused>
+2026-12-06 21:25:03 error https://web.archive.org/web/20100728070448id_/http://www.belgrade.k12.mt.us:80/admin/Vacancys/certifiedapplication.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-06 21:30:58 error https://web.archive.org/web/20100728070502id_/http://www.belgrade.k12.mt.us:80/admin/Vacancys/classifiedapp.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-06 21:37:11 error https://web.archive.org/web/20100729084846id_/http://gfps.k12.mt.us:80/Employment/Administrative.html None <urlopen error [Errno 111] Connection refused>
+2026-12-06 21:44:45 error https://web.archive.org/web/20100729090159id_/http://gfps.k12.mt.us:80/Employment/JobListings/07-26-2010%20Classified.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 21:50:41 error https://web.archive.org/web/20100729090239id_/http://gfps.k12.mt.us:80/Employment/JobListings/Food%20Service%2007-26-2010.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 21:56:21 error https://web.archive.org/web/20100729090244id_/http://gfps.k12.mt.us:80/Employment/JobListings/OT%207-2010.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 22:04:36 error https://web.archive.org/web/20100819012511id_/http://suse.bigfork.k12.mt.us:80/district/Employment.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 22:11:25 error https://web.archive.org/web/20100821125415id_/http://gfps.k12.mt.us:80/Employment/JobListings/Teacher%20Aide%20-NMS-8-2010_files/filelist.xml None <urlopen error [Errno 111] Connection refused>
+2026-12-06 22:17:06 error https://web.archive.org/web/20100822141130id_/http://geraldine.k12.mt.us:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-06 22:22:47 error https://web.archive.org/web/20100824182753id_/http://gfps.k12.mt.us:80/Employment/Employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-06 22:29:01 error https://web.archive.org/web/20100825074629id_/http://gfps.k12.mt.us:80/Employment/JobListings/Food%20Service%20%2008-23-2010.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 22:36:24 error https://web.archive.org/web/20100920005104id_/http://www.belgrade.k12.mt.us:80/admin/Vacancys/AsstGirlsBasketballCoach(IN)08-10%5B1%5D.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-06 22:45:02 error https://web.archive.org/web/20100920010130id_/http://www.belgrade.k12.mt.us:80/admin/Vacancys/NationalHonorSociety(IN)07-10%5B1%5D.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-06 22:51:20 error https://web.archive.org/web/20100924221554id_/http://bisontech.gfps.k12.mt.us:80/drafting_careers.html None <urlopen error [Errno 111] Connection refused>
+2026-12-06 22:57:35 error https://web.archive.org/web/20100929015229id_/http://www.huntley.k12.mt.us:80/employment.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 23:03:31 error https://web.archive.org/web/20101002020731id_/http://www.gfps.k12.mt.us:80/Employment/JobListings/Central%20Reception%2009-2010.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 23:09:06 progress 100 this run; 25503 of 69326
+2026-12-06 23:09:46 error https://web.archive.org/web/20101003195918id_/http://www.eldergrove.k12.mt.us:80/site/index.php?option=com_content&view=article&id=10:joblistings&cati None <urlopen error [Errno 111] Connection refused>
+2026-12-06 23:15:42 error https://web.archive.org/web/20101003223257id_/http://www.helena.k12.mt.us:80/employment/substitu/index.dhtm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 23:21:37 error https://web.archive.org/web/20101006203421id_/http://www.gfps.k12.mt.us:80/Employment/JobListings/Central%20Reception%2009-29-2010.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 23:28:22 error https://web.archive.org/web/20101007134457id_/http://www.gfps.k12.mt.us:80/Employment/JobListings/School%20to%20Home%2010-2010_files/filelist.xml None <urlopen error [Errno 111] Connection refused>
+2026-12-06 23:34:02 error https://web.archive.org/web/20101007134553id_/http://www.gfps.k12.mt.us:80/Employment/JobListings/ISS%20Aide%20%20%20EM%20%20%2010-04-10_files/filelis None <urlopen error [Errno 111] Connection refused>
+2026-12-06 23:39:41 error https://web.archive.org/web/20101008005532id_/http://www.huntley.k12.mt.us:80/Employment%20Applications/Huntley%20Project%20Application%20Classified%2 None <urlopen error [Errno 111] Connection refused>
+2026-12-06 23:45:21 error https://web.archive.org/web/20101008005542id_/http://www.huntley.k12.mt.us:80/Employment/HuntleyProjectApplicationfo%20Coaching.doc None <urlopen error [Errno 111] Connection refused>
+2026-12-06 23:51:38 error https://web.archive.org/web/20101024041614id_/http://www.gfps.k12.mt.us:80/Employment/JobListings/Food%20Service%20-%20ELF%20%2010-19-2010.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-06 23:57:49 error https://web.archive.org/web/20101104234619id_/http://www.columbus.k12.mt.us:80/high_school/employment/application%20for%20employment.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-07 00:04:23 error https://web.archive.org/web/20101119015438id_/http://www.chs.helena.k12.mt.us:80/departments/career.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-07 00:10:03 error https://web.archive.org/web/20101119162340id_/http://www.chs.helena.k12.mt.us:80/departments/StudentServices/career.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-07 00:15:58 error https://web.archive.org/web/20101121112215id_/http://www.helena.k12.mt.us:80/schools/highscho/helenahi/hhsstaff/careeran/index.dhtm None <urlopen error [Errno 111] Connection refused>
+2026-12-07 00:21:38 error https://web.archive.org/web/20101126203309id_/http://www.libby.k12.mt.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-07 00:27:35 error https://web.archive.org/web/20101203094417id_/http://www.helena.k12.mt.us:80/employment/substitu/index.dhtm None <urlopen error [Errno 111] Connection refused>
+2026-12-07 00:33:15 error https://web.archive.org/web/20101204025254id_/http://www.helena.k12.mt.us:80/parents/recruitm/index.dhtm None <urlopen error [Errno 111] Connection refused>
+2026-12-07 00:38:55 error https://web.archive.org/web/20101206164426id_/http://butte.k12.mt.us:80/employment/APPLICATION%20only_insert.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-07 00:44:36 error https://web.archive.org/web/20101210081257id_/http://www.gfps.k12.mt.us:80/Employment/Employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-07 00:50:49 error https://web.archive.org/web/20101213022732id_/http://www.gfps.k12.mt.us:80/Employment/JobListings/Prod%20Kitch%20Mgr%20%2012-2010.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-07 00:58:22 error https://web.archive.org/web/20101220022551id_/http://www.darby.k12.mt.us:80/employmentopportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-07 01:04:03 error https://web.archive.org/web/20101220115538id_/http://www.frenchtown.k12.mt.us:80/job_listings.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-07 01:09:43 error https://web.archive.org/web/20101222172025id_/http://www.chs.helena.k12.mt.us:80/departments/career.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-07 01:15:56 error https://web.archive.org/web/20110207153854id_/http://www.helena.k12.mt.us:80/parents/recruitm/index.dhtm None <urlopen error [Errno 111] Connection refused>
+2026-12-07 01:21:52 error https://web.archive.org/web/20110307221443id_/http://www.chs.helena.k12.mt.us:80/faculty/pstetzner/webstudents/biz2/sarahbuisness/employment.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-07 01:27:31 error https://web.archive.org/web/20110322203244id_/http://www.helena.k12.mt.us:80/employment/currentp/index.dhtm None <urlopen error [Errno 111] Connection refused>
+2026-12-07 01:32:31 == stopping: chunk time limit (rerun to resume)
