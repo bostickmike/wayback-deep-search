@@ -4183,3 +4183,51 @@
 2026-12-07 22:55:59 error https://web.archive.org/web/20150319031952id_/http://www.broadview.k12.mt.us:80/Employment%20Information/employment.htm None <urlopen error [Errno 111] Connection refused>
 2026-12-07 23:01:33 error https://web.archive.org/web/20150320173450id_/http://www.butte.k12.mt.us:80/employment.html None <urlopen error [Errno 111] Connection refused>
 2026-12-07 23:06:33 == stopping: chunk time limit (rerun to resume)
+2026-12-07 23:06:59 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-07 23:06:59 == run start: queue 69326, done 26190, to do 43134
+2026-12-07 23:07:58 error https://web.archive.org/web/20150321054134id_/http://www.butte.k12.mt.us:80/employment/RSVP%20Coordinator,%20Vacancy%20Announcement%20and%20Job%20Desc None <urlopen error [Errno 111] Connection refused>
+2026-12-07 23:15:07 error https://web.archive.org/web/20150323031408id_/http://www.gfps.k12.mt.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-07 23:25:08 error https://web.archive.org/web/20150414054551id_/http://www.gfps.k12.mt.us:80/departments/hr/substitute-information None <urlopen error [Errno 111] Connection refused>
+2026-12-07 23:34:35 error https://web.archive.org/web/20150429101358id_/http://www.gfps.k12.mt.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-07 23:41:39 error https://web.archive.org/web/20150509144107id_/http://www.fortbenton.k12.mt.us:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-07 23:47:36 error https://web.archive.org/web/20150522102141id_/http://www.lewistown.k12.mt.us:80/index.php/lps-employment None <urlopen error [Errno 111] Connection refused>
+2026-12-07 23:54:41 error https://web.archive.org/web/20150627005111id_/http://www.gfps.k12.mt.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 00:01:10 error https://web.archive.org/web/20150715062033id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-08 00:09:31 error https://web.archive.org/web/20150813074000id_/http://www.gfps.k12.mt.us:80/departments/hr/substitute-information None <urlopen error [Errno 111] Connection refused>
+2026-12-08 00:17:24 error https://web.archive.org/web/20150906023902id_/http://www.gfps.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 00:25:12 error https://web.archive.org/web/20150912235455id_/http://www.corvallis.k12.mt.us:80/apps/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-08 00:31:11 error https://web.archive.org/web/20150920004815id_/http://www.darby.k12.mt.us/district-information/employment/substitutestaff-teachersaidesandbusdrivers None <urlopen error [Errno 111] Connection refused>
+2026-12-08 00:39:37 error https://web.archive.org/web/20150923210854id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-08 00:45:37 error https://web.archive.org/web/20150923210859id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-08 00:51:34 error https://web.archive.org/web/20150926092246id_/http://www.gfps.k12.mt.us:80/departments/hr/substitute-information None <urlopen error [Errno 111] Connection refused>
+2026-12-08 00:58:46 error https://web.archive.org/web/20151015001836id_/http://www.corvallis.k12.mt.us:80/high/staff/jodec/work/cheyenne's_career_site/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-08 01:04:42 error https://web.archive.org/web/20151017094147id_/http://www.corvallis.k12.mt.us:80/apps/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-08 01:10:39 error https://web.archive.org/web/20151017094338id_/http://www.gfps.k12.mt.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 01:17:10 error https://web.archive.org/web/20151023200342id_/http://www.lewistown.k12.mt.us:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 01:25:26 error https://web.archive.org/web/20151118112643id_/http://www.gfps.k12.mt.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 01:32:30 error https://web.archive.org/web/20151210052935id_/http://www.corvallis.k12.mt.us:80/apps/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-08 01:38:27 error https://web.archive.org/web/20151212211207id_/http://www.boxelder.k12.mt.us:80/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-08 01:44:25 error https://web.archive.org/web/20151213191247id_/http://harlem-hs.k12.mt.us:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-08 01:52:08 error https://web.archive.org/web/20151225224438id_/http://gfps.k12.mt.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 01:58:39 error https://web.archive.org/web/20160115064945id_/http://www.boxelder.k12.mt.us:80/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-08 02:07:01 error https://web.archive.org/web/20160127152236id_/http://www.corvallis.k12.mt.us:80/apps/Employment/CoachingApplication.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-08 02:14:46 error https://web.archive.org/web/20160208110431id_/http://www.fergus.lewistown.k12.mt.us:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 02:25:20 error https://web.archive.org/web/20160301195856id_/http://www.boxelder.k12.mt.us:80/district/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-08 02:34:21 error https://web.archive.org/web/20160309184944id_/http://www.gfps.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 02:39:54 progress 100 this run; 26290 of 69326
+2026-12-08 02:43:09 error https://web.archive.org/web/20160314113435id_/http://gfps.k12.mt.us/departments/hr/substitute-information None <urlopen error [Errno 111] Connection refused>
+2026-12-08 02:51:31 error https://web.archive.org/web/20160325063540id_/http://www.lewistown.k12.mt.us:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 02:57:57 error https://web.archive.org/web/20160326162940id_/http://www.gfps.k12.mt.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 03:04:24 error https://web.archive.org/web/20160404020951id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-08 03:10:19 error https://web.archive.org/web/20160405092144id_/http://huntley.k12.mt.us/district/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 03:16:49 error https://web.archive.org/web/20160410173738id_/http://www.corvallis.k12.mt.us/apps/employment/Extra-Curricular.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-08 03:22:44 error https://web.archive.org/web/20160410175222id_/http://gfps.k12.mt.us:80/content/5000-series-personnel None <urlopen error [Errno 111] Connection refused>
+2026-12-08 03:29:10 error https://web.archive.org/web/20160411114241id_/http://gfps.k12.mt.us/Employment/ApplicationMaterials/Pro_Rated_PIR.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-08 03:35:07 error https://web.archive.org/web/20160411181036id_/http://gfps.k12.mt.us/content/5000-series-personnel None <urlopen error [Errno 111] Connection refused>
+2026-12-08 03:42:06 error https://web.archive.org/web/20160415145640id_/http://www.gfps.k12.mt.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 03:50:06 error https://web.archive.org/web/20160426125806id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-08 03:57:17 error https://web.archive.org/web/20160501104440id_/http://gfps.k12.mt.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-08 04:06:22 error https://web.archive.org/web/20160516023750id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-08 04:12:17 error https://web.archive.org/web/20160518101524id_/http://eagle.hellgate.k12.mt.us:80/bldg1/grade5/peterson/Summer%202010%20Toolbox/Reading%20Street/Unit%2 None <urlopen error [Errno 111] Connection refused>
+2026-12-08 04:22:24 error https://web.archive.org/web/20160519212202id_/http://boxelder.k12.mt.us/district/district-information/personnel/5232-abused-and-neglected.doc None <urlopen error [Errno 111] Connection refused>
+2026-12-08 04:27:24 == stopping: chunk time limit (rerun to resume)
