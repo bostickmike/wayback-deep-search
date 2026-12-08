@@ -4231,3 +4231,74 @@
 2026-12-08 04:12:17 error https://web.archive.org/web/20160518101524id_/http://eagle.hellgate.k12.mt.us:80/bldg1/grade5/peterson/Summer%202010%20Toolbox/Reading%20Street/Unit%2 None <urlopen error [Errno 111] Connection refused>
 2026-12-08 04:22:24 error https://web.archive.org/web/20160519212202id_/http://boxelder.k12.mt.us/district/district-information/personnel/5232-abused-and-neglected.doc None <urlopen error [Errno 111] Connection refused>
 2026-12-08 04:27:24 == stopping: chunk time limit (rerun to resume)
+2026-12-08 04:27:47 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-08 04:27:48 == run start: queue 69326, done 26340, to do 42984
+2026-12-08 04:32:47 error https://web.archive.org/web/20160520005118id_/http://boxelder.k12.mt.us/district/district-information/personnel/5221-work--day.doc None <urlopen error timed out>
+2026-12-08 04:43:30 error https://web.archive.org/web/20160608213248id_/http://www.corvallis.k12.mt.us:80/apps/employment/ None <urlopen error timed out>
+2026-12-08 04:47:56 error https://web.archive.org/web/20160617104924id_/http://www.bps.k12.mt.us:80/employment/job-descriptions None <urlopen error timed out>
+2026-12-08 04:52:42 error https://web.archive.org/web/20160622202837id_/http://www.eldergrove.k12.mt.us:80/Employment/8 None <urlopen error timed out>
+2026-12-08 04:57:48 error https://web.archive.org/web/20160703084216id_/http://www.gfps.k12.mt.us/employment None <urlopen error timed out>
+2026-12-08 05:02:30 error https://web.archive.org/web/20160716025729id_/http://gfps.k12.mt.us:80/content/5000-series-personnel None <urlopen error timed out>
+2026-12-08 05:06:57 error https://web.archive.org/web/20160720064243id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources None <urlopen error timed out>
+2026-12-08 05:12:43 error https://web.archive.org/web/20160815084355id_/http://www.eldergrove.k12.mt.us/employment None <urlopen error timed out>
+2026-12-08 05:17:46 error https://web.archive.org/web/20160821195819id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources None <urlopen error timed out>
+2026-12-08 05:22:15 error https://web.archive.org/web/20160904030449id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources/employment-opportunities None <urlopen error timed out>
+2026-12-08 05:26:50 error https://web.archive.org/web/20160909153032id_/http://frenchtown.k12.mt.us/job_listing_details.asp?id=310 None <urlopen error timed out>
+2026-12-08 05:29:10 progress 100 this run; 26440 of 69326
+2026-12-08 05:31:28 error https://web.archive.org/web/20160909202339id_/http://frenchtown.k12.mt.us/job_listing_details.asp?id=309 None <urlopen error timed out>
+2026-12-08 05:35:55 error https://web.archive.org/web/20160923072206id_/http://www.gfps.k12.mt.us:80/departments/hr/substitute-information None <urlopen error timed out>
+2026-12-08 05:40:32 error https://web.archive.org/web/20161002184355id_/http://www.gfps.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 05:45:02 error https://web.archive.org/web/20161011075110id_/http://www.corvallis.k12.mt.us/apps/employment/ None <urlopen error timed out>
+2026-12-08 05:49:28 error https://web.archive.org/web/20161015163048id_/http://alberton.k12.mt.us/current-openings.html None <urlopen error timed out>
+2026-12-08 05:54:15 error https://web.archive.org/web/20161027174732id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources None <urlopen error timed out>
+2026-12-08 06:00:34 error https://web.archive.org/web/20161111064647id_/http://harlem-hs.k12.mt.us/wp-content/uploads/2016/08/3222distribposting-materials.doc None <urlopen error timed out>
+2026-12-08 06:06:54 error https://web.archive.org/web/20161222042200id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources None <urlopen error timed out>
+2026-12-08 06:12:04 error https://web.archive.org/web/20170121015509id_/http://gfps.k12.mt.us:80/departments/hr/substitute-information None <urlopen error timed out>
+2026-12-08 06:17:27 error https://web.archive.org/web/20170302145616id_/http://gfps.k12.mt.us:80/content/hr-office-0 None <urlopen error timed out>
+2026-12-08 06:22:02 error https://web.archive.org/web/20170326212931id_/http://alberton.k12.mt.us:80/employment/ None <urlopen error timed out>
+2026-12-08 06:26:31 error https://web.archive.org/web/20170408105829id_/http://gfps.k12.mt.us:80/content/5000-series-personnel None <urlopen error timed out>
+2026-12-08 06:31:22 error https://web.archive.org/web/20170504201903id_/http://www.laurel.k12.mt.us:80/index.php/departments/human-resources None <urlopen error timed out>
+2026-12-08 06:36:52 error https://web.archive.org/web/20170527174353id_/http://alberton.k12.mt.us:80/employment/ None <urlopen error timed out>
+2026-12-08 06:44:18 error https://web.archive.org/web/20170626215338id_/http://www.corvallis.k12.mt.us/apps/employment/ClassifiedApplication.pdf None <urlopen error timed out>
+2026-12-08 06:49:09 error https://web.archive.org/web/20170707081638id_/http://alberton.k12.mt.us/employment/ None <urlopen error timed out>
+2026-12-08 06:53:36 error https://web.archive.org/web/20170714055552id_/http://gfps.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 06:55:46 progress 200 this run; 26540 of 69326
+2026-12-08 06:58:48 error https://web.archive.org/web/20170810194916id_/http://www.gfps.k12.mt.us:80/departments/hr/substitute-information None <urlopen error timed out>
+2026-12-08 07:03:18 error https://web.archive.org/web/20170817030631id_/http://gfps.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 07:07:54 error https://web.archive.org/web/20170825220951id_/http://www.lewistown.k12.mt.us:80/Employment None <urlopen error timed out>
+2026-12-08 07:12:23 error https://web.archive.org/web/20170912142334id_/http://www.eldergrove.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 07:17:24 error https://web.archive.org/web/20171014091705id_/http://www.eldergrove.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 07:22:18 error https://web.archive.org/web/20171028143804id_/http://www.gfps.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 07:28:12 error https://web.archive.org/web/20171203070948id_/http://www.gfps.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 07:34:26 error https://web.archive.org/web/20180129121401id_/http://www.lewistown.k12.mt.us:80/Employment None <urlopen error timed out>
+2026-12-08 07:39:23 error https://web.archive.org/web/20180220205900id_/http://www.glasgow.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 07:43:48 error https://web.archive.org/web/20180331031837id_/http://corvallis.k12.mt.us:80/districtwide/EmploymentNew/Employment.html None <urlopen error timed out>
+2026-12-08 07:48:40 error https://web.archive.org/web/20180504041506id_/http://corvallis.k12.mt.us:80/districtwide/EmploymentNew/Employment.html None <urlopen error timed out>
+2026-12-08 07:53:48 error https://web.archive.org/web/20180609144518id_/http://www.lewistown.k12.mt.us:80/Employment None <urlopen error timed out>
+2026-12-08 07:58:18 error https://web.archive.org/web/20180710105954id_/http://corvallis.k12.mt.us:80/districtwide/EmploymentNew/Employment.html None <urlopen error timed out>
+2026-12-08 08:03:29 error https://web.archive.org/web/20180828073324id_/http://www.darby.k12.mt.us:80/district-information/employment None <urlopen error timed out>
+2026-12-08 08:08:11 error https://web.archive.org/web/20180917054829id_/http://corvallis.k12.mt.us:80/districtwide/EmploymentNew/Employment.html None <urlopen error timed out>
+2026-12-08 08:13:01 error https://web.archive.org/web/20181031003822id_/http://www.laurel.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 08:15:28 progress 300 this run; 26640 of 69326
+2026-12-08 08:17:37 error https://web.archive.org/web/20181109154831id_/http://www.laurel.k12.mt.us:80/Employment/100 None <urlopen error timed out>
+2026-12-08 08:22:16 error https://web.archive.org/web/20181110101451id_/http://www.laurel.k12.mt.us:80/Employment/24 None <urlopen error timed out>
+2026-12-08 08:26:58 error https://web.archive.org/web/20181121073054id_/http://www.laurel.k12.mt.us:80/employment_detail.aspx?id=48 None <urlopen error timed out>
+2026-12-08 08:31:36 error https://web.archive.org/web/20181207123607id_/http://www.laurel.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 08:36:40 error https://web.archive.org/web/20181225095533id_/http://corvallis.k12.mt.us:80/districtwide/EmploymentNew/Employment.html None <urlopen error timed out>
+2026-12-08 08:41:11 error https://web.archive.org/web/20181229130539id_/http://www.laurel.k12.mt.us:80/Employment/110 None <urlopen error timed out>
+2026-12-08 08:46:47 error https://web.archive.org/web/20190112012633id_/http://www.laurel.k12.mt.us:80/Employment/100 None <urlopen error timed out>
+2026-12-08 08:51:56 error https://web.archive.org/web/20190121115558id_/http://www.laurel.k12.mt.us:80/employment_detail.aspx?id=110 None <urlopen error timed out>
+2026-12-08 08:56:55 error https://web.archive.org/web/20190209162445id_/http://www.laurel.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 09:01:15 error https://web.archive.org/web/20190210191519id_/http://www.laurel.k12.mt.us:80/Employment/116 None <urlopen error timed out>
+2026-12-08 09:05:49 error https://web.archive.org/web/20190217004803id_/http://www.laurel.k12.mt.us:80/Employment/98 None <urlopen error timed out>
+2026-12-08 09:10:49 error https://web.archive.org/web/20190310073346id_/http://www.laurel.k12.mt.us:80/Employment/110 None <urlopen error timed out>
+2026-12-08 09:15:14 error https://web.archive.org/web/20190313104927id_/http://www.laurel.k12.mt.us:80/employment_detail.aspx?id=112 None <urlopen error timed out>
+2026-12-08 09:19:33 error https://web.archive.org/web/20190314011318id_/http://www.laurel.k12.mt.us:80/Employment/112 None <urlopen error timed out>
+2026-12-08 09:24:00 error https://web.archive.org/web/20190316114953id_/http://www.laurel.k12.mt.us:80/employment None <urlopen error timed out>
+2026-12-08 09:28:30 error https://web.archive.org/web/20190322012309id_/http://www.laurel.k12.mt.us:80/Employment/104 None <urlopen error timed out>
+2026-12-08 09:33:18 error https://web.archive.org/web/20190412101334id_/http://alberton.k12.mt.us:80/employment/ None <urlopen error timed out>
+2026-12-08 09:37:42 error https://web.archive.org/web/20190415203742id_/http://www.laurel.k12.mt.us:80/Employment/116 None <urlopen error timed out>
+2026-12-08 09:40:21 progress 400 this run; 26740 of 69326
+2026-12-08 09:43:21 error https://web.archive.org/web/20190515205931id_/http://www.laurel.k12.mt.us:80/Employment/88 None <urlopen error timed out>
+2026-12-08 09:48:37 error https://web.archive.org/web/20190531065436id_/http://www.laurel.k12.mt.us:80/Employment/118 None <urlopen error timed out>
+2026-12-08 09:50:37 == stopping: chunk time limit (rerun to resume)
