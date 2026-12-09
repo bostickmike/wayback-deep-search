@@ -4651,3 +4651,58 @@
 2026-12-09 12:29:54 error https://web.archive.org/web/20200506112106id_/https://moodle.huntley.k12.mt.us/lib/yuilib/3.15.0/widget-position/?C=D;O=A None <urlopen error timed out>
 2026-12-09 12:35:57 error https://web.archive.org/web/20200506214332id_/https://creston.k12.mt.us/2019/05/15/20-may-2019-hiring-committee-515-p-m/ None <urlopen error timed out>
 2026-12-09 12:37:57 == stopping: chunk time limit (rerun to resume)
+2026-12-09 12:38:25 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-09 12:38:26 == run start: queue 69326, done 27926, to do 41398
+2026-12-09 12:39:55 error https://web.archive.org/web/20200509162151id_/http://ekalaka.k12.mt.us:80/index.php/staff/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-09 12:48:52 error https://web.archive.org/web/20200518030106id_/http://judithgap.k12.mt.us/employment/job-openings?format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-09 12:54:25 error https://web.archive.org/web/20200518031020id_/http://www.grps.k12.mt.us/employment/open-positons None <urlopen error [Errno 111] Connection refused>
+2026-12-09 13:00:13 error https://web.archive.org/web/20200518040154id_/https://www.judithgap.k12.mt.us/employment/job-openings?format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-09 13:05:46 error https://web.archive.org/web/20200518040313id_/http://alberton.k12.mt.us/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-09 13:11:21 error https://web.archive.org/web/20200518071458id_/https://harlem-hs.k12.mt.us/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-09 13:17:16 error https://web.archive.org/web/20200518091127id_/http://www.eldergrove.k12.mt.us/uc/services/employment_search.ashx None <urlopen error [Errno 111] Connection refused>
+2026-12-09 13:22:49 error https://web.archive.org/web/20200518103901id_/https://www.lewistown.k12.mt.us/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-09 13:29:19 error https://web.archive.org/web/20200518120228id_/http://www.judithgap.k12.mt.us/employment/job-openings?format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-09 13:34:54 error https://web.archive.org/web/20200518125235id_/https://huntley.k12.mt.us/apps/jobs/show_job.jsp?REC_ID=19135 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 13:41:24 error https://web.archive.org/web/20200518125424id_/https://www.huntley.k12.mt.us/apps/jobs/show_job.jsp?REC_ID=17783 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 13:46:58 error https://web.archive.org/web/20200518125506id_/https://huntley.k12.mt.us/apps/jobs/show_job.jsp?REC_ID=19033 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 13:55:38 error https://web.archive.org/web/20200518145235id_/https://heartbutte.k12.mt.us/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-09 14:02:13 error https://web.archive.org/web/20200519041940id_/https://www.bps.k12.mt.us/programs_departments/human_resources None <urlopen error [Errno 111] Connection refused>
+2026-12-09 14:08:24 error https://web.archive.org/web/20200519042701id_/https://www.bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director/pho None <urlopen error [Errno 111] Connection refused>
+2026-12-09 14:14:38 error https://web.archive.org/web/20200519060702id_/https://bps.k12.mt.us/programs_departments/human_resources None <urlopen error [Errno 111] Connection refused>
+2026-12-09 14:20:49 error https://web.archive.org/web/20200519061822id_/https://bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director/photo_g None <urlopen error [Errno 111] Connection refused>
+2026-12-09 14:27:00 error https://web.archive.org/web/20200519092426id_/http://alberton.k12.mt.us/employment/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-09 14:33:16 error https://web.archive.org/web/20200519115957id_/http://www.darby.k12.mt.us/district-information/employment/highschoolboysbasketballassistant None <urlopen error [Errno 111] Connection refused>
+2026-12-09 14:38:51 error https://web.archive.org/web/20200519151025id_/http://www.darby.k12.mt.us/district-information/employment/juniorhighassistantvolleyballcoach None <urlopen error [Errno 111] Connection refused>
+2026-12-09 14:44:25 error https://web.archive.org/web/20200519151136id_/http://www.darby.k12.mt.us/district-information/employment/highschoolvolleyballassistantcoach None <urlopen error [Errno 111] Connection refused>
+2026-12-09 14:50:00 error https://web.archive.org/web/20200519161903id_/https://www.baker.k12.mt.us/Employment/20 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 14:56:12 error https://web.archive.org/web/20200520120413id_/http://www.eldergrove.k12.mt.us/Employment/56 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 15:02:08 error https://web.archive.org/web/20200520120843id_/http://www.eldergrove.k12.mt.us/Employment/54 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 15:07:43 error https://web.archive.org/web/20200520130304id_/http://www.darby.k12.mt.us/highschool/counselor/montana-career-information-system-mcis None <urlopen error [Errno 111] Connection refused>
+2026-12-09 15:13:39 error https://web.archive.org/web/20200521131901id_/https://creston.k12.mt.us/event/hiring-committee-meeting-2/ None <urlopen error [Errno 111] Connection refused>
+2026-12-09 15:22:06 error https://web.archive.org/web/20200523120259id_/http://www.darby.k12.mt.us/highschool/counselor/montana-career-information-system-mcis/anexcellentstates None <urlopen error [Errno 111] Connection refused>
+2026-12-09 15:28:37 error https://web.archive.org/web/20200528110432id_/http://www.eldergrove.k12.mt.us/employment_detail.aspx?id=56 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 15:36:48 error https://web.archive.org/web/20200530074509id_/https://creston.k12.mt.us/2019/10/28/31-october-2019-hiring-committee-part-time-custodian/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-09 15:42:25 progress 100 this run; 28026 of 69326
+2026-12-09 15:42:41 error https://web.archive.org/web/20200530145519id_/https://creston.k12.mt.us/event/hiring-committee-meeting-2/?ical=1 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 15:48:14 error https://web.archive.org/web/20200530145529id_/https://creston.k12.mt.us/event/hiring-committee-meeting-2/?utm_source=rss&utm_medium=rss&utm_campaign=h None <urlopen error [Errno 111] Connection refused>
+2026-12-09 15:56:06 error https://web.archive.org/web/20200616032937id_/https://www.judithgap.k12.mt.us/employment/job-openings?format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-09 16:01:41 error https://web.archive.org/web/20200616033722id_/http://judithgap.k12.mt.us/employment/job-openings?format=feed&type=rss None <urlopen error [Errno 111] Connection refused>
+2026-12-09 16:07:15 error https://web.archive.org/web/20200616033754id_/http://judithgap.k12.mt.us/employment/job-openings?format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-09 16:12:53 error https://web.archive.org/web/20200616041150id_/https://www.pchs.dl.k12.mt.us/o/powell-county-high-school/page/employment--383 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 16:20:10 error https://web.archive.org/web/20200616090805id_/https://dillonelem.k12.mt.us/apps/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-09 16:26:22 error https://web.archive.org/web/20200616154601id_/http://www.judithgap.k12.mt.us/employment/job-openings?format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-09 16:31:57 error https://web.archive.org/web/20200616171204id_/https://gfps.k12.mt.us/gf-career-and-college-readiness-center/ None <urlopen error [Errno 111] Connection refused>
+2026-12-09 16:37:48 error https://web.archive.org/web/20200617021247id_/https://huntley.k12.mt.us/apps/jobs/show_job.jsp?REC_ID=19135 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 16:45:53 error https://web.archive.org/web/20200617070633id_/https://www.glasgow.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-09 16:51:47 error https://web.archive.org/web/20200617081635id_/https://www.glasgow.k12.mt.us/employment.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-09 16:58:18 error https://web.archive.org/web/20200617084647id_/https://www.bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director/pho None <urlopen error [Errno 111] Connection refused>
+2026-12-09 17:04:38 error https://web.archive.org/web/20200617144558id_/https://www.huntley.k12.mt.us/apps/jobs/show_job.jsp?REC_ID=19135 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 17:12:28 error https://web.archive.org/web/20200617190728id_/https://bps.k12.mt.us/programs_departments/human_resources None <urlopen error [Errno 111] Connection refused>
+2026-12-09 17:18:02 error https://web.archive.org/web/20200617190925id_/https://bps.k12.mt.us/programs_departments/human_resources/b_p_s_information None <urlopen error [Errno 111] Connection refused>
+2026-12-09 17:23:57 error https://web.archive.org/web/20200617191631id_/https://bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director/photo_g None <urlopen error [Errno 111] Connection refused>
+2026-12-09 17:30:47 error https://web.archive.org/web/20200618045521id_/http://alberton.k12.mt.us/employment/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-09 17:37:28 error https://web.archive.org/web/20200618192609id_/https://www.baker.k12.mt.us/Employment/20 None <urlopen error [Errno 111] Connection refused>
+2026-12-09 17:45:45 error https://web.archive.org/web/20200620222253id_/https://creston.k12.mt.us/2020/02/24/9-march-2020-hiring-committee-meeting/ None <urlopen error [Errno 111] Connection refused>
+2026-12-09 17:52:35 error https://web.archive.org/web/20200704210543id_/https://www.judithgap.k12.mt.us/employment/job-openings?format=feed&type=atom None <urlopen error [Errno 111] Connection refused>
+2026-12-09 17:58:09 error https://web.archive.org/web/20200705020247id_/http://www.darby.k12.mt.us/district-information/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-09 18:03:09 == stopping: chunk time limit (rerun to resume)
