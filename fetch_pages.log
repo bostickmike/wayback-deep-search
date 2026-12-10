@@ -4999,3 +4999,35 @@
 2026-12-10 10:05:05 error https://web.archive.org/web/20210401164328id_/https://dillonelem.k12.mt.us/apps/jobs/ None <urlopen error [Errno 111] Connection refused>
 2026-12-10 10:07:51 error https://web.archive.org/web/20210401172725id_/http://www.darby.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
 2026-12-10 10:09:51 == stopping: chunk time limit (rerun to resume)
+2026-12-10 10:10:22 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-10 10:10:23 == run start: queue 69326, done 28886, to do 40438
+2026-12-10 10:14:12 error https://web.archive.org/web/20210401174737id_/http://alberton.k12.mt.us/employment/ None <urlopen error timed out>
+2026-12-10 10:23:17 error https://web.archive.org/web/20210401183604id_/https://harlem-hs.k12.mt.us/employment/ None <urlopen error timed out>
+2026-12-10 10:32:03 error https://web.archive.org/web/20210401191114id_/https://www.hardin.k12.mt.us/departments/human-resources/index None <urlopen error timed out>
+2026-12-10 10:41:12 error https://web.archive.org/web/20210401210559id_/https://brockton.k12.mt.us/District/Jobs/ None <urlopen error timed out>
+2026-12-10 10:57:38 error https://web.archive.org/web/20210401220849id_/https://dodson.k12.mt.us/District/Jobs/ None <urlopen error timed out>
+2026-12-10 11:04:59 error https://web.archive.org/web/20210401234449id_/https://harlem-hs.k12.mt.us/administration-application-for-employment/ None <urlopen error timed out>
+2026-12-10 11:15:34 error https://web.archive.org/web/20210401234644id_/https://harlem-hs.k12.mt.us/classified-job-application/ None <urlopen error timed out>
+2026-12-10 11:25:49 error https://web.archive.org/web/20210401234808id_/https://harlem-hs.k12.mt.us/wp-content/uploads/2020/01/5140c-Classified-Employment-and-Assignment.pdf None <urlopen error timed out>
+2026-12-10 11:33:09 error https://web.archive.org/web/20210401234820id_/https://harlem-hs.k12.mt.us/wp-content/uploads/2020/01/5231-Personnel-Records.pdf None <urlopen error timed out>
+2026-12-10 11:40:50 error https://web.archive.org/web/20210401234859id_/https://www.jhs.k12.mt.us/EmploymentOpportunities.aspx None <urlopen error timed out>
+2026-12-10 11:57:38 error https://web.archive.org/web/20210402032831id_/https://bps.k12.mt.us/programs_departments/human_resources None <urlopen error timed out>
+2026-12-10 12:12:18 error https://web.archive.org/web/20210402064029id_/https://dillonelem.k12.mt.us/apps/jobs/show_job.jsp?REC_ID=20130 None <urlopen error timed out>
+2026-12-10 12:24:29 error https://web.archive.org/web/20210402064739id_/https://dillonelem.k12.mt.us/apps/jobs/show_job.jsp?REC_ID=20129 None <urlopen error timed out>
+2026-12-10 12:29:55 error https://web.archive.org/web/20210402064847id_/https://dillonelem.k12.mt.us/apps/jobs/show_job.jsp?REC_ID=20115 503 HTTP Error 503: Service Unavailable
+2026-12-10 12:39:05 error https://web.archive.org/web/20210402103412id_/https://www.cascade.k12.mt.us/District/Jobs/ None <urlopen error timed out>
+2026-12-10 12:55:11 error https://web.archive.org/web/20210413034846id_/https://www.cascade.k12.mt.us/District/Jobs/ None <urlopen error timed out>
+2026-12-10 13:03:48 error https://web.archive.org/web/20210413105441id_/http://ekalaka.k12.mt.us/index.php/staff/human-resources/applications-classified None <urlopen error timed out>
+2026-12-10 13:15:32 error https://web.archive.org/web/20210416072806id_/http://cmrweb.gfps.k12.mt.us/uploads/2/7/3/6/27366965/jobshadow2014.pdf None <urlopen error timed out>
+2026-12-10 13:33:33 error https://web.archive.org/web/20210418164257id_/https://www.centerville.k12.mt.us/page/career None <urlopen error timed out>
+2026-12-10 13:58:36 error https://web.archive.org/web/20210422054741id_/https://www.bps.k12.mt.us/programs_departments/human_resources/b_p_s_information None <urlopen error timed out>
+2026-12-10 14:06:52 progress 100 this run; 28986 of 69326
+2026-12-10 14:17:51 error https://web.archive.org/web/20210501150326id_/http://alberton.k12.mt.us/employment/ None <urlopen error timed out>
+2026-12-10 14:25:34 error https://web.archive.org/web/20210501150840id_/http://www.darby.k12.mt.us/employment None <urlopen error timed out>
+2026-12-10 14:32:06 error https://web.archive.org/web/20210501150843id_/http://www.darby.k12.mt.us/uc/services/employment_search.ashx 503 HTTP Error 503: Service Unavailable
+2026-12-10 14:39:48 error https://web.archive.org/web/20210501154513id_/https://www.jhs.k12.mt.us/EmploymentOpportunities.aspx None <urlopen error timed out>
+2026-12-10 15:00:29 error https://web.archive.org/web/20210501190453id_/https://huntley.k12.mt.us/apps/jobs/ None <urlopen error timed out>
+2026-12-10 15:14:05 error https://web.archive.org/web/20210507040708id_/http://alberton.k12.mt.us/employment/ None <urlopen error timed out>
+2026-12-10 15:22:53 error https://web.archive.org/web/20210508035518id_/http://cmrweb.gfps.k12.mt.us/job-shadow-program.html None <urlopen error timed out>
+2026-12-10 15:31:44 error https://web.archive.org/web/20210509070116id_/https://harlem-hs.k12.mt.us/classified-job-application/ None <urlopen error timed out>
+2026-12-10 15:36:44 == stopping: chunk time limit (rerun to resume)
