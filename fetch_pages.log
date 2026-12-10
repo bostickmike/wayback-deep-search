@@ -5031,3 +5031,61 @@
 2026-12-10 15:22:53 error https://web.archive.org/web/20210508035518id_/http://cmrweb.gfps.k12.mt.us/job-shadow-program.html None <urlopen error timed out>
 2026-12-10 15:31:44 error https://web.archive.org/web/20210509070116id_/https://harlem-hs.k12.mt.us/classified-job-application/ None <urlopen error timed out>
 2026-12-10 15:36:44 == stopping: chunk time limit (rerun to resume)
+2026-12-10 15:37:15 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-10 15:37:15 == run start: queue 69326, done 29022, to do 40302
+2026-12-10 15:38:07 error https://web.archive.org/web/20210509071338id_/https://harlem-hs.k12.mt.us/staff-employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 15:45:11 error https://web.archive.org/web/20210509082408id_/https://harlem-hs.k12.mt.us/administration-application-for-employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 15:51:03 error https://web.archive.org/web/20210509083706id_/https://harlem-hs.k12.mt.us/certified-job-application/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 15:56:54 error https://web.archive.org/web/20210509174148id_/https://grps.k12.mt.us/employment/open-positons None <urlopen error [Errno 111] Connection refused>
+2026-12-10 16:02:46 error https://web.archive.org/web/20210511222622id_/https://bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director/useful_ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 16:08:37 error https://web.archive.org/web/20210511225733id_/https://bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director/photo_g None <urlopen error [Errno 111] Connection refused>
+2026-12-10 16:14:32 error https://web.archive.org/web/20210511225811id_/https://bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director None <urlopen error [Errno 111] Connection refused>
+2026-12-10 16:20:23 error https://web.archive.org/web/20210511230205id_/https://bps.k12.mt.us/programs_departments/human_resources/b_p_s_information None <urlopen error [Errno 111] Connection refused>
+2026-12-10 16:26:15 error https://web.archive.org/web/20210511233347id_/https://bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director/contact None <urlopen error [Errno 111] Connection refused>
+2026-12-10 16:32:06 error https://web.archive.org/web/20210512040529id_/https://www.hardin.k12.mt.us/departments/human-resources/index None <urlopen error [Errno 111] Connection refused>
+2026-12-10 16:37:57 error https://web.archive.org/web/20210512105145id_/https://www.darby.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-10 16:43:48 error https://web.archive.org/web/20210518174000id_/https://www.eldergrove.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-10 16:49:39 error https://web.archive.org/web/20210519002435id_/https://www.centerville.k12.mt.us/page/career None <urlopen error [Errno 111] Connection refused>
+2026-12-10 16:55:30 error https://web.archive.org/web/20210519003031id_/https://www.centerville.k12.mt.us/page/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-10 17:01:23 error https://web.archive.org/web/20210601145728id_/https://www.jhs.k12.mt.us/EmploymentOpportunities.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-10 17:07:15 error https://web.archive.org/web/20210601145729id_/https://www.jhs.k12.mt.us/EmploymentOpportunities.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-10 17:13:07 error https://web.archive.org/web/20210601150436id_/https://harlem-hs.k12.mt.us/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 17:18:58 error https://web.archive.org/web/20210601150437id_/https://harlem-hs.k12.mt.us/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 17:24:49 error https://web.archive.org/web/20210601151933id_/http://www.darby.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-10 17:30:40 error https://web.archive.org/web/20210601151937id_/http://www.darby.k12.mt.us/uc/services/employment_search.ashx None <urlopen error [Errno 111] Connection refused>
+2026-12-10 17:36:32 error https://web.archive.org/web/20210601153426id_/https://dillonelem.k12.mt.us/apps/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 17:42:24 error https://web.archive.org/web/20210601153427id_/https://dillonelem.k12.mt.us/apps/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 17:48:16 error https://web.archive.org/web/20210601153629id_/http://www.eldergrove.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-10 17:54:08 error https://web.archive.org/web/20210601153632id_/http://www.eldergrove.k12.mt.us/uc/services/employment_search.ashx None <urlopen error [Errno 111] Connection refused>
+2026-12-10 17:59:59 error https://web.archive.org/web/20210601154939id_/https://www.baker.k12.mt.us/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-10 18:05:52 error https://web.archive.org/web/20210601161952id_/https://huntley.k12.mt.us/apps/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 18:11:48 error https://web.archive.org/web/20210601161953id_/https://huntley.k12.mt.us/apps/jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 18:17:53 error https://web.archive.org/web/20210601162910id_/https://heartbutte.k12.mt.us/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 18:23:44 error https://web.archive.org/web/20210601162911id_/https://heartbutte.k12.mt.us/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 18:29:35 error https://web.archive.org/web/20210601183824id_/https://www.glasgow.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-10 18:35:27 error https://web.archive.org/web/20210601191355id_/https://brockton.k12.mt.us/District/Jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 18:41:18 error https://web.archive.org/web/20210601192101id_/https://geraldine.k12.mt.us/District/Jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 18:47:10 error https://web.archive.org/web/20210601192103id_/https://geraldine.k12.mt.us/District/Jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 18:53:01 error https://web.archive.org/web/20210601204616id_/https://harlem-hs.k12.mt.us/administration-application-for-employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 18:58:52 error https://web.archive.org/web/20210601204637id_/https://harlem-hs.k12.mt.us/administration-application-for-employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 19:04:44 error https://web.archive.org/web/20210601214548id_/https://www.hardin.k12.mt.us/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-10 19:10:35 error https://web.archive.org/web/20210601223527id_/http://alberton.k12.mt.us/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 19:16:27 error https://web.archive.org/web/20210601223532id_/http://alberton.k12.mt.us/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 19:22:18 error https://web.archive.org/web/20210601230916id_/https://www.grps.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-10 19:28:09 error https://web.archive.org/web/20210601230918id_/https://www.grps.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-10 19:34:01 error https://web.archive.org/web/20210602014649id_/https://harlem-hs.k12.mt.us/classified-job-application/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 19:39:53 error https://web.archive.org/web/20210602014656id_/https://harlem-hs.k12.mt.us/classified-job-application/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 19:45:43 error https://web.archive.org/web/20210602014829id_/https://harlem-hs.k12.mt.us/certified-job-application/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 19:51:34 error https://web.archive.org/web/20210602014832id_/https://harlem-hs.k12.mt.us/certified-job-application/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 19:57:25 error https://web.archive.org/web/20210602025301id_/https://dodson.k12.mt.us/District/Jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 20:03:17 error https://web.archive.org/web/20210602025303id_/https://dodson.k12.mt.us/District/Jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 20:09:10 error https://web.archive.org/web/20210602034555id_/https://www.grps.k12.mt.us/employment/open-positons None <urlopen error [Errno 111] Connection refused>
+2026-12-10 20:15:01 error https://web.archive.org/web/20210602034556id_/https://www.grps.k12.mt.us/employment/open-positons None <urlopen error [Errno 111] Connection refused>
+2026-12-10 20:20:50 error https://web.archive.org/web/20210615115136id_/https://www.cji.k12.mt.us/page/employmentcji None <urlopen error [Errno 111] Connection refused>
+2026-12-10 20:26:47 error https://web.archive.org/web/20210619162254id_/https://www.bgs.k12.mt.us/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-10 20:32:37 error https://web.archive.org/web/20210620055518id_/https://bps.k12.mt.us/programs_departments/human_resources None <urlopen error [Errno 111] Connection refused>
+2026-12-10 20:38:31 error https://web.archive.org/web/20210620062959id_/https://bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director/contact None <urlopen error [Errno 111] Connection refused>
+2026-12-10 20:44:22 error https://web.archive.org/web/20210620073109id_/https://bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director/useful_ None <urlopen error [Errno 111] Connection refused>
+2026-12-10 20:50:14 error https://web.archive.org/web/20210620073711id_/https://bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director/photo_g None <urlopen error [Errno 111] Connection refused>
+2026-12-10 20:56:05 error https://web.archive.org/web/20210620074743id_/https://bps.k12.mt.us/programs_departments/human_resources/mr__salois_-_human_resources_director None <urlopen error [Errno 111] Connection refused>
+2026-12-10 21:01:05 == stopping: chunk time limit (rerun to resume)
