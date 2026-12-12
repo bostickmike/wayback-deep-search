@@ -5565,3 +5565,23 @@
 2026-12-12 05:08:59 error https://web.archive.org/web/20220702105922id_/https://www.laurel.k12.mt.us/staff/human-resources-hr None <urlopen error [Errno 111] Connection refused>
 2026-12-12 05:11:34 error https://web.archive.org/web/20220702121040id_/https://creston.k12.mt.us/2022/05/27/31-may-2022-hiring-committee/ None <urlopen error [Errno 111] Connection refused>
 2026-12-12 05:13:34 == stopping: chunk time limit (rerun to resume)
+2026-12-12 05:14:17 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-12 05:14:18 == run start: queue 69326, done 30582, to do 38742
+2026-12-12 05:15:20 error https://web.archive.org/web/20220702124738id_/https://creston.k12.mt.us/event/hiring-committee-meeting-5/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 05:20:20 error https://web.archive.org/web/20220702124738id_/https://creston.k12.mt.us/event/hiring-committee-meeting-5/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 05:59:02 progress 100 this run; 30682 of 69326
+2026-12-12 06:29:11 progress 200 this run; 30782 of 69326
+2026-12-12 06:59:36 progress 300 this run; 30882 of 69326
+2026-12-12 07:28:35 progress 400 this run; 30982 of 69326
+2026-12-12 07:59:25 progress 500 this run; 31082 of 69326
+2026-12-12 08:30:30 progress 600 this run; 31182 of 69326
+2026-12-12 09:00:24 progress 700 this run; 31282 of 69326
+2026-12-12 09:30:03 progress 800 this run; 31382 of 69326
+2026-12-12 09:47:22 error https://web.archive.org/web/20230103082056id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=3508&ViewID=d23c305b-e295- None <urlopen error timed out>
+2026-12-12 10:00:46 error https://web.archive.org/web/20230103171522id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=4815&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 10:05:46 error https://web.archive.org/web/20230103171522id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=4815&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 10:16:06 error https://web.archive.org/web/20230103171525id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=4815&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 10:21:06 error https://web.archive.org/web/20230103171525id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=4815&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 10:31:06 error https://web.archive.org/web/20230103171525id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=4815&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 10:46:06 gave up https://web.archive.org/web/20230103171525id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=4815&ViewID=d23c305b-e295-
+2026-12-12 10:46:06 == stopping: chunk time limit (rerun to resume)
