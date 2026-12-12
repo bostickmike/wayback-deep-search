@@ -5585,3 +5585,51 @@
 2026-12-12 10:31:06 error https://web.archive.org/web/20230103171525id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=4815&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
 2026-12-12 10:46:06 gave up https://web.archive.org/web/20230103171525id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=4815&ViewID=d23c305b-e295-
 2026-12-12 10:46:06 == stopping: chunk time limit (rerun to resume)
+2026-12-12 10:46:33 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-12 10:46:34 == run start: queue 69326, done 31464, to do 37860
+2026-12-12 10:49:39 error https://web.archive.org/web/20230103171715id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=4815&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 10:57:10 error https://web.archive.org/web/20230103171826id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=4815&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 11:04:10 error https://web.archive.org/web/20230103214953id_/https://creston.k12.mt.us/event/hiring-committee-meeting-4/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 11:12:14 error https://web.archive.org/web/20230103221120id_/https://creston.k12.mt.us/2020/02/24/9-march-2020-hiring-committee-meeting/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 11:19:46 error https://web.archive.org/web/20230103221729id_/https://creston.k12.mt.us/2020/02/24/3-march-2020-hiring-committee/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 11:28:53 error https://web.archive.org/web/20230103234213id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1405&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 11:34:50 error https://web.archive.org/web/20230103234216id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1405&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 11:40:46 error https://web.archive.org/web/20230103234249id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1405&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 11:46:43 error https://web.archive.org/web/20230103234252id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1405&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 11:56:53 error https://web.archive.org/web/20230103234629id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1405&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 12:02:48 error https://web.archive.org/web/20230103234632id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1405&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 12:09:15 error https://web.archive.org/web/20230104002734id_/https://creston.k12.mt.us/event/hiring-committee-meeting-3/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 12:15:45 error https://web.archive.org/web/20230104003024id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1426&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 12:21:41 error https://web.archive.org/web/20230104003057id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1426&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 12:33:09 error https://web.archive.org/web/20230104003405id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1426&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 12:41:16 error https://web.archive.org/web/20230104004251id_/https://creston.k12.mt.us/event/hiring-committee-meeting-2/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 12:48:51 error https://web.archive.org/web/20230104004908id_/https://creston.k12.mt.us/event/hiring-committee-meeting/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 12:55:20 error https://web.archive.org/web/20230104004951id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1412&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 13:01:52 error https://web.archive.org/web/20230104005007id_/https://creston.k12.mt.us/event/hiring-committee/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 13:07:49 error https://web.archive.org/web/20230104005010id_/https://creston.k12.mt.us/event/hiring-committee/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 13:14:48 error https://web.archive.org/web/20230104005103id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1412&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 13:25:07 error https://web.archive.org/web/20230104005413id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1412&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 13:39:14 progress 100 this run; 31564 of 69326
+2026-12-12 13:42:57 error https://web.archive.org/web/20230104062310id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1419&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 13:51:09 error https://web.archive.org/web/20230104103729id_/https://geraldine.k12.mt.us/social-studies-teacher-employment-opportunity/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 13:59:27 error https://web.archive.org/web/20230104134114id_/https://huntley.k12.mt.us/apps/jobs/show_job.jsp?REC_ID=21974 None <urlopen error [Errno 111] Connection refused>
+2026-12-12 14:06:03 error https://web.archive.org/web/20230104135529id_/https://huntley.k12.mt.us/apps/jobs/show_job.jsp?REC_ID=21996 None <urlopen error [Errno 111] Connection refused>
+2026-12-12 14:12:01 error https://web.archive.org/web/20230104135607id_/https://huntley.k12.mt.us/apps/jobs/show_job.jsp?REC_ID=19518 None <urlopen error [Errno 111] Connection refused>
+2026-12-12 14:18:36 error https://web.archive.org/web/20230104141526id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1419&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 14:24:35 error https://web.archive.org/web/20230104141532id_/https://www.gfps.k12.mt.us//site/default.aspx?PageType=2&PageModuleInstanceID=1419&ViewID=d23c305b-e295- None <urlopen error [Errno 111] Connection refused>
+2026-12-12 14:30:35 error https://web.archive.org/web/20230104223343id_/https://huntley.k12.mt.us/apps/album/index.jsp?dir=users/766343&backTitle=Mrs.+Christine+Jobman None <urlopen error [Errno 111] Connection refused>
+2026-12-12 14:37:05 error https://web.archive.org/web/20230104223510id_/https://huntley.k12.mt.us/apps/album/index.jsp?dir=users/766343&backTitle=Mrs.+Christine+Jobman None <urlopen error [Errno 111] Connection refused>
+2026-12-12 14:43:34 error https://web.archive.org/web/20230117141755id_/https://www.darby.k12.mt.us/demo-elements/employment-opportunities-demo None <urlopen error [Errno 111] Connection refused>
+2026-12-12 14:51:06 error https://web.archive.org/web/20230129191823id_/https://charlo.k12.mt.us/about/careers/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 14:58:43 error https://web.archive.org/web/20230131112743id_/https://links.laurel.k12.mt.us/docs/District/Departments/HR/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 15:04:40 error https://web.archive.org/web/20230131223938id_/https://www.gfps.k12.mt.us/site/default.aspx?PageType=2&PageModuleInstanceID=1051&ViewID=d23c305b-e295-4 None <urlopen error [Errno 111] Connection refused>
+2026-12-12 15:10:41 error https://web.archive.org/web/20230131224731id_/https://www.gfps.k12.mt.us/site/default.aspx?PageType=2&PageModuleInstanceID=1405&ViewID=d23c305b-e295-4 None <urlopen error [Errno 111] Connection refused>
+2026-12-12 15:17:42 error https://web.archive.org/web/20230131231524id_/https://www.gfps.k12.mt.us/site/default.aspx?PageType=2&PageModuleInstanceID=1405&ViewID=d23c305b-e295-4 None <urlopen error [Errno 111] Connection refused>
+2026-12-12 15:23:38 error https://web.archive.org/web/20230131234455id_/https://www.gfps.k12.mt.us/site/default.aspx?PageType=2&PageModuleInstanceID=1051&ViewID=d23c305b-e295-4 None <urlopen error [Errno 111] Connection refused>
+2026-12-12 15:31:14 error https://web.archive.org/web/20230201001450id_/https://www.gfps.k12.mt.us/site/default.aspx?PageType=2&PageModuleInstanceID=1405&ViewID=d23c305b-e295-4 None <urlopen error [Errno 111] Connection refused>
+2026-12-12 15:37:44 error https://web.archive.org/web/20230201003049id_/https://www.gfps.k12.mt.us/site/default.aspx?PageType=2&PageModuleInstanceID=1051&ViewID=d23c305b-e295-4 None <urlopen error [Errno 111] Connection refused>
+2026-12-12 15:43:39 error https://web.archive.org/web/20230201003359id_/https://www.gfps.k12.mt.us/site/default.aspx?PageType=2&PageModuleInstanceID=1405&ViewID=d23c305b-e295-4 None <urlopen error [Errno 111] Connection refused>
+2026-12-12 15:52:48 error https://web.archive.org/web/20230204121729id_/http://ekalaka.k12.mt.us/index.php/staff/human-resources/19-applications None <urlopen error [Errno 111] Connection refused>
+2026-12-12 16:00:19 error https://web.archive.org/web/20230207173154id_/https://harlem-hs.k12.mt.us/classified-job-application/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 16:06:45 error https://web.archive.org/web/20230207183850id_/https://harlem-hs.k12.mt.us/job-app-test/ None <urlopen error [Errno 111] Connection refused>
+2026-12-12 16:11:45 == stopping: chunk time limit (rerun to resume)
