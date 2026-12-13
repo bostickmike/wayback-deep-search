@@ -5784,3 +5784,58 @@
 2026-12-13 02:49:04 error https://web.archive.org/web/20260301054029id_/https://gfps.k12.mt.us/departments/career-and-tech-ed/job-shadow-work-exp-interns-apprenticeships None <urlopen error [Errno 111] Connection refused>
 2026-12-13 02:51:46 error https://web.archive.org/web/20260301054922id_/https://gfps.k12.mt.us/departments/career-and-tech-ed None <urlopen error [Errno 111] Connection refused>
 2026-12-13 02:53:46 == stopping: chunk time limit (rerun to resume)
+2026-12-13 02:54:14 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-13 02:54:14 == run start: queue 69326, done 33812, to do 35511
+2026-12-13 02:55:59 error https://web.archive.org/web/20260308040138id_/http://ekalaka.k12.mt.us/index.php/school-board/open-positions/elementary-teachers-for-2026-2027 None <urlopen error [Errno 111] Connection refused>
+2026-12-13 03:02:13 error https://web.archive.org/web/20260311094110id_/https://www.eldergrove.k12.mt.us/about-eg/employment/available-positions None <urlopen error [Errno 111] Connection refused>
+2026-12-13 03:08:10 error https://web.archive.org/web/20260312012501id_/https://www.hellgate.k12.mt.us/our-district/employment/custodial-substitutes None <urlopen error [Errno 111] Connection refused>
+2026-12-13 03:16:35 error https://web.archive.org/web/20260412144048id_/https://www.baker.k12.mt.us/quick-links/required-postings None <urlopen error [Errno 111] Connection refused>
+2026-12-13 03:24:48 error https://web.archive.org/web/20260418221558id_/https://www.lewistown.k12.mt.us/district/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-13 03:37:16 error https://web.archive.org/web/20260517150913id_/https://www.hobson.k12.mt.us/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-13 03:42:57 error https://web.archive.org/web/20260518003010id_/https://www.dodson.k12.mt.us/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-13 03:48:54 error https://web.archive.org/web/20260520041122id_/https://www.hellgate.k12.mt.us/our-district/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-13 03:55:27 error https://web.archive.org/web/20260606050743id_/https://www.eldergrove.k12.mt.us/about-eg/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-13 04:01:48 error https://web.archive.org/web/20260611042810id_/https://bps.k12.mt.us/en-US/bps-recruitment-video-3142894d None <urlopen error [Errno 111] Connection refused>
+2026-12-13 04:07:28 error https://web.archive.org/web/20260611162437id_/https://gfps.k12.mt.us/departments/human-resources/employment-landing-page-09192023 None <urlopen error [Errno 111] Connection refused>
+2026-12-13 04:13:08 error https://web.archive.org/web/20260613185019id_/https://gfps.k12.mt.us/departments/human-resources/substitutes None <urlopen error [Errno 111] Connection refused>
+2026-12-13 04:21:04 error https://web.archive.org/web/20260617185354id_/https://gfps.k12.mt.us/departments/human-resources/recipients None <urlopen error [Errno 111] Connection refused>
+2026-12-13 04:28:59 error https://web.archive.org/web/20260710224932id_/https://www.lewistown.k12.mt.us/district/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-13 04:34:40 error https://web.archive.org/web/20260710225335id_/https://www.geraldine.k12.mt.us/o/geraldine-ps/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-13 04:40:53 error https://web.archive.org/web/20260714012156id_/https://bps.k12.mt.us/en-US/bps-recruitment-video-3142894d None <urlopen error [Errno 111] Connection refused>
+2026-12-13 04:46:32 error https://web.archive.org/web/20260716113016id_/https://www.hellgate.k12.mt.us/our-district/employment/substitute-information None <urlopen error [Errno 111] Connection refused>
+2026-12-13 04:53:22 error https://web.archive.org/web/20260719161655id_/https://www.bgs.k12.mt.us/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-13 04:59:26 error https://web.archive.org/web/20260720134754id_/https://www.baker.k12.mt.us/quick-links/required-postings None <urlopen error [Errno 111] Connection refused>
+2026-12-13 05:04:43 progress 100 this run; 33912 of 69326
+2026-12-13 05:06:31 error https://web.archive.org/web/20260811174124id_/https://www.baker.k12.mt.us/quick-links/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-13 05:12:45 error https://web.archive.org/web/20260811213058id_/https://frazer.k12.mt.us/District/Jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-13 05:19:13 error https://web.archive.org/web/20260811213207id_/https://frazer.k12.mt.us/District/Jobs/1712-CURRENT-POSITIONS.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 05:25:28 error https://web.archive.org/web/20260811213210id_/https://frazer.k12.mt.us/District/jobs/1712-CURRENT-POSITIONS.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 05:32:00 error https://web.archive.org/web/20260813080304id_/https://heartbutte.k12.mt.us/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-13 05:37:41 error https://web.archive.org/web/20260813103855id_/https://greenfield.k12.mt.us/district/Portal/required-postings None <urlopen error [Errno 111] Connection refused>
+2026-12-13 05:47:11 error https://web.archive.org/web/20260814173252id_/https://geyser.k12.mt.us/District/jobs/297-Job-Opportunities-at-Geyser-School.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 05:53:25 error https://web.archive.org/web/20260814175830id_/https://bps.k12.mt.us/en-US/bps-recruitment-video-3142894d None <urlopen error [Errno 111] Connection refused>
+2026-12-13 05:59:55 error https://web.archive.org/web/20261029235158id_/https://gfps.k12.mt.us/departments/career-and-tech-ed/student-run-businesses None <urlopen error [Errno 111] Connection refused>
+2026-12-13 06:06:42 error https://web.archive.org/web/19970220122424id_/http://www.sw2.k12.wy.us:80/Central/Openings.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 06:12:23 error https://web.archive.org/web/19970418012911id_/http://grizzly.ccsd.k12.wy.us:80/personnel.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 06:18:03 error https://web.archive.org/web/19970429043758id_/http://hr.ccsd.k12.wy.us:80/ None <urlopen error [Errno 111] Connection refused>
+2026-12-13 06:23:44 error https://web.archive.org/web/19970429043758id_/http://hr.ccsd.k12.wy.us:80/ None <urlopen error [Errno 111] Connection refused>
+2026-12-13 06:29:24 error https://web.archive.org/web/19970429043806id_/http://hr.ccsd.k12.wy.us:80/personnel.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 06:35:16 error https://web.archive.org/web/19970429043828id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/index_4000.pl None <urlopen error [Errno 111] Connection refused>
+2026-12-13 06:40:57 error https://web.archive.org/web/19970429043828id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/index_4000.pl None <urlopen error [Errno 111] Connection refused>
+2026-12-13 06:46:37 error https://web.archive.org/web/19970429043836id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/hrsrch.cgi/hr/hr None <urlopen error [Errno 111] Connection refused>
+2026-12-13 06:52:17 error https://web.archive.org/web/19970429043847id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/dojobindex.pl None <urlopen error [Errno 111] Connection refused>
+2026-12-13 06:57:58 error https://web.archive.org/web/19970429043847id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/dojobindex.pl None <urlopen error [Errno 111] Connection refused>
+2026-12-13 07:03:40 error https://web.archive.org/web/19970429043908id_/http://hr.ccsd.k12.wy.us:80/finance/finance1.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 07:10:02 error https://web.archive.org/web/19970429043922id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/board_min.pl None <urlopen error [Errno 111] Connection refused>
+2026-12-13 07:15:44 error https://web.archive.org/web/19970429043930id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/boardsrch.cgi/board/board None <urlopen error [Errno 111] Connection refused>
+2026-12-13 07:21:25 error https://web.archive.org/web/19970429043944id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/fortune None <urlopen error [Errno 111] Connection refused>
+2026-12-13 07:27:07 error https://web.archive.org/web/19970429043944id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/fortune None <urlopen error [Errno 111] Connection refused>
+2026-12-13 07:32:49 error https://web.archive.org/web/19970429043952id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/fortune_st None <urlopen error [Errno 111] Connection refused>
+2026-12-13 07:38:31 error https://web.archive.org/web/19970429043952id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/fortune_st None <urlopen error [Errno 111] Connection refused>
+2026-12-13 07:44:11 error https://web.archive.org/web/19970429043959id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/srch.cgi/grizzly None <urlopen error [Errno 111] Connection refused>
+2026-12-13 07:49:52 error https://web.archive.org/web/19970429044110id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/index_jobdescr.pl None <urlopen error [Errno 111] Connection refused>
+2026-12-13 07:56:15 error https://web.archive.org/web/19970429044206id_/http://hr.ccsd.k12.wy.us:80/hr/4000/4011.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 08:01:55 error https://web.archive.org/web/19970429044214id_/http://hr.ccsd.k12.wy.us:80/hr/4000/4020.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 08:07:35 error https://web.archive.org/web/19970429044224id_/http://hr.ccsd.k12.wy.us:80/hr/4000/4020r.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 08:13:26 error https://web.archive.org/web/19970429044243id_/http://hr.ccsd.k12.wy.us:80/hr/4000/4030.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 08:18:26 == stopping: chunk time limit (rerun to resume)
