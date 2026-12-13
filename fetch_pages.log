@@ -5897,3 +5897,55 @@
 2026-12-13 13:30:06 error https://web.archive.org/web/19970429045023id_/http://hr.ccsd.k12.wy.us:80/hr/4000/4218r.html None <urlopen error [Errno 111] Connection refused>
 2026-12-13 13:35:52 error https://web.archive.org/web/19970429045032id_/http://hr.ccsd.k12.wy.us:80/hr/4000/4220.html None <urlopen error [Errno 111] Connection refused>
 2026-12-13 13:40:52 == stopping: chunk time limit (rerun to resume)
+2026-12-13 13:41:39 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-13 13:41:39 == run start: queue 69326, done 34039, to do 35270
+2026-12-13 13:51:11 progress 100 this run; 34118 of 69326
+2026-12-13 14:03:13 progress 200 this run; 34213 of 69326
+2026-12-13 14:14:54 progress 300 this run; 34310 of 69326
+2026-12-13 14:25:48 progress 400 this run; 34407 of 69326
+2026-12-13 14:35:55 progress 500 this run; 34507 of 69326
+2026-12-13 14:47:42 progress 600 this run; 34607 of 69326
+2026-12-13 14:50:32 progress 700 this run; 34707 of 69326
+2026-12-13 15:00:00 progress 800 this run; 34807 of 69326
+2026-12-13 15:11:10 progress 900 this run; 34907 of 69326
+2026-12-13 15:22:45 progress 1000 this run; 35007 of 69326
+2026-12-13 15:28:02 error https://web.archive.org/web/19990128080002id_/http://esc.ccsd.k12.wy.us:80/hr/4000/4020.html None <urlopen error [Errno 111] Connection refused>
+2026-12-13 15:33:48 progress 1100 this run; 35107 of 69326
+2026-12-13 15:42:20 progress 1200 this run; 35207 of 69326
+2026-12-13 15:49:14 progress 1300 this run; 35307 of 69326
+2026-12-13 15:51:55 progress 1400 this run; 35407 of 69326
+2026-12-13 15:55:38 progress 1500 this run; 35507 of 69326
+2026-12-13 15:58:49 progress 1600 this run; 35607 of 69326
+2026-12-13 16:06:13 progress 1700 this run; 35707 of 69326
+2026-12-13 16:13:03 progress 1800 this run; 35807 of 69326
+2026-12-13 16:19:53 progress 1900 this run; 35907 of 69326
+2026-12-13 16:27:31 progress 2000 this run; 36007 of 69326
+2026-12-13 16:33:21 progress 2100 this run; 36107 of 69326
+2026-12-13 16:37:53 progress 2200 this run; 36207 of 69326
+2026-12-13 16:46:39 progress 2300 this run; 36307 of 69326
+2026-12-13 16:52:33 error https://web.archive.org/web/20000306063635id_/http://hr.ccsd.k12.wy.us:80/ibmjava/sslreq.htm None <urlopen error timed out>
+2026-12-13 16:57:00 progress 2400 this run; 36407 of 69326
+2026-12-13 17:01:35 progress 2500 this run; 36507 of 69326
+2026-12-13 17:08:37 progress 2600 this run; 36607 of 69326
+2026-12-13 17:15:05 progress 2700 this run; 36707 of 69326
+2026-12-13 17:20:31 progress 2800 this run; 36807 of 69326
+2026-12-13 17:25:38 progress 2900 this run; 36907 of 69326
+2026-12-13 17:29:25 progress 3000 this run; 37007 of 69326
+2026-12-13 17:34:05 progress 3100 this run; 37107 of 69326
+2026-12-13 17:38:35 progress 3200 this run; 37207 of 69326
+2026-12-13 17:42:35 progress 3300 this run; 37307 of 69326
+2026-12-13 17:48:31 progress 3400 this run; 37407 of 69326
+2026-12-13 17:55:24 progress 3500 this run; 37507 of 69326
+2026-12-13 17:58:04 progress 3600 this run; 37607 of 69326
+2026-12-13 17:59:39 progress 3700 this run; 37707 of 69326
+2026-12-13 18:01:46 progress 3800 this run; 37807 of 69326
+2026-12-13 18:04:44 progress 3900 this run; 37907 of 69326
+2026-12-13 18:08:05 progress 4000 this run; 38007 of 69326
+2026-12-13 18:12:32 progress 4100 this run; 38107 of 69326
+2026-12-13 18:14:47 progress 4200 this run; 38207 of 69326
+2026-12-13 18:15:17 progress 4300 this run; 38307 of 69326
+2026-12-13 18:17:19 progress 4400 this run; 38407 of 69326
+2026-12-13 18:24:55 progress 4500 this run; 38507 of 69326
+2026-12-13 18:34:46 progress 4600 this run; 38607 of 69326
+2026-12-13 18:47:45 progress 4700 this run; 38707 of 69326
+2026-12-13 19:01:45 == stopping: chunk time limit (rerun to resume)
