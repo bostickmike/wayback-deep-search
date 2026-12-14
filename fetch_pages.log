@@ -6111,3 +6111,61 @@
 2026-12-14 05:29:16 error https://web.archive.org/web/20020629002022id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/807.html None <urlopen error timed out>
 2026-12-14 05:36:51 error https://web.archive.org/web/20020629002236id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/856.html None <urlopen error timed out>
 2026-12-14 05:45:01 == stopping: chunk time limit (rerun to resume)
+2026-12-14 05:45:28 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-14 05:45:28 == run start: queue 69326, done 39114, to do 30163
+2026-12-14 05:46:26 error https://web.archive.org/web/20020629002748id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/810.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 05:52:25 error https://web.archive.org/web/20020629002748id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/876.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 05:58:23 error https://web.archive.org/web/20020629002918id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/879.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 06:04:20 error https://web.archive.org/web/20020629003140id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/931.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 06:10:17 error https://web.archive.org/web/20020629003623id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=942 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 06:16:15 error https://web.archive.org/web/20020629003650id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/881.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 06:22:13 error https://web.archive.org/web/20020629003712id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/812.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 06:28:11 error https://web.archive.org/web/20020630110744id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/k46.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 06:34:07 error https://web.archive.org/web/20020630111201id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/k26.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 06:40:04 error https://web.archive.org/web/20020630111325id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/k47.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 06:46:08 error https://web.archive.org/web/20020630111559id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/k23.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 06:52:06 error https://web.archive.org/web/20020630111905id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/k04.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 06:58:04 error https://web.archive.org/web/20020630111956id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/k24.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 07:04:02 error https://web.archive.org/web/20020630112044id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/k02.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 07:09:59 error https://web.archive.org/web/20020630112906id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/k28.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 07:15:56 error https://web.archive.org/web/20020630113024id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/k35.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 07:21:53 error https://web.archive.org/web/20020630113037id_/http://hr.ccsd.k12.wy.us:80/hr/4000/4050.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 07:28:00 error https://web.archive.org/web/20020630113121id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/j77.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 07:34:04 error https://web.archive.org/web/20020701100016id_/http://grizzly.ccsd.k12.wy.us:80/cgi-bin/hr/getjob None <urlopen error [Errno 111] Connection refused>
+2026-12-14 07:40:01 error https://web.archive.org/web/20020701103843id_/http://grizzly.ccsd.k12.wy.us:80/hr/4000/4180r.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 07:45:58 error https://web.archive.org/web/20020701105750id_/http://grizzly.ccsd.k12.wy.us:80/hr/4000/4245r.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 07:51:55 error https://web.archive.org/web/20020702070617id_/http://hr.ccsd.k12.wy.us:80/hr/4000/4112r.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 07:57:52 error https://web.archive.org/web/20020703184311id_/http://esc.ccsd.k12.wy.us:80/hr/4000/4068.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 08:03:48 error https://web.archive.org/web/20020703194125id_/http://hr.ccsd.k12.wy.us:80/hr/4000/4158.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 08:09:45 error https://web.archive.org/web/20020703195234id_/http://hr.ccsd.k12.wy.us:80/hr/4000/4160.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 08:15:42 error https://web.archive.org/web/20020704072444id_/http://esc.ccsd.k12.wy.us:80/hr/4000/4203.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 08:21:41 error https://web.archive.org/web/20020704080528id_/http://ncsdweb.ncsd.k12.wy.us:80/district/humanresource.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 08:27:38 error https://web.archive.org/web/20020719171856id_/http://hr.ccsd.k12.wy.us:80/hr/jobdescr/167.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 08:33:36 error https://web.archive.org/web/20020719171908id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/hr/joblist None <urlopen error [Errno 111] Connection refused>
+2026-12-14 08:39:33 error https://web.archive.org/web/20020724190433id_/http://hr.ccsd.k12.wy.us:80/hr/apply.shtml None <urlopen error [Errno 111] Connection refused>
+2026-12-14 08:45:32 error https://web.archive.org/web/20020726175258id_/http://hr.ccsd.k12.wy.us:80/ None <urlopen error [Errno 111] Connection refused>
+2026-12-14 08:51:30 error https://web.archive.org/web/20020728000928id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1019 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 08:57:28 error https://web.archive.org/web/20020728002741id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1042 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 09:03:25 error https://web.archive.org/web/20020728002942id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1044 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 09:09:22 error https://web.archive.org/web/20020728002950id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1043 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 09:15:20 error https://web.archive.org/web/20020728003148id_/http://hr.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1045 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 09:21:18 error https://web.archive.org/web/20020802035659id_/http://esc.ccsd.k12.wy.us:80/personnel/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 09:27:15 error https://web.archive.org/web/20020802042622id_/http://hr.ccsd.k12.wy.us:80/ None <urlopen error [Errno 111] Connection refused>
+2026-12-14 09:33:13 error https://web.archive.org/web/20020802121419id_/http://new.teton1.k12.wy.us:80/District/employment.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 09:39:11 error https://web.archive.org/web/20020805060829id_/http://www.jcsd1.k12.wy.us:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 09:45:10 error https://web.archive.org/web/20020809230903id_/http://www.fre1.k12.wy.us:80/asp/employment/default.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-14 09:51:08 error https://web.archive.org/web/20020809232309id_/http://www.fre1.k12.wy.us:80/employmentframe.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 09:57:06 error https://web.archive.org/web/20020810092029id_/http://grizzly.ccsd.k12.wy.us:80/hr/apply.shtml None <urlopen error [Errno 111] Connection refused>
+2026-12-14 10:02:39 progress 100 this run; 39214 of 69326
+2026-12-14 10:03:03 error https://web.archive.org/web/20020810230443id_/http://grizzly.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1065 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 10:09:00 error https://web.archive.org/web/20020810230930id_/http://grizzly.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1067 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 10:16:11 error https://web.archive.org/web/20020810231159id_/http://grizzly.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1069 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 10:22:10 error https://web.archive.org/web/20020810232349id_/http://grizzly.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1026 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 10:28:07 error https://web.archive.org/web/20020810232506id_/http://grizzly.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1063 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 10:34:06 error https://web.archive.org/web/20020810232615id_/http://grizzly.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1062 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 10:40:04 error https://web.archive.org/web/20020810232851id_/http://grizzly.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=1056 None <urlopen error [Errno 111] Connection refused>
+2026-12-14 10:47:13 error https://web.archive.org/web/20020811050148id_/http://esc.ccsd.k12.wy.us:80/cgi-bin/index_jobdescr.pl None <urlopen error [Errno 111] Connection refused>
+2026-12-14 10:53:13 error https://web.archive.org/web/20020811051742id_/http://esc.ccsd.k12.wy.us:80/hr/ccsdfacts.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 10:59:10 error https://web.archive.org/web/20020811052039id_/http://esc.ccsd.k12.wy.us:80/hr/distinfo.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 11:05:08 error https://web.archive.org/web/20020812125954id_/http://kwhsweb.ncsd.k12.wy.us:80/administration/counseling/career/career.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 11:10:08 == stopping: chunk time limit (rerun to resume)
