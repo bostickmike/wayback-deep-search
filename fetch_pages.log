@@ -6169,3 +6169,29 @@
 2026-12-14 10:59:10 error https://web.archive.org/web/20020811052039id_/http://esc.ccsd.k12.wy.us:80/hr/distinfo.html None <urlopen error [Errno 111] Connection refused>
 2026-12-14 11:05:08 error https://web.archive.org/web/20020812125954id_/http://kwhsweb.ncsd.k12.wy.us:80/administration/counseling/career/career.html None <urlopen error [Errno 111] Connection refused>
 2026-12-14 11:10:08 == stopping: chunk time limit (rerun to resume)
+2026-12-14 11:11:01 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-14 11:11:01 == run start: queue 69326, done 39234, to do 30043
+2026-12-14 11:24:53 progress 100 this run; 39334 of 69326
+2026-12-14 11:39:41 progress 200 this run; 39434 of 69326
+2026-12-14 11:48:49 progress 300 this run; 39534 of 69326
+2026-12-14 12:04:44 progress 400 this run; 39634 of 69326
+2026-12-14 12:18:33 progress 500 this run; 39734 of 69326
+2026-12-14 12:31:09 progress 600 this run; 39834 of 69326
+2026-12-14 12:47:25 progress 700 this run; 39934 of 69326
+2026-12-14 13:04:14 progress 800 this run; 40034 of 69326
+2026-12-14 13:08:56 error https://web.archive.org/web/20031207122711id_/http://esc.ccsd.k12.wy.us:80/curriculum/Position%20Paper%20Special%20Needs%20Testing.pdf 503 HTTP Error 503: Service Unavailable
+2026-12-14 13:11:24 error https://web.archive.org/web/20031208081649id_/http://grizzly.ccsd.k12.wy.us:80/hr/index.html 503 HTTP Error 503: Service Unavailable
+2026-12-14 13:24:23 progress 900 this run; 40134 of 69326
+2026-12-14 13:43:02 progress 1000 this run; 40234 of 69326
+2026-12-14 14:01:52 progress 1100 this run; 40334 of 69326
+2026-12-14 14:19:43 progress 1200 this run; 40434 of 69326
+2026-12-14 14:38:00 progress 1300 this run; 40534 of 69326
+2026-12-14 14:51:10 error https://web.archive.org/web/20050827201343id_/http://www.hotsprings.k12.wy.us:80/district/vacancies.html 503 HTTP Error 503: Service Unavailable
+2026-12-14 14:58:41 progress 1400 this run; 40634 of 69326
+2026-12-14 15:18:21 progress 1500 this run; 40734 of 69326
+2026-12-14 15:28:46 progress 1600 this run; 40834 of 69326
+2026-12-14 15:47:35 progress 1700 this run; 40934 of 69326
+2026-12-14 15:57:12 error https://web.archive.org/web/20060927045829id_/http://www.sw2.k12.wy.us:80/employment/docs/6142006_313_05122006_950_supportapplication09.22.04fillable. None <urlopen error [Errno 111] Connection refused>
+2026-12-14 16:06:37 progress 1800 this run; 41034 of 69326
+2026-12-14 16:25:13 progress 1900 this run; 41134 of 69326
+2026-12-14 16:31:09 == stopping: chunk time limit (rerun to resume)
