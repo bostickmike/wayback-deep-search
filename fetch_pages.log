@@ -6071,3 +6071,43 @@
 2026-12-14 00:19:44 error https://web.archive.org/web/20020618165237id_/http://esc.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=982 None <urlopen error [Errno 111] Connection refused>
 2026-12-14 00:22:27 error https://web.archive.org/web/20020618165355id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/073.html None <urlopen error [Errno 111] Connection refused>
 2026-12-14 00:24:27 == stopping: chunk time limit (rerun to resume)
+2026-12-14 00:24:56 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-14 00:24:57 == run start: queue 69326, done 38986, to do 30291
+2026-12-14 00:27:15 error https://web.archive.org/web/20020618165530id_/http://esc.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=996 None <urlopen error timed out>
+2026-12-14 00:34:52 error https://web.archive.org/web/20020618165843id_/http://esc.ccsd.k12.wy.us:80/cgi-bin/hr/getjob?id=997 None <urlopen error timed out>
+2026-12-14 00:42:28 error https://web.archive.org/web/20020619081610id_/http://www.ccsd1.k12.wy.us:80/Documents/Job_posting/admin_postings.htm None <urlopen error timed out>
+2026-12-14 00:49:48 error https://web.archive.org/web/20020620013138id_/http://www.crooknet.k12.wy.us:80/district/ccsd+folder/ccsd/certposition.html None <urlopen error timed out>
+2026-12-14 00:57:23 error https://web.archive.org/web/20020620013658id_/http://www.crooknet.k12.wy.us:80/district/ccsd+folder/ccsd/classposition.html None <urlopen error timed out>
+2026-12-14 01:04:57 error https://web.archive.org/web/20020620122552id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/169att.html None <urlopen error timed out>
+2026-12-14 01:12:14 error https://web.archive.org/web/20020620122834id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/089.html None <urlopen error timed out>
+2026-12-14 01:23:44 error https://web.archive.org/web/20020620123835id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/079.html None <urlopen error timed out>
+2026-12-14 01:31:20 error https://web.archive.org/web/20020620124034id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/078.html None <urlopen error timed out>
+2026-12-14 01:40:21 error https://web.archive.org/web/20020621232911id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/203.html None <urlopen error timed out>
+2026-12-14 01:49:20 error https://web.archive.org/web/20020621233402id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/218.html None <urlopen error timed out>
+2026-12-14 01:56:38 error https://web.archive.org/web/20020621233517id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/219.html None <urlopen error timed out>
+2026-12-14 02:09:58 error https://web.archive.org/web/20020624025034id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/401.html None <urlopen error timed out>
+2026-12-14 02:17:16 error https://web.archive.org/web/20020624025143id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/441.html None <urlopen error timed out>
+2026-12-14 02:26:03 error https://web.archive.org/web/20020624025805id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/284.html None <urlopen error timed out>
+2026-12-14 02:39:23 error https://web.archive.org/web/20020624131657id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/270.html None <urlopen error timed out>
+2026-12-14 02:46:48 error https://web.archive.org/web/20020624131759id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/44k99.html None <urlopen error timed out>
+2026-12-14 02:56:55 error https://web.archive.org/web/20020624132506id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/361.html None <urlopen error timed out>
+2026-12-14 03:07:25 error https://web.archive.org/web/20020624203940id_/http://www.laramie1.k12.wy.us:80/support/nutrition/nutritionemployment.htm None <urlopen error timed out>
+2026-12-14 03:15:01 error https://web.archive.org/web/20020625113250id_/http://www.laramie1.k12.wy.us:80/hrvacancies/ None <urlopen error timed out>
+2026-12-14 03:25:28 error https://web.archive.org/web/20020625131705id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/541.html None <urlopen error timed out>
+2026-12-14 03:35:58 error https://web.archive.org/web/20020625132207id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/493.html None <urlopen error timed out>
+2026-12-14 03:43:36 error https://web.archive.org/web/20020625132453id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/517.html None <urlopen error timed out>
+2026-12-14 03:52:38 error https://web.archive.org/web/20020625132651id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/701.html None <urlopen error timed out>
+2026-12-14 04:01:40 error https://web.archive.org/web/20020625133324id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/518.html None <urlopen error timed out>
+2026-12-14 04:10:42 error https://web.archive.org/web/20020626223250id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/800.html None <urlopen error timed out>
+2026-12-14 04:19:27 error https://web.archive.org/web/20020626224143id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/708.html None <urlopen error timed out>
+2026-12-14 04:29:38 error https://web.archive.org/web/20020626230649id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/728.html None <urlopen error timed out>
+2026-12-14 04:35:00 progress 100 this run; 39086 of 69326
+2026-12-14 04:38:26 error https://web.archive.org/web/20020626231001id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/703.htm None <urlopen error timed out>
+2026-12-14 04:46:03 error https://web.archive.org/web/20020627054334id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/707.html None <urlopen error timed out>
+2026-12-14 04:56:14 error https://web.archive.org/web/20020627173642id_/http://www.laramie1.k12.wy.us:80/hrvacancies/vacancyadmin.htm None <urlopen error timed out>
+2026-12-14 05:03:33 error https://web.archive.org/web/20020628012529id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/300.html None <urlopen error timed out>
+2026-12-14 05:12:35 error https://web.archive.org/web/20020629001138id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/853.html None <urlopen error timed out>
+2026-12-14 05:21:40 error https://web.archive.org/web/20020629001734id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/854.html None <urlopen error timed out>
+2026-12-14 05:29:16 error https://web.archive.org/web/20020629002022id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/807.html None <urlopen error timed out>
+2026-12-14 05:36:51 error https://web.archive.org/web/20020629002236id_/http://esc.ccsd.k12.wy.us:80/hr/jobdescr/856.html None <urlopen error timed out>
+2026-12-14 05:45:01 == stopping: chunk time limit (rerun to resume)
