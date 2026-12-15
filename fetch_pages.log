@@ -6300,3 +6300,57 @@
 2026-12-14 21:47:16 error https://web.archive.org/web/20080321152738id_/http://web.lrm2.k12.wy.us:80/employment.htm None <urlopen error [Errno 111] Connection refused>
 2026-12-14 21:50:35 error https://web.archive.org/web/20080402081225id_/http://www.crb2.k12.wy.us:80/jobs.htm None <urlopen error [Errno 111] Connection refused>
 2026-12-14 21:52:35 == stopping: chunk time limit (rerun to resume)
+2026-12-14 21:53:11 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-14 21:53:12 == run start: queue 69326, done 41419, to do 27858
+2026-12-14 21:55:34 error https://web.archive.org/web/20080424021400id_/http://www.jcsd1.k12.wy.us:80/jobs.cfm? None <urlopen error [Errno 111] Connection refused>
+2026-12-14 22:03:02 error https://web.archive.org/web/20080501174947id_/http://www.ccsd1.k12.wy.us:80/Documents/Job_Posting/Classified/ None <urlopen error [Errno 111] Connection refused>
+2026-12-14 22:08:45 error https://web.archive.org/web/20080502041106id_/http://www.ccsd1.k12.wy.us:80/Departments/Recruitment/overview_ccsd1.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 22:14:57 error https://web.archive.org/web/20080502041116id_/http://www.ccsd1.k12.wy.us:80/Departments/Recruitment/overview_wyoming.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 22:20:42 error https://web.archive.org/web/20080502041127id_/http://www.ccsd1.k12.wy.us:80/Documents/Job_Posting/ None <urlopen error [Errno 111] Connection refused>
+2026-12-14 22:26:31 error https://web.archive.org/web/20080503025551id_/http://www.crb2.k12.wy.us:80/jobs.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 22:32:58 error https://web.archive.org/web/20080506082636id_/http://www.bgh4.k12.wy.us:80/Employment/Job%20Openings.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 22:39:24 error https://web.archive.org/web/20080527073849id_/http://web.lrm2.k12.wy.us:80/employment.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 22:46:28 error https://web.archive.org/web/20080618230303id_/http://www.crb2.k12.wy.us:80/jobs.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 22:52:32 error https://web.archive.org/web/20080619055652id_/http://www.bgh2.k12.wy.us:80/employment/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-14 22:58:15 error https://web.archive.org/web/20080619060245id_/http://www.park1.k12.wy.us:80/Job%20Listings.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 23:04:17 error https://web.archive.org/web/20080619151431id_/http://www.ccsd1.k12.wy.us:80/Documents/Job_Posting/Certified/ None <urlopen error [Errno 111] Connection refused>
+2026-12-14 23:10:00 error https://web.archive.org/web/20080619151436id_/http://www.ccsd1.k12.wy.us:80/Documents/Job_Posting/Classified/ None <urlopen error [Errno 111] Connection refused>
+2026-12-14 23:15:45 error https://web.archive.org/web/20080619151441id_/http://www.cnv2.k12.wy.us:80/employment.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 23:21:28 error https://web.archive.org/web/20080622112618id_/http://www.sw2.k12.wy.us:80/employment/employmentPub.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-14 23:27:31 error https://web.archive.org/web/20080913024317id_/http://www.park1.k12.wy.us:80/Job%20Listings.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 23:33:34 error https://web.archive.org/web/20080913133202id_/http://www.ccsd1.k12.wy.us:80/Documents/Job_Posting/Certified/ None <urlopen error [Errno 111] Connection refused>
+2026-12-14 23:39:17 error https://web.archive.org/web/20080913133207id_/http://www.fremont25.k12.wy.us:80/employment.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 23:45:23 error https://web.archive.org/web/20080914205349id_/http://www.bgh2.k12.wy.us:80/employment/k12sped.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 23:51:08 error https://web.archive.org/web/20080914205708id_/http://www.lcsd1.k12.wy.us:80/employment_opportunites.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-14 23:56:51 error https://web.archive.org/web/20080914205733id_/http://www.sheridan.k12.wy.us:80/jobs.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 00:03:13 error https://web.archive.org/web/20080919074440id_/http://www.cnv2.k12.wy.us:80/employment.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 00:08:57 error https://web.archive.org/web/20080922191846id_/http://www.jcsd1.k12.wy.us:80/jobs.cfm? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 00:15:40 error https://web.archive.org/web/20081010191108id_/http://www.bgh2.k12.wy.us:80/district/personnel/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-15 00:22:41 error https://web.archive.org/web/20081203114034id_/http://www.jcsd1.k12.wy.us:80/jobs.cfm? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 00:28:25 error https://web.archive.org/web/20081207021535id_/http://www.sw2.k12.wy.us:80/index.php?site=dist&page=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-15 00:34:48 error https://web.archive.org/web/20081218231711id_/http://www.platte1.k12.wy.us:80/index.php?page=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-15 00:41:12 error https://web.archive.org/web/20081224124527id_/http://www.sw2.k12.wy.us:80/index.php?site=dist&page=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-15 00:50:32 error https://web.archive.org/web/20090113080916id_/http://www.park1.k12.wy.us:80/Job%20Listings.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 00:56:36 error https://web.archive.org/web/20090123010913id_/http://www.jcsd1.k12.wy.us:80/jobs.cfm? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 01:04:18 error https://web.archive.org/web/20090228162752id_/http://www.fremont14.k12.wy.us:80/Employment/employmentPub.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-15 01:10:01 error https://web.archive.org/web/20090228163333id_/http://www.fremont14.k12.wy.us:80/Employment/EmploymentPub.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-15 01:15:46 error https://web.archive.org/web/20090304190153id_/http://www.park1.k12.wy.us:80/WEB%20BASED%20AR%20OP/JOB%20DESCRIPTIONS.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 01:21:30 error https://web.archive.org/web/20090327014957id_/http://www.jcsd1.k12.wy.us:80/jobs.cfm? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 01:26:51 progress 100 this run; 41519 of 69326
+2026-12-15 01:28:19 error https://web.archive.org/web/20090423064358id_/http://www.fre6.k12.wy.us:80/jobs.html None <urlopen error [Errno 111] Connection refused>
+2026-12-15 01:35:25 error https://web.archive.org/web/20090524025605id_/http://www.fre6.k12.wy.us:80/jobs.html None <urlopen error [Errno 111] Connection refused>
+2026-12-15 01:42:08 error https://web.archive.org/web/20090618081506id_/http://www.fremont14.k12.wy.us:80/High/default.aspx/Employment/EmploymentPub.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-15 01:48:56 error https://web.archive.org/web/20090714014542id_/http://gps.bgh3.k12.wy.us:80/Vacancies.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 01:54:41 error https://web.archive.org/web/20090714224836id_/http://www.sw2.k12.wy.us:80/dist/employment.php None <urlopen error [Errno 111] Connection refused>
+2026-12-15 02:00:46 error https://web.archive.org/web/20090717054335id_/http://www.hotsprings.k12.wy.us:80/vnews/display.v/SEC/Front%20Page%3E%3EEmployment None <urlopen error [Errno 111] Connection refused>
+2026-12-15 02:07:32 error https://web.archive.org/web/20090922005916id_/http://www.hotsprings.k12.wy.us:80/vnews/display.v/SEC/Front%20Page%3E%3EEmployment None <urlopen error [Errno 111] Connection refused>
+2026-12-15 02:13:35 error https://web.archive.org/web/20090927020744id_/http://gps.bgh3.k12.wy.us:80/Vacancies.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 02:19:20 error https://web.archive.org/web/20090928020923id_/http://www.fre6.k12.wy.us:80/jobs.html None <urlopen error [Errno 111] Connection refused>
+2026-12-15 02:25:05 error https://web.archive.org/web/20090928035826id_/http://www.jcsd1.k12.wy.us:80/jobs.cfm? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 02:30:50 error https://web.archive.org/web/20090929013410id_/http://www.fremont25.k12.wy.us:80/standards/highschool/career/enginePerformance.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 02:41:09 error https://web.archive.org/web/20091015130612id_/http://www.fremont25.k12.wy.us:80/standards/highschool/career/advAcctg.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 02:48:36 error https://web.archive.org/web/20091016213608id_/http://www.fremont25.k12.wy.us:80/standards/highschool/career/compConceptsI.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 02:54:40 error https://web.archive.org/web/20091016215251id_/http://www.fremont25.k12.wy.us:80/standards/highschool/career/businessLaw.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 03:02:26 error https://web.archive.org/web/20091212035757id_/http://www.fremont25.k12.wy.us:80/standards/highschool/career/introGraphicComm.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 03:09:12 error https://web.archive.org/web/20091216002545id_/http://www.fremont25.k12.wy.us:80/employment.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-15 03:14:12 == stopping: chunk time limit (rerun to resume)
