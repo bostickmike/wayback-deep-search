@@ -6610,3 +6610,55 @@
 2026-12-15 19:10:57 error https://web.archive.org/web/20180810113602id_/http://www.sheridan.k12.wy.us:80/Employment/16 None <urlopen error [Errno 111] Connection refused>
 2026-12-15 19:14:24 error https://web.archive.org/web/20180823203622id_/http://www.sheridan.k12.wy.us:80/employment None <urlopen error [Errno 111] Connection refused>
 2026-12-15 19:17:08 == stopping: chunk time limit (rerun to resume)
+2026-12-15 19:17:37 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-15 19:17:37 == run start: queue 69326, done 42382, to do 26895
+2026-12-15 19:18:39 error https://web.archive.org/web/20180910051813id_/http://www.sheridan.k12.wy.us:80/Employment/16 None <urlopen error [Errno 111] Connection refused>
+2026-12-15 19:28:48 error https://web.archive.org/web/20181112024323id_/http://www.sheridan.k12.wy.us:80/Employment/16 None <urlopen error [Errno 111] Connection refused>
+2026-12-15 19:37:24 error https://web.archive.org/web/20190127001931id_/http://www.sheridan.k12.wy.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-15 19:44:54 error https://web.archive.org/web/20190331060853id_/http://www.sheridan.k12.wy.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-15 19:52:17 error https://web.archive.org/web/20190531142408id_/http://www.sheridan.k12.wy.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-15 19:58:40 error https://web.archive.org/web/20190627191450id_/http://www.park16.k12.wy.us:80/District/employment_opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-15 20:04:41 error https://web.archive.org/web/20190702074355id_/http://www.sheridan.k12.wy.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-15 20:12:59 error https://web.archive.org/web/20190803211327id_/http://www.sheridan.k12.wy.us:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-15 20:28:43 error https://web.archive.org/web/20220127000700id_/https://www.ccsd.k12.wy.us/cms/lib/WY02216360/Centricity/Domain/30/8250%20Board%20Vacancies.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-15 20:35:14 error https://web.archive.org/web/20220517214931id_/https://www.ccsd.k12.wy.us/cms/lib/WY02216360/Centricity/Domain/30/4020R%20Recruitment%20Selection%20and None <urlopen error [Errno 111] Connection refused>
+2026-12-15 20:46:13 error https://web.archive.org/web/20230927013416id_/https://www.sheridan.k12.wy.us/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-15 20:54:36 error https://web.archive.org/web/20240813184609id_/https://www.ccsd.k12.wy.us/departments/human-resources/employee-wellness/wellness-screenings/blood-draw- None <urlopen error [Errno 111] Connection refused>
+2026-12-15 21:00:34 error https://web.archive.org/web/20240813191953id_/https://www.ccsd.k12.wy.us/departments/human-resources/employee-wellness/wellness-screenings None <urlopen error [Errno 111] Connection refused>
+2026-12-15 21:06:33 error https://web.archive.org/web/20240813195252id_/https://www.ccsd.k12.wy.us/departments/human-resources/payroll None <urlopen error [Errno 111] Connection refused>
+2026-12-15 21:11:51 progress 100 this run; 42482 of 69326
+2026-12-15 21:13:07 error https://web.archive.org/web/20240814002939id_/https://www.ccsd.k12.wy.us/departments/human-resources/employee-wellness/wellness-committee-information None <urlopen error [Errno 111] Connection refused>
+2026-12-15 21:20:01 error https://web.archive.org/web/20240815070118id_/https://employment.ccsd.k12.wy.us/teach-in-ccsd None <urlopen error [Errno 111] Connection refused>
+2026-12-15 21:26:01 error https://web.archive.org/web/20240815070549id_/https://employment.ccsd.k12.wy.us/robots.txt None <urlopen error [Errno 111] Connection refused>
+2026-12-15 21:32:01 error https://web.archive.org/web/20240815070725id_/https://employment.ccsd.k12.wy.us/production/qa-testing? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 21:38:00 error https://web.archive.org/web/20240815070846id_/https://employment.ccsd.k12.wy.us/production/athletics/single-event? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 21:43:58 error https://web.archive.org/web/20240815070931id_/https://employment.ccsd.k12.wy.us/about None <urlopen error [Errno 111] Connection refused>
+2026-12-15 21:50:18 error https://web.archive.org/web/20240815071021id_/https://employment.ccsd.k12.wy.us/families None <urlopen error [Errno 111] Connection refused>
+2026-12-15 21:56:17 error https://web.archive.org/web/20240815071236id_/https://employment.ccsd.k12.wy.us/instructions? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 22:02:16 error https://web.archive.org/web/20240815071342id_/https://employment.ccsd.k12.wy.us/production/page-layout/one-column-over-two? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 22:08:09 error https://web.archive.org/web/20240815071623id_/https://employment.ccsd.k12.wy.us/production/organizational/tabs? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 22:14:06 error https://web.archive.org/web/20240815071634id_/https://employment.ccsd.k12.wy.us/attendance-areas None <urlopen error [Errno 111] Connection refused>
+2026-12-15 22:20:03 error https://web.archive.org/web/20240815071645id_/https://employment.ccsd.k12.wy.us/production/page-layout/3-column-layout None <urlopen error [Errno 111] Connection refused>
+2026-12-15 22:26:02 error https://web.archive.org/web/20240815071840id_/https://employment.ccsd.k12.wy.us/production/organizational/accordion None <urlopen error [Errno 111] Connection refused>
+2026-12-15 22:31:59 error https://web.archive.org/web/20240815071909id_/https://employment.ccsd.k12.wy.us/production/athletics/single-event None <urlopen error [Errno 111] Connection refused>
+2026-12-15 22:37:57 error https://web.archive.org/web/20240815072008id_/https://employment.ccsd.k12.wy.us/production/banners/left-banner? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 22:43:56 error https://web.archive.org/web/20240815072048id_/https://employment.ccsd.k12.wy.us/production/page-layout/three-column-bottom None <urlopen error [Errno 111] Connection refused>
+2026-12-15 22:49:53 error https://web.archive.org/web/20240815072301id_/https://employment.ccsd.k12.wy.us/production/social-elements/feeds None <urlopen error [Errno 111] Connection refused>
+2026-12-15 22:55:49 error https://web.archive.org/web/20240815072327id_/https://employment.ccsd.k12.wy.us/production/qa-testing/qa-testing-buttons None <urlopen error [Errno 111] Connection refused>
+2026-12-15 23:01:48 error https://web.archive.org/web/20240815072410id_/https://employment.ccsd.k12.wy.us/production/page-layout/1-column-layout None <urlopen error [Errno 111] Connection refused>
+2026-12-15 23:07:48 error https://web.archive.org/web/20240815072427id_/https://employment.ccsd.k12.wy.us/production/social-elements None <urlopen error [Errno 111] Connection refused>
+2026-12-15 23:14:27 error https://web.archive.org/web/20240815073140id_/https://employment.ccsd.k12.wy.us/production/search None <urlopen error [Errno 111] Connection refused>
+2026-12-15 23:20:25 error https://web.archive.org/web/20240815073214id_/https://employment.ccsd.k12.wy.us/production/constituent/students? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 23:26:24 error https://web.archive.org/web/20240815073500id_/https://employment.ccsd.k12.wy.us/production/embed None <urlopen error [Errno 111] Connection refused>
+2026-12-15 23:32:18 error https://web.archive.org/web/20240815073536id_/https://employment.ccsd.k12.wy.us/production/banners/left-banner None <urlopen error [Errno 111] Connection refused>
+2026-12-15 23:38:19 error https://web.archive.org/web/20240815073539id_/https://employment.ccsd.k12.wy.us/production/page-layout/two-column-right-sidebar None <urlopen error [Errno 111] Connection refused>
+2026-12-15 23:44:20 error https://web.archive.org/web/20240815073630id_/https://employment.ccsd.k12.wy.us/production/page-layout/three-columns-top None <urlopen error [Errno 111] Connection refused>
+2026-12-15 23:50:21 error https://web.archive.org/web/20240815073717id_/https://employment.ccsd.k12.wy.us/production/posts? None <urlopen error [Errno 111] Connection refused>
+2026-12-15 23:56:21 error https://web.archive.org/web/20240815073915id_/https://employment.ccsd.k12.wy.us/production/organizational/one-column? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 00:02:41 error https://web.archive.org/web/20240815074254id_/https://employment.ccsd.k12.wy.us/production/search? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 00:09:01 error https://web.archive.org/web/20240815074632id_/https://employment.ccsd.k12.wy.us/search-results None <urlopen error [Errno 111] Connection refused>
+2026-12-16 00:15:01 error https://web.archive.org/web/20240815074736id_/https://employment.ccsd.k12.wy.us/icon-library None <urlopen error [Errno 111] Connection refused>
+2026-12-16 00:21:17 error https://web.archive.org/web/20240815074953id_/https://employment.ccsd.k12.wy.us/production/page-layout/three-columns-middle None <urlopen error [Errno 111] Connection refused>
+2026-12-16 00:27:17 error https://web.archive.org/web/20240815074958id_/https://employment.ccsd.k12.wy.us/icon-library? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 00:33:39 error https://web.archive.org/web/20240815075251id_/https://employment.ccsd.k12.wy.us/production/page-layout? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 00:38:39 == stopping: chunk time limit (rerun to resume)
