@@ -6719,3 +6719,103 @@
 2026-12-16 05:48:32 error https://web.archive.org/web/20240815101626id_/https://employment.ccsd.k12.wy.us/careers None <urlopen error [Errno 111] Connection refused>
 2026-12-16 05:54:57 error https://web.archive.org/web/20240815102741id_/https://employment.ccsd.k12.wy.us/production/page-layout/2-column-layout? None <urlopen error [Errno 111] Connection refused>
 2026-12-16 05:59:57 == stopping: chunk time limit (rerun to resume)
+2026-12-16 06:00:25 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-16 06:00:26 == run start: queue 69326, done 42590, to do 26687
+2026-12-16 06:01:11 error https://web.archive.org/web/20240815103947id_/https://employment.ccsd.k12.wy.us/production/navigation/tier-three-page/tier-four-page? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:04:02 error https://web.archive.org/web/20240815105910id_/https://employment.ccsd.k12.wy.us/student-teachers None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:06:45 error https://web.archive.org/web/20240815111806id_/https://employment.ccsd.k12.wy.us/production/page-layout/two-columns-middle? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:09:26 error https://web.archive.org/web/20240815112658id_/https://employment.ccsd.k12.wy.us/non-discrimination-information None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:12:17 error https://web.archive.org/web/20240815120736id_/https://employment.ccsd.k12.wy.us/instructions None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:15:00 error https://web.archive.org/web/20240815121256id_/https://employment.ccsd.k12.wy.us/production/page-layout/two-columns-middle None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:17:46 error https://web.archive.org/web/20240815125713id_/https://employment.ccsd.k12.wy.us/production/athletics/events-list? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:20:35 error https://web.archive.org/web/20240815135202id_/https://employment.ccsd.k12.wy.us/production/athletics None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:23:26 error https://web.archive.org/web/20240815144448id_/https://employment.ccsd.k12.wy.us/page.cfm None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:26:10 error https://web.archive.org/web/20240815154928id_/https://employment.ccsd.k12.wy.us/production/athletics/profile None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:28:57 error https://web.archive.org/web/20240815163626id_/https://employment.ccsd.k12.wy.us/production/posts/grid None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:31:43 error https://web.archive.org/web/20240815174559id_/https://employment.ccsd.k12.wy.us/production/organizational/two-column? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:34:26 error https://web.archive.org/web/20240815204907id_/https://employment.ccsd.k12.wy.us/production/social-elements? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:37:18 error https://web.archive.org/web/20240815212430id_/https://employment.ccsd.k12.wy.us/instructions/homepage? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:40:01 error https://web.archive.org/web/20240815213708id_/https://employment.ccsd.k12.wy.us/production/constituent/profile? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:42:56 error https://web.archive.org/web/20240815230443id_/https://employment.ccsd.k12.wy.us/community-attractions None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:45:51 error https://web.archive.org/web/20240816001323id_/https://employment.ccsd.k12.wy.us/production/page-layout/two-column-bottom-right-sidebar? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:48:44 error https://web.archive.org/web/20240816002834id_/https://employment.ccsd.k12.wy.us/community-link None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:51:44 error https://web.archive.org/web/20240816005801id_/https://employment.ccsd.k12.wy.us/production/posts/list? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:54:26 error https://web.archive.org/web/20240816015013id_/https://employment.ccsd.k12.wy.us/production/navigation? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 06:57:15 error https://web.archive.org/web/20240816172042id_/https://employment.ccsd.k12.wy.us/production/page-layout/3-column-layout? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:00:00 error https://web.archive.org/web/20241001215441id_/https://www.ccsd.k12.wy.us/departments/human-resources/employee-wellness/wellness-screenings/test-screen None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:04:19 error https://web.archive.org/web/20241010135442id_/https://employment.ccsd.k12.wy.us/community-attractions None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:07:09 error https://web.archive.org/web/20241010140011id_/https://employment.ccsd.k12.wy.us/teach-in-ccsd None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:10:06 error https://web.archive.org/web/20241010141121id_/https://employment.ccsd.k12.wy.us/non-discrimination-information None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:13:17 error https://web.archive.org/web/20241010141534id_/https://employment.ccsd.k12.wy.us/student-support-services None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:16:12 error https://web.archive.org/web/20241010145057id_/https://employment.ccsd.k12.wy.us/district None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:19:23 error https://web.archive.org/web/20241210054156id_/https://employment.ccsd.k12.wy.us/ None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:22:26 error https://web.archive.org/web/20250117010523id_/https://www.sheridan.k12.wy.us/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:27:53 progress 100 this run; 42690 of 69326
+2026-12-16 07:28:17 error https://web.archive.org/web/20250320083423id_/https://employment.ccsd.k12.wy.us/non-discrimination-information None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:31:06 error https://web.archive.org/web/20250325184109id_/https://www.sheridan.k12.wy.us/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:34:30 error https://web.archive.org/web/20250418101441id_/https://employment.ccsd.k12.wy.us/ None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:38:08 error https://web.archive.org/web/20250523175704id_/https://employment.ccsd.k12.wy.us/ None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:41:07 error https://web.archive.org/web/20250617231105id_/https://www.sheridan.k12.wy.us/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:43:54 error https://web.archive.org/web/20250620075512id_/https://employment.ccsd.k12.wy.us/attendance-areas None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:47:26 error https://web.archive.org/web/20250813133538id_/https://employment.ccsd.k12.wy.us/ None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:54:04 error https://web.archive.org/web/20251013143242id_/https://employment.ccsd.k12.wy.us/student-teachers None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-16 07:57:07 error https://web.archive.org/web/20251013155846id_/https://employment.ccsd.k12.wy.us/community-links None <urlopen error [Errno 111] Connection refused>
+2026-12-16 07:59:56 error https://web.archive.org/web/20251014134945id_/https://www.ccsd.k12.wy.us/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:03:59 error https://web.archive.org/web/20251028084208id_/https://employment.ccsd.k12.wy.us/production/qa-testing/qa-testing-content None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:06:41 error https://web.archive.org/web/20251028084417id_/https://employment.ccsd.k12.wy.us/production/athletics/table None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:09:22 error https://web.archive.org/web/20251028084831id_/https://employment.ccsd.k12.wy.us/job-descriptions/details-job-descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:12:32 error https://web.archive.org/web/20251028101338id_/https://employment.ccsd.k12.wy.us/production/qa-testing None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:15:14 error https://web.archive.org/web/20251107071519id_/https://employment.ccsd.k12.wy.us/ None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:22:20 error https://web.archive.org/web/20251216105226id_/https://employment.ccsd.k12.wy.us/assets/icomoon/fonts/icomoon-18c685c55e8c6c79e08808a7654859b50690ceed8 None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-16 08:28:01 error https://web.archive.org/web/20260123020029id_/https://employment.ccsd.k12.wy.us/non-discrimination-information None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:30:49 error https://web.archive.org/web/20260201082336id_/https://www.ccsd.k12.wy.us/post-details/~board/home-page-district-news-slideshow/post/little-powder-scho None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:33:15 progress 200 this run; 42790 of 69326
+2026-12-16 08:33:57 error https://web.archive.org/web/20260215073829id_/https://employment.ccsd.k12.wy.us/job-descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:37:49 error https://web.archive.org/web/20260309121309id_/https://www.ccsd.k12.wy.us/departments/human-resources/payroll None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:40:51 error https://web.archive.org/web/20260513032327id_/https://www.ccsd.k12.wy.us/post-details/~board/home-page-district-news-slideshow/post/little-powder-scho None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:43:47 error https://web.archive.org/web/20260513040037id_/https://www.ccsd.k12.wy.us/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:47:10 error https://web.archive.org/web/20260707203903id_/https://www.ccsd.k12.wy.us/departments/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:49:51 error https://web.archive.org/web/20260708034858id_/https://employment.ccsd.k12.wy.us/assets/font-icon/font-icon-ad43127fec9e06e6b31009312eef7cc50af24d7efac None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:52:44 error https://web.archive.org/web/20260713024112id_/https://employment.ccsd.k12.wy.us/student-teachers None <urlopen error [Errno 111] Connection refused>
+2026-12-16 08:58:09 error https://web.archive.org/web/20260812000539id_/https://employment.ccsd.k12.wy.us/district None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:01:11 error https://web.archive.org/web/20260814185620id_/https://employment.ccsd.k12.wy.us/assets/font-icon/font-icon-ad43127fec9e06e6b31009312eef7cc50af24d7efac None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:04:11 error https://web.archive.org/web/20260814185635id_/https://employment.ccsd.k12.wy.us/uploaded/themes/default_24/fonts/bpa-icon-library.eot? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:06:54 error https://web.archive.org/web/20090322185739id_/http://www.k12jobspot.com:80/default.aspx?State=WY None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:09:44 error https://web.archive.org/web/20090428052654id_/http://k12jobspot.com:80/?State=MT None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:12:55 error https://web.archive.org/web/20090830220751id_/http://www.k12jobspot.com:80/?State=wyoming&City=Evanston None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:19:24 error https://web.archive.org/web/20090905072619id_/http://www.k12jobspot.com:80/security-jobs?State=WY None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-16 09:25:49 error https://web.archive.org/web/20090918233359id_/http://www.k12jobspot.com:80/elementary-jobs?State=WY None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-16 09:28:58 error https://web.archive.org/web/20090919013656id_/http://www.k12jobspot.com:80/wyoming-teaching-jobs?Keyword=athletics-activities None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:33:45 error https://web.archive.org/web/20091030172620id_/http://k12jobspot.com:80/montana-teaching-jobs None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:36:50 error https://web.archive.org/web/20091111055822id_/http://www.k12jobspot.com:80/wyoming-teaching-jobs?Keyword=maintenance-custodial None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:39:35 error https://web.archive.org/web/20091111161439id_/http://www.k12jobspot.com:80/montana-teaching-jobs?Keyword=student-support-special-education None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:42:36 error https://web.archive.org/web/20091113122720id_/http://www.k12jobspot.com:80/montana-teaching-jobs None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:44:45 progress 300 this run; 42890 of 69326
+2026-12-16 09:46:56 error https://web.archive.org/web/20100105083252id_/http://k12jobspot.com/wyoming-teaching-jobs?Keyword=transportation None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:49:48 error https://web.archive.org/web/20100105123424id_/http://k12jobspot.com/wyoming-teaching-jobs?Keyword=elementary None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:53:40 error https://web.archive.org/web/20100208001244id_/http://k12jobspot.com/montana-teaching-jobs?Keyword=administration None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:57:03 error https://web.archive.org/web/20100208024223id_/http://k12jobspot.com/maintenance-custodial-jobs?State=WY None <urlopen error [Errno 111] Connection refused>
+2026-12-16 09:59:54 error https://web.archive.org/web/20100208024518id_/http://k12jobspot.com/wyoming-teaching-jobs?ZipCode=82931 None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:02:43 error https://web.archive.org/web/20100208024612id_/http://k12jobspot.com/transportation-jobs?State=WY None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:06:32 error https://web.archive.org/web/20100208050900id_/http://k12jobspot.com/technology-jobs?State=MT None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:09:14 error https://web.archive.org/web/20100208051257id_/http://k12jobspot.com/montana-teaching-jobs?State=montana&JobType=Technical+Support None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:12:11 error https://web.archive.org/web/20100208051726id_/http://k12jobspot.com/maintenance-custodial-jobs?State=MT None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:15:11 error https://web.archive.org/web/20100208051842id_/http://k12jobspot.com/montana-teaching-jobs?State=MT None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:18:41 error https://web.archive.org/web/20100216203319id_/http://www.k12jobspot.com:80/montana-teaching-jobs None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:21:41 error https://web.archive.org/web/20100304145900id_/http://k12jobspot.com:80/Support-Staff-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:24:46 error https://web.archive.org/web/20100310100702id_/http://k12jobspot.com:80/Elementary-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:27:28 error https://web.archive.org/web/20100323205649id_/http://www.k12jobspot.com:80/montana-teaching-jobs None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:32:40 error https://web.archive.org/web/20100605020112id_/http://k12jobspot.com:80/High-School-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:38:45 progress 400 this run; 42990 of 69326
+2026-12-16 10:40:06 error https://web.archive.org/web/20100730123401id_/http://k12jobspot.com:80/Support-Staff-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:43:20 error https://web.archive.org/web/20100818020901id_/http://k12jobspot.com:80/Licensed---Non-Teaching-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:46:03 error https://web.archive.org/web/20100818021138id_/http://k12jobspot.com:80/Licensed---Non-Teaching-jobs-in-Montana None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:48:48 error https://web.archive.org/web/20100820225900id_/http://k12jobspot.com:80/montana-teaching-jobs/148470? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 10:56:39 error https://web.archive.org/web/20100920115110id_/http://k12jobspot.com:80/montana-teaching-jobs/148470? None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-16 10:59:47 error https://web.archive.org/web/20100921211536id_/http://www.k12jobspot.com:80/Licensed---Teaching-jobs-in-Montana None <urlopen error [Errno 111] Connection refused>
+2026-12-16 11:03:02 error https://web.archive.org/web/20101006001036id_/http://k12jobspot.com:80/montana-teaching-jobs/146110? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 11:06:13 error https://web.archive.org/web/20101022072440id_/http://www.k12jobspot.com:80/Montana-teaching-jobs None <urlopen error [Errno 111] Connection refused>
+2026-12-16 11:11:18 error https://web.archive.org/web/20101031114601id_/http://k12jobspot.com/Transportation-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-16 11:17:06 error https://web.archive.org/web/20101221233116id_/http://k12jobspot.com:80/montana-teaching-jobs/171625? None <urlopen error [Errno 111] Connection refused>
+2026-12-16 11:20:28 error https://web.archive.org/web/20110127135014id_/http://k12jobspot.com/Nutrition-Food-Service-jobs-in-Montana None <urlopen error [Errno 111] Connection refused>
+2026-12-16 11:22:28 == stopping: chunk time limit (rerun to resume)
