@@ -6875,3 +6875,15 @@
 2026-12-16 16:34:03 error https://web.archive.org/web/20121004123033id_/http://k12jobspot.com/Administration-jobs-in-Wyoming None <urlopen error timed out>
 2026-12-16 16:39:51 error https://web.archive.org/web/20121005041745id_/http://k12jobspot.com/Montana-teaching-jobs?MaxAge=14 None <urlopen error timed out>
 2026-12-16 16:43:14 == stopping: chunk time limit (rerun to resume)
+2026-12-16 16:44:11 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-16 16:44:11 == run start: queue 69326, done 43402, to do 25875
+2026-12-16 17:20:59 progress 100 this run; 43502 of 69326
+2026-12-16 17:56:23 progress 200 this run; 43602 of 69326
+2026-12-16 18:33:01 progress 300 this run; 43702 of 69326
+2026-12-16 19:08:56 progress 400 this run; 43802 of 69326
+2026-12-16 19:44:43 progress 500 this run; 43902 of 69326
+2026-12-16 20:20:55 progress 600 this run; 44002 of 69326
+2026-12-16 20:30:02 error https://web.archive.org/web/20130331121725id_/http://k12jobspot.com/Default.aspx?JobType=Principal&State=Wyoming 503 HTTP Error 503: Service Unavailable
+2026-12-16 21:02:47 progress 700 this run; 44102 of 69326
+2026-12-16 21:38:36 progress 800 this run; 44202 of 69326
+2026-12-16 22:04:25 == stopping: chunk time limit (rerun to resume)
