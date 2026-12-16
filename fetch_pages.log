@@ -6819,3 +6819,59 @@
 2026-12-16 11:17:06 error https://web.archive.org/web/20101221233116id_/http://k12jobspot.com:80/montana-teaching-jobs/171625? None <urlopen error [Errno 111] Connection refused>
 2026-12-16 11:20:28 error https://web.archive.org/web/20110127135014id_/http://k12jobspot.com/Nutrition-Food-Service-jobs-in-Montana None <urlopen error [Errno 111] Connection refused>
 2026-12-16 11:22:28 == stopping: chunk time limit (rerun to resume)
+2026-12-16 11:22:58 == pacing arm B: 15 s between requests, 120 s wait after a failed try
+2026-12-16 11:22:58 == run start: queue 69326, done 43061, to do 26216
+2026-12-16 11:27:47 error https://web.archive.org/web/20110128044854id_/http://k12jobspot.com/Coaching-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 11:32:09 error https://web.archive.org/web/20110128044916id_/http://k12jobspot.com/Coaching-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 11:38:08 error https://web.archive.org/web/20110128080558id_/http://k12jobspot.com/Technology-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 11:49:35 error https://web.archive.org/web/20110205065528id_/http://k12jobspot.com/Licensed---Non-Teaching-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 11:56:58 error https://web.archive.org/web/20110205131659id_/http://k12jobspot.com/Athletics-Activities-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 12:01:18 error https://web.archive.org/web/20110205131809id_/http://k12jobspot.com/Licensed---Teaching-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 12:05:39 error https://web.archive.org/web/20110205131816id_/http://k12jobspot.com/Administration-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 12:14:46 error https://web.archive.org/web/20110310054107id_/http://k12jobspot.com:80/Security-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 12:19:29 error https://web.archive.org/web/20110320192017id_/http://k12jobspot.com:80/montana-teaching-jobs/177322? None <urlopen error timed out>
+2026-12-16 12:28:29 error https://web.archive.org/web/20110702013703id_/http://k12jobspot.com:80/Business-Marketing-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 12:35:40 error https://web.archive.org/web/20110814140751id_/http://k12jobspot.com/Elementary-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 12:41:28 progress 100 this run; 43161 of 69326
+2026-12-16 12:43:28 error https://web.archive.org/web/20110912022352id_/http://k12jobspot.com:80/Industrial-Technology-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 12:48:29 error https://web.archive.org/web/20110912055353id_/http://k12jobspot.com:80/Paraprofessional-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 13:04:18 error https://web.archive.org/web/20111003052933id_/http://k12jobspot.com:80/Manager-Supervisor-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 13:14:11 error https://web.archive.org/web/20111112135320id_/http://k12jobspot.com:80/Support-Staff-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 13:27:23 error https://web.archive.org/web/20120329114939id_/http://k12jobspot.com:80/Athletics-Activities-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 13:32:06 error https://web.archive.org/web/20120406065953id_/http://k12jobspot.com:80/Administration-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 13:37:30 error https://web.archive.org/web/20120414171040id_/http://k12jobspot.com:80/High-School-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 13:42:12 error https://web.archive.org/web/20120415110146id_/http://k12jobspot.com:80/High-School-jobs-in-Helena-Montana None <urlopen error timed out>
+2026-12-16 13:46:54 error https://web.archive.org/web/20120415185742id_/http://k12jobspot.com:80/jobs-in-Helena-Montana None <urlopen error timed out>
+2026-12-16 13:51:38 error https://web.archive.org/web/20120416033134id_/http://k12jobspot.com:80/Support-Staff-jobs-in-Wyoming-Michigan None <urlopen error timed out>
+2026-12-16 13:57:51 progress 200 this run; 43261 of 69326
+2026-12-16 14:00:34 error https://web.archive.org/web/20120517045138id_/http://k12jobspot.com:80/Supervisor-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 14:05:05 error https://web.archive.org/web/20120517045219id_/http://k12jobspot.com:80/Supervisor-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 14:09:28 error https://web.archive.org/web/20120518212516id_/http://k12jobspot.com:80/Manager-Supervisor-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 14:14:10 error https://web.archive.org/web/20120523102315id_/http://k12jobspot.com:80/montana-teaching-jobs/340769? None <urlopen error timed out>
+2026-12-16 14:18:34 error https://web.archive.org/web/20120523102338id_/http://k12jobspot.com:80/montana-teaching-jobs/354690? None <urlopen error timed out>
+2026-12-16 14:23:16 error https://web.archive.org/web/20120602074758id_/http://k12jobspot.com:80/Business-Marketing-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 14:29:04 error https://web.archive.org/web/20120616151046id_/http://k12jobspot.com:80/High-School-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 14:33:47 error https://web.archive.org/web/20120623071814id_/http://k12jobspot.com:80/montana-teaching-jobs/340769? None <urlopen error timed out>
+2026-12-16 14:39:55 error https://web.archive.org/web/20120717080120id_/http://k12jobspot.com:80/High-School-jobs-in-Montana None <urlopen error timed out>
+2026-12-16 14:44:16 error https://web.archive.org/web/20120717080158id_/http://k12jobspot.com:80/montana-teaching-jobs/369354? None <urlopen error timed out>
+2026-12-16 14:51:06 error https://web.archive.org/web/20120820144105id_/http://k12jobspot.com:80/Elementary-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 14:57:13 error https://web.archive.org/web/20120826211002id_/http://k12jobspot.com:80/montana-teaching-jobs/395281? None <urlopen error timed out>
+2026-12-16 15:03:43 error https://web.archive.org/web/20120902174253id_/http://k12jobspot.com:80/Montana-teaching-jobs None <urlopen error timed out>
+2026-12-16 15:08:06 error https://web.archive.org/web/20120902195409id_/http://k12jobspot.com:80/jobs-in-Wyoming_MI None <urlopen error timed out>
+2026-12-16 15:12:28 error https://web.archive.org/web/20120920034424id_/http://k12jobspot.com/Montana-teaching-jobs None <urlopen error timed out>
+2026-12-16 15:20:06 error https://web.archive.org/web/20120922104218id_/http://k12jobspot.com/Montana-teaching-jobs None <urlopen error timed out>
+2026-12-16 15:24:26 error https://web.archive.org/web/20120922104229id_/http://k12jobspot.com/Wyoming-teaching-jobs None <urlopen error timed out>
+2026-12-16 15:30:38 error https://web.archive.org/web/20120923031912id_/http://k12jobspot.com/Wyoming-teaching-jobs None <urlopen error timed out>
+2026-12-16 15:34:59 error https://web.archive.org/web/20120923081330id_/http://k12jobspot.com/Montana-teaching-jobs None <urlopen error timed out>
+2026-12-16 15:44:40 error https://web.archive.org/web/20120925033617id_/http://k12jobspot.com/Montana-teaching-jobs None <urlopen error timed out>
+2026-12-16 15:51:52 error https://web.archive.org/web/20120926151932id_/http://k12jobspot.com/Wyoming-teaching-jobs None <urlopen error timed out>
+2026-12-16 15:56:15 error https://web.archive.org/web/20120928152752id_/http://k12jobspot.com/Montana-teaching-jobs None <urlopen error timed out>
+2026-12-16 16:02:13 progress 300 this run; 43361 of 69326
+2026-12-16 16:04:13 error https://web.archive.org/web/20120930053243id_/http://k12jobspot.com/Wyoming-teaching-jobs None <urlopen error timed out>
+2026-12-16 16:10:21 error https://web.archive.org/web/20121001212044id_/http://k12jobspot.com/Wyoming-teaching-jobs None <urlopen error timed out>
+2026-12-16 16:16:38 error https://web.archive.org/web/20121002222723id_/http://k12jobspot.com/Wyoming-teaching-jobs None <urlopen error timed out>
+2026-12-16 16:21:40 error https://web.archive.org/web/20121004092923id_/http://k12jobspot.com/Middle-School-jobs-in-Montana 503 HTTP Error 503: Service Unavailable
+2026-12-16 16:28:59 error https://web.archive.org/web/20121004112913id_/http://k12jobspot.com/Athletics-Activities-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 16:34:03 error https://web.archive.org/web/20121004123033id_/http://k12jobspot.com/Administration-jobs-in-Wyoming None <urlopen error timed out>
+2026-12-16 16:39:51 error https://web.archive.org/web/20121005041745id_/http://k12jobspot.com/Montana-teaching-jobs?MaxAge=14 None <urlopen error timed out>
+2026-12-16 16:43:14 == stopping: chunk time limit (rerun to resume)
