@@ -6887,3 +6887,60 @@
 2026-12-16 21:02:47 progress 700 this run; 44102 of 69326
 2026-12-16 21:38:36 progress 800 this run; 44202 of 69326
 2026-12-16 22:04:25 == stopping: chunk time limit (rerun to resume)
+2026-12-16 22:04:49 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-16 22:04:50 == run start: queue 69326, done 44277, to do 25000
+2026-12-16 22:08:06 error https://web.archive.org/web/20130522175726id_/http://k12jobspot.com/Administration-jobs-in-Wyoming?MaxAge=30 None <urlopen error [Errno 111] Connection refused>
+2026-12-16 22:13:59 error https://web.archive.org/web/20130522183706id_/http://k12jobspot.com/Licensed-Teaching-jobs-in-Wyoming?MaxAge=30 None <urlopen error [Errno 111] Connection refused>
+2026-12-16 22:20:25 error https://web.archive.org/web/20130523145435id_/http://k12jobspot.com/Licensed-Teaching-jobs-in-Montana?MaxAge=30 None <urlopen error [Errno 111] Connection refused>
+2026-12-16 22:26:17 error https://web.archive.org/web/20130523161539id_/http://k12jobspot.com/Licensed-Non-Teaching-jobs-in-Montana?MaxAge=30 None <urlopen error [Errno 111] Connection refused>
+2026-12-16 22:32:09 error https://web.archive.org/web/20130523200707id_/http://k12jobspot.com/Nutrition-Food-Service-jobs-in-Montana None <urlopen error [Errno 111] Connection refused>
+2026-12-16 22:38:36 error https://web.archive.org/web/20130525210331id_/http://k12jobspot.com/Support-Staff-jobs-in-Montana?MaxAge=30 None <urlopen error [Errno 111] Connection refused>
+2026-12-16 22:44:27 error https://web.archive.org/web/20130526050642id_/http://k12jobspot.com/Other-jobs-in-Montana?MaxAge=30 None <urlopen error [Errno 111] Connection refused>
+2026-12-16 22:50:19 error https://web.archive.org/web/20130526064123id_/http://k12jobspot.com/Administration-jobs-in-Montana?MaxAge=30 None <urlopen error [Errno 111] Connection refused>
+2026-12-16 22:57:22 error https://web.archive.org/web/20130526235049id_/http://k12jobspot.com/Default.aspx?State=Montana&MaxAge=30 None <urlopen error [Errno 111] Connection refused>
+2026-12-16 23:03:53 error https://web.archive.org/web/20130530044641id_/http://k12jobspot.com/Montana-teaching-jobs None <urlopen error [Errno 111] Connection refused>
+2026-12-16 23:10:22 error https://web.archive.org/web/20130530210751id_/http://k12jobspot.com/Athletics-Activities-jobs-in-Wyoming?MaxAge=3 None <urlopen error [Errno 111] Connection refused>
+2026-12-16 23:16:49 error https://web.archive.org/web/20130531004520id_/http://k12jobspot.com/Activities-Assistant-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-16 23:22:42 error https://web.archive.org/web/20130531015441id_/http://k12jobspot.com/Dean-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-16 23:28:29 error https://web.archive.org/web/20130531021132id_/http://k12jobspot.com/Coaching-Assistant-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-16 23:34:21 error https://web.archive.org/web/20130531030246id_/http://k12jobspot.com/Coaching-Assistant-jobs-in-Montana None <urlopen error [Errno 111] Connection refused>
+2026-12-16 23:40:13 error https://web.archive.org/web/20130531041856id_/http://k12jobspot.com/Activities-Assistant-jobs-in-Montana None <urlopen error [Errno 111] Connection refused>
+2026-12-16 23:46:09 error https://web.archive.org/web/20130531055324id_/http://k12jobspot.com/Athletics-Activities-jobs-in-Montana?MaxAge=14 None <urlopen error [Errno 111] Connection refused>
+2026-12-16 23:52:01 error https://web.archive.org/web/20130531074049id_/http://k12jobspot.com/Activities-Coordinator-jobs-in-Montana None <urlopen error [Errno 111] Connection refused>
+2026-12-16 23:57:53 error https://web.archive.org/web/20130531074115id_/http://k12jobspot.com/Community-Education-jobs-in-Montana None <urlopen error [Errno 111] Connection refused>
+2026-12-17 00:03:44 error https://web.archive.org/web/20130531074407id_/http://k12jobspot.com/Athletics-Activities-jobs-in-Wyoming?MaxAge=14 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 00:09:36 error https://web.archive.org/web/20130531074436id_/http://k12jobspot.com/Community-Education-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-17 00:15:33 error https://web.archive.org/web/20130531074506id_/http://k12jobspot.com/Activities-Coordinator-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-17 00:21:29 error https://web.archive.org/web/20130531074713id_/http://k12jobspot.com/Athletics-Activities-jobs-in-Wyoming?MaxAge=7 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 00:27:21 error https://web.archive.org/web/20130531111524id_/http://k12jobspot.com/Gifted-jobs-in-Wyoming?MaxAge=7 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 00:33:17 error https://web.archive.org/web/20130531125419id_/http://k12jobspot.com/Gifted-jobs-in-Wyoming?MaxAge=30 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 00:39:10 error https://web.archive.org/web/20130531140448id_/http://k12jobspot.com/Gifted-jobs-in-Montana?MaxAge=7 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 00:45:05 error https://web.archive.org/web/20130531140451id_/http://k12jobspot.com/Athletics-Activities-jobs-in-Montana?MaxAge=7 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 00:50:56 error https://web.archive.org/web/20130531140719id_/http://k12jobspot.com/Gifted-jobs-in-Wyoming?MaxAge=14 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 00:56:57 error https://web.archive.org/web/20130531161518id_/http://k12jobspot.com/Gifted-jobs-in-Wyoming?MaxAge=3 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 01:02:56 error https://web.archive.org/web/20130531204147id_/http://k12jobspot.com/Default.aspx?JobType=Athletics-Activities&State=Montana None <urlopen error [Errno 111] Connection refused>
+2026-12-17 01:08:53 error https://web.archive.org/web/20130531231150id_/http://k12jobspot.com/Gifted-jobs-in-Montana?MaxAge=3 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 01:14:48 error https://web.archive.org/web/20130601002216id_/http://k12jobspot.com/Gifted-jobs-in-Montana?MaxAge=30 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 01:20:39 error https://web.archive.org/web/20130601004744id_/http://k12jobspot.com/Gifted-jobs-in-Montana?MaxAge=14 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 01:26:31 error https://web.archive.org/web/20130601015340id_/http://k12jobspot.com/Default.aspx?JobType=Gifted&State=Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-17 01:32:29 error https://web.archive.org/web/20130602091556id_/http://k12jobspot.com/Assistant-Superintendent-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-17 01:38:25 error https://web.archive.org/web/20130602093900id_/http://k12jobspot.com/ECFE-jobs-in-Wyoming None <urlopen error [Errno 111] Connection refused>
+2026-12-17 01:44:20 error https://web.archive.org/web/20130602122539id_/http://k12jobspot.com/ECFE-jobs-in-Montana None <urlopen error [Errno 111] Connection refused>
+2026-12-17 01:50:15 error https://web.archive.org/web/20130602124434id_/http://k12jobspot.com/Assistant-Superintendent-jobs-in-Montana None <urlopen error [Errno 111] Connection refused>
+2026-12-17 01:56:06 error https://web.archive.org/web/20130602225218id_/http://k12jobspot.com:80/jobs-in-Wyoming_MI None <urlopen error [Errno 111] Connection refused>
+2026-12-17 02:02:04 error https://web.archive.org/web/20130603235511id_/http://k12jobspot.com:80/wyoming-teaching-jobs/519565? None <urlopen error [Errno 111] Connection refused>
+2026-12-17 02:07:56 error https://web.archive.org/web/20130603235527id_/http://k12jobspot.com:80/wyoming-teaching-jobs/525767? None <urlopen error [Errno 111] Connection refused>
+2026-12-17 02:13:51 error https://web.archive.org/web/20130605224211id_/https://k12jobspot.com/Register.aspx?ReturnUrl=Default.aspx%3fState%3dMontana None <urlopen error [Errno 111] Connection refused>
+2026-12-17 02:19:44 error https://web.archive.org/web/20130607020514id_/http://k12jobspot.com:80/montana-teaching-jobs/484549? None <urlopen error [Errno 111] Connection refused>
+2026-12-17 02:25:40 error https://web.archive.org/web/20130608054216id_/http://k12jobspot.com:80/Montana-teaching-jobs? None <urlopen error [Errno 111] Connection refused>
+2026-12-17 02:31:32 error https://web.archive.org/web/20130612153446id_/http://k12jobspot.com:80/montana-teaching-jobs/559750? None <urlopen error [Errno 111] Connection refused>
+2026-12-17 02:37:29 error https://web.archive.org/web/20130613005723id_/http://k12jobspot.com:80/montana-teaching-jobs/554965? None <urlopen error [Errno 111] Connection refused>
+2026-12-17 02:43:21 error https://web.archive.org/web/20130613005727id_/http://k12jobspot.com:80/montana-teaching-jobs/566217? None <urlopen error [Errno 111] Connection refused>
+2026-12-17 02:49:17 error https://web.archive.org/web/20130614053430id_/http://k12jobspot.com:80/montana-teaching-jobs/?ID=559750 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 02:55:13 error https://web.archive.org/web/20130614065435id_/http://k12jobspot.com:80/montana-teaching-jobs/?ID=545380 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 03:01:08 error https://web.archive.org/web/20130614065440id_/http://k12jobspot.com:80/montana-teaching-jobs/?ID=547429 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 03:07:01 error https://web.archive.org/web/20130614065751id_/http://k12jobspot.com:80/montana-teaching-jobs/?ID=554965 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 03:12:57 error https://web.archive.org/web/20130614065756id_/http://k12jobspot.com:80/montana-teaching-jobs/?ID=558261 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 03:18:48 error https://web.archive.org/web/20130614065802id_/http://k12jobspot.com:80/montana-teaching-jobs/?ID=562301 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 03:24:44 error https://web.archive.org/web/20130614065807id_/http://k12jobspot.com:80/montana-teaching-jobs/?ID=566810 None <urlopen error [Errno 111] Connection refused>
+2026-12-17 03:29:44 == stopping: chunk time limit (rerun to resume)
