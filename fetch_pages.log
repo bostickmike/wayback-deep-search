@@ -7494,3 +7494,18 @@
 2026-12-18 16:52:18 error https://web.archive.org/web/20140925190101id_/http://k12jobspot.com/Coordinator-jobs-in-Wyoming?MaxAge=7 None <urlopen error [Errno 111] Connection refused>
 2026-12-18 16:57:58 error https://web.archive.org/web/20140925192227id_/http://k12jobspot.com/Assistant-Superintendent-jobs-in-Wyoming?MaxAge=7 None <urlopen error [Errno 111] Connection refused>
 2026-12-18 17:02:58 == stopping: chunk time limit (rerun to resume)
+2026-12-18 17:03:50 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-18 17:03:50 == run start: queue 69326, done 46239, to do 23038
+2026-12-18 18:07:56 progress 100 this run; 46339 of 69326
+2026-12-18 18:30:04 error https://web.archive.org/web/20141009003123id_/https://k12jobspot.com/Register.aspx?ReturnUrl=Default.aspx%3fJobType%3dAdult-Education%26State%3dMontan 503 HTTP Error 503: Service Unavailable
+2026-12-18 18:39:32 error https://web.archive.org/web/20141009011809id_/https://k12jobspot.com/Register.aspx?ReturnUrl=Default.aspx%3fJobType%3dLicensed-Non-Teaching%26State%3d 503 HTTP Error 503: Service Unavailable
+2026-12-18 18:52:38 error https://web.archive.org/web/20141009070455id_/https://k12jobspot.com/Register.aspx?ReturnUrl=Default.aspx%3fJobType%3dBusiness-Operations%26State%3dMo 503 HTTP Error 503: Service Unavailable
+2026-12-18 19:03:48 error https://web.archive.org/web/20141011094319id_/https://k12jobspot.com/Register.aspx?ReturnUrl=Default.aspx%3fJobType%3dTeacher-Visually-Impaired%26Stat 503 HTTP Error 503: Service Unavailable
+2026-12-18 19:20:47 error https://web.archive.org/web/20141017230847id_/https://k12jobspot.com/Register.aspx?ReturnUrl=Default.aspx%3fJobType%3dSecretarial-Clerical%26State%3dW 503 HTTP Error 503: Service Unavailable
+2026-12-18 19:36:06 progress 200 this run; 46439 of 69326
+2026-12-18 19:36:47 error https://web.archive.org/web/20150115135246id_/http://k12jobspot.com:80/jobs-in-Wyoming_MI 503 HTTP Error 503: Service Unavailable
+2026-12-18 20:45:47 progress 300 this run; 46539 of 69326
+2026-12-18 21:06:51 error https://web.archive.org/web/20220802015629id_/https://www.kilaschool.com/district/employment 503 HTTP Error 503: Service Unavailable
+2026-12-18 21:51:13 progress 400 this run; 46639 of 69326
+2026-12-18 21:53:44 error https://web.archive.org/web/20110512001422id_/http://www.lakecounty-mt.org:80/employment/employment.html 503 HTTP Error 503: Service Unavailable
+2026-12-18 22:23:59 == stopping: chunk time limit (rerun to resume)
