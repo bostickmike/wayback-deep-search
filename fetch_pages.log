@@ -7509,3 +7509,46 @@
 2026-12-18 21:51:13 progress 400 this run; 46639 of 69326
 2026-12-18 21:53:44 error https://web.archive.org/web/20110512001422id_/http://www.lakecounty-mt.org:80/employment/employment.html 503 HTTP Error 503: Service Unavailable
 2026-12-18 22:23:59 == stopping: chunk time limit (rerun to resume)
+2026-12-18 22:24:32 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-18 22:24:32 == run start: queue 69326, done 46685, to do 22592
+2026-12-18 22:39:53 error https://web.archive.org/web/20190701194835id_/https://lamedeerschools.org/job-openings/embed/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-18 22:57:12 error https://web.archive.org/web/20201007045228id_/https://lamedeerschools.org/job-openings/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-18 23:00:55 error https://web.archive.org/web/20201207082044id_/https://lamedeerschools.org/job-openings/ 503 HTTP Error 503: Service Unavailable
+2026-12-18 23:15:13 error https://web.archive.org/web/20221129005518id_/https://www.lamedeerschools.org/page/human-resource-dept None <urlopen error timed out>
+2026-12-18 23:19:35 error https://web.archive.org/web/20230206221807id_/https://www.lamedeerschools.org/page/human-resource-dept None <urlopen error timed out>
+2026-12-18 23:25:26 error https://web.archive.org/web/20230602035509id_/https://www.lamedeerschools.org/page/human-resource-dept None <urlopen error timed out>
+2026-12-18 23:31:06 error https://web.archive.org/web/20240301140704id_/https://www.lamedeerschools.org/page/human-resource-dept None <urlopen error timed out>
+2026-12-18 23:41:17 error https://web.archive.org/web/20240602194035id_/https://www.lamedeerschools.org/page/human-resource-dept None <urlopen error timed out>
+2026-12-18 23:48:34 error https://web.archive.org/web/20240607065301id_/https://www.lamedeerschools.org/documents/employment-openings/job-descriptions-oct-2021/268452 None <urlopen error timed out>
+2026-12-18 23:58:49 error https://web.archive.org/web/20240702202255id_/https://www.lamedeerschools.org/page/human-resource-dept None <urlopen error timed out>
+2026-12-19 00:04:38 error https://web.archive.org/web/20240711114204id_/https://www.lamedeerschools.org/documents/employment-openings/179444 None <urlopen error timed out>
+2026-12-19 00:11:35 error https://web.archive.org/web/20240711135045id_/https://www.lamedeerschools.org/documents/employment-openings/2022-job-vacancies/290079 None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-19 00:16:43 progress 100 this run; 46785 of 69326
+2026-12-19 00:24:28 error https://web.archive.org/web/20241003212045id_/https://www.lamedeerschools.org/documents/hr-fliers-2023/516860 None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-19 00:28:50 error https://web.archive.org/web/20241003212110id_/https://www.lamedeerschools.org/documents/coaching-positions/204930 None <urlopen error timed out>
+2026-12-19 00:30:55 error https://web.archive.org/web/20241003212110id_/https://www.lamedeerschools.org/documents/coaching-positions/204930 503 HTTP Error 503: Service Unavailable
+2026-12-19 00:39:25 error https://web.archive.org/web/20241003223216id_/https://www.lamedeerschools.org/documents/employment-openings/hiring_2024/672125 503 HTTP Error 503: Service Unavailable
+2026-12-19 00:41:42 error https://web.archive.org/web/20241004000656id_/https://www.lamedeerschools.org/documents/employment-openings/2022-job-descriptions/2022-classified-appl 503 HTTP Error 503: Service Unavailable
+2026-12-19 00:43:47 error https://web.archive.org/web/20241004000656id_/https://www.lamedeerschools.org/documents/employment-openings/2022-job-descriptions/2022-classified-appl 503 HTTP Error 503: Service Unavailable
+2026-12-19 00:50:48 error https://web.archive.org/web/20241004000731id_/https://www.lamedeerschools.org/documents/employment-openings/2022-job-vacancies/school-security-guard/3 503 HTTP Error 503: Service Unavailable
+2026-12-19 01:03:44 error https://web.archive.org/web/20250524222249id_/https://www.lamedeerschools.org/page/human-resource-dept None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-19 01:10:03 error https://web.archive.org/web/20251014224304id_/https://www.lamedeerschools.org/page/human-resource-dept 503 HTTP Error 503: Service Unavailable
+2026-12-19 01:18:29 error https://web.archive.org/web/20260307024739id_/https://www.lamedeerschools.org/page/human-resource-dept None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-19 01:22:52 error https://web.archive.org/web/20260501132128id_/https://www.lamedeerschools.org/page/human-resource-dept None <urlopen error timed out>
+2026-12-19 01:30:09 error https://web.archive.org/web/20220528234358id_/https://www.lamotteschool.com/img/files/spec%20ed%20vacancy%20notice%20(3).pdf None <urlopen error timed out>
+2026-12-19 01:38:46 error https://web.archive.org/web/20120428134803id_/http://www.landerschools.org:80/index.php/employment-overview None <urlopen error timed out>
+2026-12-19 01:48:52 error https://web.archive.org/web/20130506034301id_/http://www.landerschools.org:80/employment/ None <urlopen error timed out>
+2026-12-19 02:04:38 error https://web.archive.org/web/20141002042113id_/http://www.landerschools.org:80/employment/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-19 02:09:00 error https://web.archive.org/web/20141210185226id_/http://www.landerschools.org:80/employment/why-choose-fremont-1/ None <urlopen error timed out>
+2026-12-19 02:21:36 progress 200 this run; 46885 of 69326
+2026-12-19 02:44:26 error https://web.archive.org/web/20160608090512id_/http://www.landerschools.org:80/employment/why-choose-lander/ None <urlopen error timed out>
+2026-12-19 02:48:48 error https://web.archive.org/web/20160709084528id_/http://www.landerschools.org:80/employment/why-choose-lander/ None <urlopen error timed out>
+2026-12-19 02:53:08 error https://web.archive.org/web/20160724021830id_/http://www.landerschools.org:80/Employment/ None <urlopen error timed out>
+2026-12-19 03:00:26 error https://web.archive.org/web/20160819053145id_/http://www.landerschools.org:80/employment/ None <urlopen error timed out>
+2026-12-19 03:06:07 error https://web.archive.org/web/20160825225058id_/http://www.landerschools.org:80/kids-gov-helping-teens-jobs/ None <urlopen error timed out>
+2026-12-19 03:10:28 error https://web.archive.org/web/20160911135612id_/http://www.landerschools.org:80/employment/why-choose-lander/ None <urlopen error timed out>
+2026-12-19 03:14:50 error https://web.archive.org/web/20160924221957id_/http://www.landerschools.org:80/Employment/ None <urlopen error timed out>
+2026-12-19 03:23:16 error https://web.archive.org/web/20161012223404id_/http://www.landerschools.org:80/employment/why-choose-lander/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-19 03:27:36 error https://web.archive.org/web/20161026093917id_/http://www.landerschools.org:80/Employment/ None <urlopen error timed out>
+2026-12-19 03:33:30 error https://web.archive.org/web/20170211044758id_/http://www.landerschools.org:80/employment/ None <urlopen error timed out>
+2026-12-19 03:44:41 == stopping: chunk time limit (rerun to resume)

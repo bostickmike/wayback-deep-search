@@ -1,0 +1,5 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+lamotteschool_com	MT/other	vacancy	20030602180821	http://lamotteschool.com:80/jobs.htm	text/html	SZMGW3WGASYWYMIW2QXF52XBBMDJLOZA	200	2015	96586b6ec604b16c3116d42e5eeae10b0695bb20	LaMotte School jobs	57	1	0		
+lamotteschool_com	MT/other	vacancy	20220402042333	https://www.lamotteschool.com/img/files/spec%20ed%20vacancy%20notice%20(2).pdf	application/pdf	UWQKW4LAKCHDM6GBGJ2AC26M7K2MHATP	200	639804	a5a0ab7160508e3678c13274016bccfab4c3826f		7204	26	1		
+lamotteschool_com	MT/other	vacancy	20220528234358	https://www.lamotteschool.com/img/files/spec%20ed%20vacancy%20notice%20(3).pdf	application/pdf	LRXOZVRX2RCT4U7PEQM2JQBGT2A5JHAH	200	494778	5c6eecd637d4453e53ef2419a4c0269e81d49c07		5243	19	1		
+lamotteschool_com	MT/other	vacancy	20220625052155	https://www.lamotteschool.com/img/files/vacancy%20notice.pdf	application/pdf	KKFFT3QLJ52IU52VM5KOB2BKURWRROR2	200	497406	528a59ee0b4f748a77556754e0e82aa46d18ba3a		6251	17	1		
