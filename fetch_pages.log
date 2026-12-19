@@ -7641,3 +7641,42 @@
 2026-12-19 09:01:09 error https://web.archive.org/web/20150323135451id_/http://health-care-careers-i-h-7b.central.laramie1.org/modules/groups/integrated_home.phtml?gid=4632950& 503 HTTP Error 503: Service Unavailable
 2026-12-19 09:03:33 error https://web.archive.org/web/20150323135451id_/http://health-care-careers-i-h-7b.central.laramie1.org/modules/groups/integrated_home.phtml?gid=4632950& None <urlopen error [Errno 111] Connection refused>
 2026-12-19 09:07:33 == stopping: chunk time limit (rerun to resume)
+2026-12-19 09:08:35 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-19 09:08:35 == run start: queue 69326, done 47299, to do 21978
+2026-12-19 09:28:29 progress 100 this run; 47399 of 69326
+2026-12-19 09:58:32 progress 200 this run; 47499 of 69326
+2026-12-19 10:00:00 error https://web.archive.org/web/20150531050853id_/http://health-care-careers-ii-h-7b.central.laramie1.org/modules/cms/announce.phtml?dbc426&dbc426&dbc426& 503 HTTP Error 503: Service Unavailable
+2026-12-19 10:08:32 error https://web.archive.org/web/20150601142900id_/http://health-care-careers-i-h-5b.central.laramie1.org/modules/cms/announceRss.phtml?sessionid= 503 HTTP Error 503: Service Unavailable
+2026-12-19 10:29:01 progress 300 this run; 47599 of 69326
+2026-12-19 10:47:19 progress 400 this run; 47699 of 69326
+2026-12-19 10:52:49 error https://web.archive.org/web/20170608145840id_/http://www.laramie1.org:80/employment-e6958b39/job-openings-ae1f3962 503 HTTP Error 503: Service Unavailable
+2026-12-19 11:09:06 error https://web.archive.org/web/20180207105145id_/http://www.laramie1.org:80/employment-e6958b39 503 HTTP Error 503: Service Unavailable
+2026-12-19 11:17:10 error https://web.archive.org/web/20181030190201id_/http://www.laramie1.org:80/employment-e6958b39/employee-wellness-55362909 503 HTTP Error 503: Service Unavailable
+2026-12-19 11:25:13 progress 500 this run; 47799 of 69326
+2026-12-19 11:30:04 error https://web.archive.org/web/20200612131411id_/https://www.laramie1.org/employment-e6958b39/employee-wellness-program-55362909 503 HTTP Error 503: Service Unavailable
+2026-12-19 11:39:42 error https://web.archive.org/web/20201219010038id_/https://www.laramie1.org/employment-e6958b39 503 HTTP Error 503: Service Unavailable
+2026-12-19 11:46:53 error https://web.archive.org/web/20210326222847id_/https://www.laramie1.org/en-US/employment-e6958b39 503 HTTP Error 503: Service Unavailable
+2026-12-19 11:57:24 error https://web.archive.org/web/20210327001949id_/https://hobbs.laramie1.org/employment-e6958b39 503 HTTP Error 503: Service Unavailable
+2026-12-19 12:11:12 error https://web.archive.org/web/20210327011752id_/https://hebard.laramie1.org/employment-e6958b39 503 HTTP Error 503: Service Unavailable
+2026-12-19 12:16:39 error https://web.archive.org/web/20210327012019id_/https://prairiewind.laramie1.org/Employment/HR 503 HTTP Error 503: Service Unavailable
+2026-12-19 12:21:59 progress 600 this run; 47899 of 69326
+2026-12-19 12:25:57 error https://web.archive.org/web/20210422024230id_/https://www.laramie1.org/employment-e6958b39 503 HTTP Error 503: Service Unavailable
+2026-12-19 12:31:22 error https://web.archive.org/web/20210422025543id_/https://www.laramie1.org/employment-e6958b39/employee-wellness-program-55362909 503 HTTP Error 503: Service Unavailable
+2026-12-19 12:40:19 error https://web.archive.org/web/20210622221443id_/https://www.laramie1.org/en/employment-e6958b39/job-openings-ae1f3962 503 HTTP Error 503: Service Unavailable
+2026-12-19 12:46:48 error https://web.archive.org/web/20210922083821id_/https://www.laramie1.org/employment-e6958b39 503 HTTP Error 503: Service Unavailable
+2026-12-19 12:52:57 error https://web.archive.org/web/20211015085820id_/https://www.laramie1.org/Employment/HR 503 HTTP Error 503: Service Unavailable
+2026-12-19 12:59:08 error https://web.archive.org/web/20211015090449id_/https://www.laramie1.org/employment-e6958b39/job-openings-ae1f3962 503 HTTP Error 503: Service Unavailable
+2026-12-19 13:04:36 error https://web.archive.org/web/20211015090459id_/https://www.laramie1.org/employment-e6958b39/employment-resources-49f67d48 503 HTTP Error 503: Service Unavailable
+2026-12-19 13:11:50 error https://web.archive.org/web/20211019012235id_/https://www.laramie1.org/en-US/employment-e6958b39 503 HTTP Error 503: Service Unavailable
+2026-12-19 13:18:17 error https://web.archive.org/web/20211201234453id_/https://www.laramie1.org/en-US/employment-e6958b39/job-openings-ae1f3962 503 HTTP Error 503: Service Unavailable
+2026-12-19 13:23:43 error https://web.archive.org/web/20211202000006id_/https://www.laramie1.org/en-US/employment-e6958b39 503 HTTP Error 503: Service Unavailable
+2026-12-19 13:40:37 error https://web.archive.org/web/20220807024420id_/https://www.laramie1.org/en-US/human-resources-95120c2e 503 HTTP Error 503: Service Unavailable
+2026-12-19 13:49:01 error https://web.archive.org/web/20221012040324id_/https://www.laramie1.org/human-resources-95120c2e/additional-employee-resources-123d67aa 503 HTTP Error 503: Service Unavailable
+2026-12-19 13:56:56 error https://web.archive.org/web/20221108090442id_/https://www.laramie1.org/en-US/human-resources-95120c2e 503 HTTP Error 503: Service Unavailable
+2026-12-19 14:02:23 error https://web.archive.org/web/20221110030515id_/https://www.laramie1.org/employment-e6958b39 503 HTTP Error 503: Service Unavailable
+2026-12-19 14:07:50 error https://web.archive.org/web/20221110030538id_/https://www.laramie1.org/human-resources-95120c2e 503 HTTP Error 503: Service Unavailable
+2026-12-19 14:14:15 progress 700 this run; 47999 of 69326
+2026-12-19 14:14:20 error https://web.archive.org/web/20221110030543id_/https://www.laramie1.org/en-US/human-resources-95120c2e/sexual-harassment-discrimination-reporting-title 503 HTTP Error 503: Service Unavailable
+2026-12-19 14:20:28 error https://web.archive.org/web/20221223205346id_/https://www.laramie1.org/en-us/human-resources-95120c2e/sexual-harassment-discrimination-reporting-title 503 HTTP Error 503: Service Unavailable
+2026-12-19 14:28:22 error https://web.archive.org/web/20230127005150id_/https://www.laramie1.org/en-US/employment-e6958b39/employment-resources-49f67d48 503 HTTP Error 503: Service Unavailable
+2026-12-19 14:33:22 == stopping: chunk time limit (rerun to resume)
