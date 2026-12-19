@@ -7680,3 +7680,55 @@
 2026-12-19 14:20:28 error https://web.archive.org/web/20221223205346id_/https://www.laramie1.org/en-us/human-resources-95120c2e/sexual-harassment-discrimination-reporting-title 503 HTTP Error 503: Service Unavailable
 2026-12-19 14:28:22 error https://web.archive.org/web/20230127005150id_/https://www.laramie1.org/en-US/employment-e6958b39/employment-resources-49f67d48 503 HTTP Error 503: Service Unavailable
 2026-12-19 14:33:22 == stopping: chunk time limit (rerun to resume)
+2026-12-19 14:33:53 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-19 14:33:54 == run start: queue 69326, done 48010, to do 21267
+2026-12-19 14:35:01 error https://web.archive.org/web/20230127005726id_/https://www.laramie1.org/en-US/employment-e6958b39/substitute-teacher-bcc56452 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 14:41:02 error https://web.archive.org/web/20230127010218id_/https://www.laramie1.org/en-US/human-resources-95120c2e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 14:47:08 error https://web.archive.org/web/20230127010811id_/https://www.laramie1.org/en-US/human-resources-95120c2e/additional-employee-resources-123d67aa None <urlopen error [Errno 111] Connection refused>
+2026-12-19 14:53:10 error https://web.archive.org/web/20230127013836id_/https://www.laramie1.org/employment-e6958b39 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 14:59:14 error https://web.archive.org/web/20230127014432id_/https://www.laramie1.org/en-US/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 15:04:19 error https://web.archive.org/web/20230127014432id_/https://www.laramie1.org/en-US/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 503 HTTP Error 503: Service Unavailable
+2026-12-19 15:15:20 error https://web.archive.org/web/20230127020319id_/https://www.laramie1.org/en-US/human-resources-95120c2e/employment-resources-d293a8e5 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 15:21:22 error https://web.archive.org/web/20230127020552id_/https://www.laramie1.org/employment-e6958b39/employment-resources-49f67d48 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 15:27:23 error https://web.archive.org/web/20230127022508id_/https://www.laramie1.org/employment-e6958b39/job-openings-ae1f3962 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 15:34:37 error https://web.archive.org/web/20230327141410id_/https://www.laramie1.org/en-US/college-and-career-677d879e/workforce-information-resources-0eb8eaa4 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 15:40:38 error https://web.archive.org/web/20230327141412id_/https://www.laramie1.org/en-US/college-and-career-677d879e/college-credit-in-high-school-a515248a None <urlopen error [Errno 111] Connection refused>
+2026-12-19 15:46:49 error https://web.archive.org/web/20230327141414id_/https://www.laramie1.org/en-US/college-and-career-677d879e/college-information-resources-40aa9a52 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 15:51:54 error https://web.archive.org/web/20230327141414id_/https://www.laramie1.org/en-US/college-and-career-677d879e/college-information-resources-40aa9a52 503 HTTP Error 503: Service Unavailable
+2026-12-19 16:02:54 error https://web.archive.org/web/20230327141424id_/https://www.laramie1.org/es-MX/college-and-career-677d879e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 16:08:56 error https://web.archive.org/web/20230327141426id_/https://www.laramie1.org/en-US/college-and-career-677d879e/military-information-resources-ea7a1eea None <urlopen error [Errno 111] Connection refused>
+2026-12-19 16:14:57 error https://web.archive.org/web/20230327141431id_/https://www.laramie1.org/es/college-and-career-677d879e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 16:20:59 error https://web.archive.org/web/20230327141437id_/https://www.laramie1.org/es-XL/college-and-career-677d879e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 16:27:00 error https://web.archive.org/web/20230327141444id_/https://www.laramie1.org/en/college-and-career-677d879e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 16:33:00 error https://web.archive.org/web/20230327141445id_/https://www.laramie1.org/es-LA/college-and-career-677d879e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 16:39:01 error https://web.archive.org/web/20230327141446id_/https://www.laramie1.org/en-US/college-and-career-677d879e/scholarship-information-resources-0921255e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 16:45:01 error https://web.archive.org/web/20230327141504id_/https://www.laramie1.org/en-US/college-and-career-677d879e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 16:50:07 error https://web.archive.org/web/20230327141504id_/https://www.laramie1.org/en-US/college-and-career-677d879e 503 HTTP Error 503: Service Unavailable
+2026-12-19 17:01:10 error https://web.archive.org/web/20230327141513id_/https://www.laramie1.org/es-419/college-and-career-677d879e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 17:07:13 error https://web.archive.org/web/20230511125812id_/https://www.laramie1.org/en-US/college-and-career-677d879e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 17:13:13 error https://web.archive.org/web/20230511125812id_/https://www.laramie1.org/en-US/human-resources-95120c2e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 17:19:13 error https://web.archive.org/web/20230522103827id_/https://www.laramie1.org/en/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 17:25:15 error https://web.archive.org/web/20230522105420id_/https://www.laramie1.org/es-419/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 17:31:17 error https://web.archive.org/web/20230522123019id_/https://www.laramie1.org/es-XL/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 17:36:22 error https://web.archive.org/web/20230522123019id_/https://www.laramie1.org/es-XL/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 503 HTTP Error 503: Service Unavailable
+2026-12-19 17:47:23 error https://web.archive.org/web/20230522124238id_/https://www.laramie1.org/es-LA/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 17:53:24 error https://web.archive.org/web/20230522153336id_/https://www.laramie1.org/es/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 17:59:24 error https://web.archive.org/web/20230524133408id_/https://www.laramie1.org/es-MX/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 18:05:25 error https://web.archive.org/web/20230622073817id_/https://www.laramie1.org/en-US/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 18:10:30 error https://web.archive.org/web/20230622073817id_/https://www.laramie1.org/en-US/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 503 HTTP Error 503: Service Unavailable
+2026-12-19 18:21:32 error https://web.archive.org/web/20230622074403id_/https://www.laramie1.org/en-US/college-and-career-677d879e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 18:27:36 error https://web.archive.org/web/20230930084009id_/https://www.laramie1.org/en-US/human-resources-95120c2e/sexual-harassment-discrimination-reporting-title None <urlopen error [Errno 111] Connection refused>
+2026-12-19 18:33:36 error https://web.archive.org/web/20230930085336id_/https://www.laramie1.org/en-US/college-and-career-677d879e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 18:39:39 error https://web.archive.org/web/20230930090420id_/https://www.laramie1.org/en-US/employment-e6958b39/substitute-teacher-bcc56452 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 18:45:39 error https://web.archive.org/web/20230930091209id_/https://www.laramie1.org/en-US/human-resources-95120c2e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 18:51:39 error https://web.archive.org/web/20230930091856id_/https://www.laramie1.org/en-US/human-resources-95120c2e/additional-employee-resources-123d67aa None <urlopen error [Errno 111] Connection refused>
+2026-12-19 18:57:41 error https://web.archive.org/web/20230930093125id_/https://www.laramie1.org/en-US/college-and-career-677d879e/workforce-information-resources-0eb8eaa4 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 19:02:46 error https://web.archive.org/web/20230930093125id_/https://www.laramie1.org/en-US/college-and-career-677d879e/workforce-information-resources-0eb8eaa4 503 HTTP Error 503: Service Unavailable
+2026-12-19 19:13:47 error https://web.archive.org/web/20230930095247id_/https://www.laramie1.org/employment-e6958b39 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 19:19:48 error https://web.archive.org/web/20230930100104id_/https://www.laramie1.org/en-US/human-resources-95120c2e/substitute-teacher-information-bb7ebe39 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 19:25:49 error https://web.archive.org/web/20230930101149id_/https://www.laramie1.org/en-US/college-and-career-677d879e/military-information-resources-ea7a1eea None <urlopen error [Errno 111] Connection refused>
+2026-12-19 19:31:49 error https://web.archive.org/web/20230930102527id_/https://www.laramie1.org/en-US/college-and-career-677d879e/college-information-resources-40aa9a52 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 19:37:51 error https://web.archive.org/web/20230930102910id_/https://www.laramie1.org/en-US/human-resources-95120c2e/employment-resources-d293a8e5 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 19:43:54 error https://web.archive.org/web/20230930103121id_/https://www.laramie1.org/employment-e6958b39/employment-resources-49f67d48 None <urlopen error [Errno 111] Connection refused>
+2026-12-19 19:49:55 error https://web.archive.org/web/20230930103501id_/https://www.laramie1.org/en-US/college-and-career-677d879e/scholarship-information-resources-0921255e None <urlopen error [Errno 111] Connection refused>
+2026-12-19 19:54:55 == stopping: chunk time limit (rerun to resume)
