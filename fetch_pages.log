@@ -8023,3 +8023,94 @@
 2026-12-20 17:11:16 error https://web.archive.org/web/20210802125144id_/https://libbyschools.org/course/ap-english-language-and-composition/ None <urlopen error [Errno 111] Connection refused>
 2026-12-20 17:17:52 error https://web.archive.org/web/20210803090814id_/https://libbyschools.org/2019/08/13/worth-a-watch-an-eye-opening-speech/ None <urlopen error [Errno 111] Connection refused>
 2026-12-20 17:23:30 == stopping: chunk time limit (rerun to resume)
+2026-12-20 17:24:01 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-20 17:24:01 == run start: queue 69326, done 49194, to do 20083
+2026-12-20 17:25:03 error https://web.archive.org/web/20210909064856id_/https://libbyschools.org/course/ap-english-literature-and-composition-ap-senior-english/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:29:01 error https://web.archive.org/web/20211009093938id_/https://libbyschools.org/course/ap-english-literature-and-composition-ap-senior-english/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:32:39 error https://web.archive.org/web/20211109210333id_/https://libbyschools.org/course/ap-english-literature-and-composition-ap-senior-english/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:34:55 error https://web.archive.org/web/20211109210333id_/https://libbyschools.org/course/ap-english-literature-and-composition-ap-senior-english/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:42:03 error https://web.archive.org/web/20220102045540id_/https://libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:44:19 error https://web.archive.org/web/20220102045540id_/https://libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:49:26 error https://web.archive.org/web/20220102224729id_/https://libbyschools.org/course/ap-english-language-and-composition/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:52:38 error https://web.archive.org/web/20220202071718id_/https://libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:54:54 error https://web.archive.org/web/20220202071718id_/https://libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:59:45 error https://web.archive.org/web/20220202222320id_/https://libbyschools.org/course/ap-english-language-and-composition/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:03:01 error https://web.archive.org/web/20220301195039id_/https://libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:05:17 error https://web.archive.org/web/20220301195039id_/https://libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:12:19 error https://web.archive.org/web/20220602080420id_/https://libbyschools.org/course/ap-english-literature-and-composition-ap-senior-english/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:14:35 error https://web.archive.org/web/20220602080420id_/https://libbyschools.org/course/ap-english-literature-and-composition-ap-senior-english/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:19:38 error https://web.archive.org/web/20220603114037id_/https://libbyschools.org/2019/08/13/worth-a-watch-an-eye-opening-speech/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:25:11 error https://web.archive.org/web/20220803172607id_/https://libbyschools.org/course/ap-english-language-and-composition/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:27:26 error https://web.archive.org/web/20220803172607id_/https://libbyschools.org/course/ap-english-language-and-composition/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:34:20 progress 100 this run; 49294 of 69326
+2026-12-20 18:34:36 error https://web.archive.org/web/20221003055304id_/https://libbyschools.org/course/ap-english-language-and-composition/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:37:16 error https://web.archive.org/web/20221003110930id_/https://libbyschools.org/worth-a-watch-an-eye-opening-speech/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:39:32 error https://web.archive.org/web/20221003110930id_/https://libbyschools.org/worth-a-watch-an-eye-opening-speech/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:44:38 error https://web.archive.org/web/20221103044157id_/https://libbyschools.org/course/ap-english-literature-and-composition-ap-senior-english/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:49:43 error https://web.archive.org/web/20230103093011id_/https://libbyschools.org/worth-a-watch-an-eye-opening-speech/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:51:59 error https://web.archive.org/web/20230103093011id_/https://libbyschools.org/worth-a-watch-an-eye-opening-speech/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 18:57:25 error https://web.archive.org/web/20230602150339id_/http://libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:00:51 error https://web.archive.org/web/20100213043511id_/http://www.lincolncountymt.us:80/personnel/index.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:04:25 error https://web.archive.org/web/20100926005514id_/http://www.lincolncountymt.us:80/planning/planningboardvacancy.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:08:14 error https://web.archive.org/web/20150327002218id_/http://www.lincolncountymt.us:80/hr/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:11:34 error https://web.archive.org/web/20161214004312id_/http://lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:13:50 error https://web.archive.org/web/20161214004312id_/http://lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:18:49 error https://web.archive.org/web/20161221052313id_/http://lincolncountymt.us/images/departments/public_notices/BOARD-OPENING-AD_APRIL_16.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:23:24 error https://web.archive.org/web/20161230100219id_/http://lincolncountymt.us/images/departments/human_resources/pdf/new_employee/NewMemberWelcome.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:26:05 error https://web.archive.org/web/20170223201507id_/http://www.lincolncountymt.us/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:28:21 error https://web.archive.org/web/20170223201507id_/http://www.lincolncountymt.us/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:33:46 error https://web.archive.org/web/20170828200401id_/http://www.lincolncountymt.us:80/images/departments/human_resources/job_openings/Public_Sector_Applicati None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:36:02 error https://web.archive.org/web/20170828200401id_/http://www.lincolncountymt.us:80/images/departments/human_resources/job_openings/Public_Sector_Applicati None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:40:53 error https://web.archive.org/web/20170922141355id_/http://www.lincolncountymt.us:80/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:45:11 error https://web.archive.org/web/20180115174724id_/http://www.lincolncountymt.us:80/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:47:27 error https://web.archive.org/web/20180115174724id_/http://www.lincolncountymt.us:80/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:53:58 progress 200 this run; 49394 of 69326
+2026-12-20 19:54:49 error https://web.archive.org/web/20190605224945id_/http://www.lincolncountymt.us/index.php/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 19:57:05 error https://web.archive.org/web/20190605224945id_/http://www.lincolncountymt.us/index.php/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:02:22 error https://web.archive.org/web/20190605225430id_/http://www.lincolncountymt.us/images/departments/public_notices/2018/BOARD_OPENING_AD_APRIL_18.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:05:14 error https://web.archive.org/web/20190605225438id_/http://www.lincolncountymt.us/images/departments/public_notices/2018/BOARD_OPENING_AD_JUNE_18.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:07:30 error https://web.archive.org/web/20190605225438id_/http://www.lincolncountymt.us/images/departments/public_notices/2018/BOARD_OPENING_AD_JUNE_18.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:12:09 error https://web.archive.org/web/20190605225447id_/http://www.lincolncountymt.us/images/departments/commissioners/notices/Tax_Appeal_Board_Vacancy.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:14:25 error https://web.archive.org/web/20190605225447id_/http://www.lincolncountymt.us/images/departments/commissioners/notices/Tax_Appeal_Board_Vacancy.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:19:19 error https://web.archive.org/web/20190605231417id_/http://www.lincolncountymt.us/images/departments/human_resources/pdf/medical/Lincoln_County_Election_For None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:22:09 error https://web.archive.org/web/20190605231420id_/http://www.lincolncountymt.us/images/departments/human_resources/pdf/new_employee/New_Employee_Payroll_I None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:24:25 error https://web.archive.org/web/20190605231420id_/http://www.lincolncountymt.us/images/departments/human_resources/pdf/new_employee/New_Employee_Payroll_I None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:33:53 error https://web.archive.org/web/20191122025838id_/http://lincolncountymt.us/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:36:32 error https://web.archive.org/web/20200108213119id_/http://www.lincolncountymt.us:80/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:38:48 error https://web.archive.org/web/20200108213119id_/http://www.lincolncountymt.us:80/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:44:10 error https://web.archive.org/web/20200421101339id_/http://www.lincolncountymt.us/images/departments/commissioners/notices/BOARD_OPENING_AD_DECEMBER_19.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:46:26 error https://web.archive.org/web/20200421101339id_/http://www.lincolncountymt.us/images/departments/commissioners/notices/BOARD_OPENING_AD_DECEMBER_19.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:51:17 error https://web.archive.org/web/20200428205009id_/http://www.lincolncountymt.us/images/departments/human_resources/pdf/Documents_and_Forms/Department_Head None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:55:04 error https://web.archive.org/web/20200608005308id_/http://www.lincolncountymt.us:80/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 20:57:45 error https://web.archive.org/web/20200617034333id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:01:28 error https://web.archive.org/web/20200807050932id_/http://www.lincolncountymt.us:80/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:04:06 error https://web.archive.org/web/20200907163744id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:06:22 error https://web.archive.org/web/20200907163744id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:11:58 error https://web.archive.org/web/20201007201450id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:15:47 error https://web.archive.org/web/20201124115130id_/http://www.lincolncountymt.us/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:18:03 error https://web.archive.org/web/20201124115130id_/http://www.lincolncountymt.us/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:23:57 error https://web.archive.org/web/20210103160730id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:26:13 error https://web.archive.org/web/20210103160730id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:30:24 progress 300 this run; 49494 of 69326
+2026-12-20 21:31:25 error https://web.archive.org/web/20210202100400id_/http://www.lincolncountymt.us/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:33:41 error https://web.archive.org/web/20210202100400id_/http://www.lincolncountymt.us/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:40:21 error https://web.archive.org/web/20210411080920id_/http://lincolncountymt.us/index.php/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:42:37 error https://web.archive.org/web/20210411080920id_/http://lincolncountymt.us/index.php/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:49:21 error https://web.archive.org/web/20211108231149id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:52:39 error https://web.archive.org/web/20211109084401id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 21:57:24 error https://web.archive.org/web/20211208193645id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:00:03 error https://web.archive.org/web/20211208193847id_/http://www.lincolncountymt.us/index.php/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:03:36 error https://web.archive.org/web/20211209000637id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:08:08 error https://web.archive.org/web/20220101224905id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:11:33 error https://web.archive.org/web/20220102025458id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:14:49 error https://web.archive.org/web/20220117012738id_/http://lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:19:15 error https://web.archive.org/web/20220202000328id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:22:05 error https://web.archive.org/web/20220202000426id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:24:21 error https://web.archive.org/web/20220202000426id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:29:34 error https://web.archive.org/web/20220203080136id_/http://www.lincolncountymt.us/images/departments/clerk_recorder/Resolutions/2022-02_Location_for_Posting None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:32:00 progress 400 this run; 49594 of 69326
+2026-12-20 22:32:16 error https://web.archive.org/web/20220302020826id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:34:32 error https://web.archive.org/web/20220302020826id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:40:06 error https://web.archive.org/web/20220322115729id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:42:22 error https://web.archive.org/web/20220322115729id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:46:22 == stopping: chunk time limit (rerun to resume)
