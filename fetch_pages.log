@@ -7831,3 +7831,92 @@
 2026-12-20 01:13:06 error https://web.archive.org/web/20251121052913id_/https://www.laramie1.org/en-US/college-and-career-677d879e None <urlopen error [Errno 111] Connection refused>
 2026-12-20 01:15:11 error https://web.archive.org/web/20251121052913id_/https://www.laramie1.org/en-US/college-and-career-677d879e 503 HTTP Error 503: Service Unavailable
 2026-12-20 01:19:11 == stopping: chunk time limit (rerun to resume)
+2026-12-20 01:19:43 == pacing arm B: 15 s between requests, 120 s wait after a failed try
+2026-12-20 01:19:43 == run start: queue 69326, done 48446, to do 20831
+2026-12-20 01:20:44 error https://web.archive.org/web/20251121142201id_/https://www.laramie1.org/es-XL/human-resources-95120c2e/additional-employee-resources-123d67aa None <urlopen error [Errno 111] Connection refused>
+2026-12-20 01:24:24 error https://web.archive.org/web/20260318020015id_/https://www.laramie1.org/college-and-career None <urlopen error [Errno 111] Connection refused>
+2026-12-20 01:27:24 error https://web.archive.org/web/20260318020400id_/https://www.laramie1.org/career-and-technical-education None <urlopen error [Errno 111] Connection refused>
+2026-12-20 01:30:00 error https://web.archive.org/web/20260318134518id_/https://south.laramie1.org/college-and-career-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-20 01:33:00 error https://web.archive.org/web/20260319061110id_/https://www.laramie1.org/careers None <urlopen error [Errno 111] Connection refused>
+2026-12-20 01:36:42 error https://web.archive.org/web/20260410200100id_/https://www.laramie1.org/employmentincomeverification None <urlopen error [Errno 111] Connection refused>
+2026-12-20 01:40:46 error https://web.archive.org/web/20260814185412id_/https://laramie1.org/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-20 01:44:25 error https://web.archive.org/web/20261001223343id_/https://www.laramie1.org/college-and-career None <urlopen error [Errno 111] Connection refused>
+2026-12-20 01:48:49 error https://web.archive.org/web/20120204064326id_/http://pbes.laramie2.org/modules/groups/homepagefiles/cms/358136/File/JobDescription/SignLanguageInterpr None <urlopen error [Errno 111] Connection refused>
+2026-12-20 01:52:08 error https://web.archive.org/web/20120204070858id_/http://pbes.laramie2.org/modules/groups/homepagefiles/cms/358136/File/JobDescription/Assistant%20Mechani None <urlopen error [Errno 111] Connection refused>
+2026-12-20 01:54:44 error https://web.archive.org/web/20120204071736id_/http://pbes.laramie2.org/modules/groups/homepagefiles/cms/358136/File/JobDescription/Assistant%20Coach.p None <urlopen error [Errno 111] Connection refused>
+2026-12-20 01:57:20 error https://web.archive.org/web/20120204072120id_/http://pbes.laramie2.org/modules/groups/homepagefiles/cms/358136/File/JobDescription/Activities%20Adviso None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:02:43 error https://web.archive.org/web/20120204082617id_/http://pbes.laramie2.org/modules/groups/homepagefiles/cms/358136/File/JobDescription/Bus%20Para%20Job%20 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:05:19 error https://web.archive.org/web/20120204082652id_/http://pbes.laramie2.org/modules/groups/homepagefiles/cms/358136/File/JobDescription/ExtendDayCoord.pdf? None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:08:20 error https://web.archive.org/web/20120204124257id_/http://pbes.laramie2.org/modules/groups/homepagefiles/cms/358136/File/Employment/Classified%20-%201.pdf? None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:11:18 error https://web.archive.org/web/20120205175948id_/http://pbes.laramie2.org/modules/groups/homepagefiles/cms/358136/File/PersonnelForms/InjuryRep.xls?sessi None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:13:55 error https://web.archive.org/web/20120205181445id_/http://pbes.laramie2.org/modules/groups/homepagefiles/cms/358136/File/PersonnelForms/Requisition.xls?ses None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:16:32 error https://web.archive.org/web/20120205183009id_/http://pbes.laramie2.org/modules/groups/homepagefiles/cms/358136/File/PersonnelForms/FleetServices.xls?s None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:20:11 error https://web.archive.org/web/20120205192959id_/http://pbes.laramie2.org/modules/groups/homepagefiles/cms/358136/File/PersonnelForms/Rules%20for%20decor None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:25:31 error https://web.archive.org/web/20150728181551id_/http://www.laramie2.org:80/Employment/10 503 HTTP Error 503: Service Unavailable
+2026-12-20 02:28:57 progress 100 this run; 48546 of 69326
+2026-12-20 02:29:13 error https://web.archive.org/web/20150928044611id_/http://www.laramie2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:33:55 error https://web.archive.org/web/20151005221945id_/http://www.laramie2.org/docs//district/personnel%20forms/template%20key%20transfer.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:36:01 error https://web.archive.org/web/20151005221945id_/http://www.laramie2.org/docs//district/personnel%20forms/template%20key%20transfer.pdf 503 HTTP Error 503: Service Unavailable
+2026-12-20 02:40:58 error https://web.archive.org/web/20151005225942id_/http://www.laramie2.org/docs//district/board%20files/2012-2013/spec%20mtg%209.24.2012%20posting.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:45:21 error https://web.archive.org/web/20151006032142id_/http://www.laramie2.org/docs//district/personnel%20forms/menards.xls None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:48:17 error https://web.archive.org/web/20151006091704id_/http://www.laramie2.org/docs//district/job%20descriptions/case%20manager%20description.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:51:36 error https://web.archive.org/web/20160107105437id_/http://www.laramie2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 02:54:33 error https://web.archive.org/web/20160131232915id_/http://www.laramie2.org:80/Employment/24 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:00:00 error https://web.archive.org/web/20160302112238id_/http://www.laramie2.org:80/Employment/24 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:04:44 error https://web.archive.org/web/20160413021936id_/http://www.laramie2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:08:02 error https://web.archive.org/web/20160429015518id_/http://www.laramie2.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:11:24 error https://web.archive.org/web/20160514121156id_/http://www.laramie2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:15:30 progress 200 this run; 48646 of 69326
+2026-12-20 03:17:10 error https://web.archive.org/web/20160721114729id_/http://www.laramie2.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:22:39 error https://web.archive.org/web/20161104125410id_/http://www.laramie2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:25:38 error https://web.archive.org/web/20161204165145id_/http://www.laramie2.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:28:54 error https://web.archive.org/web/20170224035320id_/http://www.laramie2.org:80/Employment/22 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:31:33 error https://web.archive.org/web/20170224035325id_/http://www.laramie2.org:80/Employment/74 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:34:09 error https://web.archive.org/web/20170314050104id_/http://www.laramie2.org:80/Employment/78 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:37:30 error https://web.archive.org/web/20170604131348id_/http://www.laramie2.org:80/Employment/78 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:41:29 error https://web.archive.org/web/20170910173219id_/http://www.laramie2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:44:49 error https://web.archive.org/web/20171012043546id_/http://www.laramie2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:48:29 error https://web.archive.org/web/20171227072221id_/http://www.laramie2.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:51:06 error https://web.archive.org/web/20180117105721id_/http://www.laramie2.org:80/docs/district/personnel%20forms/travel%20voucher1718.xlsx?id=5913 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 03:56:13 error https://web.archive.org/web/20180618190835id_/http://www.laramie2.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:00:36 error https://web.archive.org/web/20180901133957id_/http://www.laramie2.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:03:55 error https://web.archive.org/web/20181008090534id_/http://www.laramie2.org:80/docs/district/job%20descriptions/2016%20seasonal%20employee.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:07:34 error https://web.archive.org/web/20181008090818id_/http://www.laramie2.org:80/docs/district/job%20descriptions/job%20decription%20bus%20para.pdf?id=5874 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:10:11 error https://web.archive.org/web/20181008090824id_/http://www.laramie2.org:80/docs/district/job%20descriptions/job%20description%20-%20ell%20teacher.pdf?id None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:12:46 error https://web.archive.org/web/20181008090830id_/http://www.laramie2.org:80/docs/district/job%20descriptions/job%20description%20-%20paraprofessional%20h None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:16:05 error https://web.archive.org/web/20181008090845id_/http://www.laramie2.org:80/docs/district/job%20descriptions/job%20description%20media%20para%20professio None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:20:08 error https://web.archive.org/web/20181008093513id_/http://www.laramie2.org:80/docs/district/job%20descriptions/volunteer%20coach%20description%202015.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:24:52 error https://web.archive.org/web/20181207030915id_/http://www.laramie2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:27:29 error https://web.archive.org/web/20181223103754id_/http://www.laramie2.org:80/Employment/98 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:32:51 error https://web.archive.org/web/20190305151802id_/http://www.laramie2.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:35:47 error https://web.archive.org/web/20190326031440id_/http://www.laramie2.org:80/Employment/98 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:38:25 error https://web.archive.org/web/20190405200315id_/http://www.laramie2.org:80/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:41:23 error https://web.archive.org/web/20190425181111id_/http://www.laramie2.org:80/Employment/98 None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:43:59 error https://web.archive.org/web/20190425194239id_/http://www.laramie2.org:80/employment.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:47:23 progress 300 this run; 48746 of 69326
+2026-12-20 04:49:02 error https://web.archive.org/web/20190723220748id_/https://www.laramie2.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:54:34 error https://web.archive.org/web/20210418230020id_/https://www.laramie2.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 04:57:11 error https://web.archive.org/web/20210418231057id_/https://www.laramie2.org/docs/docs/district/job%20descriptions/job%20description%20-%20paraprofessional% None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:01:57 error https://web.archive.org/web/20210804050227id_/https://www.laramie2.org/content/personnel-forms None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:05:06 error https://web.archive.org/web/20211001194104id_/https://www.laramie2.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:07:48 error https://web.archive.org/web/20211017023218id_/https://www.laramie2.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:23:21 error https://web.archive.org/web/20251211111731id_/https://www.laramie2.org/employment/job-descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:26:41 error https://web.archive.org/web/20260415184024id_/https://www.laramie2.org/employment/job-descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:29:18 error https://web.archive.org/web/20260612073122id_/https://www.laramie2.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:32:58 error https://web.archive.org/web/20130813111412id_/http://laramiemontessori.org:80/job-openings.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:36:15 error https://web.archive.org/web/20131022093730id_/http://www.laramiemontessori.org:80/job-openings.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:38:51 error https://web.archive.org/web/20150524044345id_/http://www.laramiemontessori.org:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:41:27 error https://web.archive.org/web/20150725050345id_/http://www.laramiemontessori.org:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:47:11 error https://web.archive.org/web/20190624194423id_/http://laramiemontessori.org:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 05:54:06 progress 400 this run; 48846 of 69326
+2026-12-20 05:58:39 error https://web.archive.org/web/20130323052552id_/http://www.lchigh.net:80/pdf/job/class-app.pdf 503 HTTP Error 503: Service Unavailable
+2026-12-20 06:01:28 error https://web.archive.org/web/20130606210301id_/http://www.lchigh.net:80/index.php/job-openings 503 HTTP Error 503: Service Unavailable
+2026-12-20 06:13:40 error https://web.archive.org/web/20150906034321id_/http://www.lchigh.net/index.php/high-school/lchs-departments/career-counseling None <urlopen error [Errno 111] Connection refused>
+2026-12-20 06:16:38 error https://web.archive.org/web/20240508090331id_/https://www.lchigh.net/documents/job-openings/iCC4NS.tif None <urlopen error [Errno 111] Connection refused>
+2026-12-20 06:19:39 error https://web.archive.org/web/20240608173502id_/https://www.lchigh.net/documents/job-openings/iCC4NS.tif None <urlopen error [Errno 111] Connection refused>
+2026-12-20 06:25:56 error https://web.archive.org/web/20020407032153id_/http://www.lcsd2.org:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 06:29:35 error https://web.archive.org/web/20040607064812id_/http://www.lcsd2.org:80/non-flash-page/employmentnonflash.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 06:32:34 error https://web.archive.org/web/20050204121511id_/http://www.lcsd2.org:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 06:36:13 error https://web.archive.org/web/20050428140427id_/http://www.lcsd2.org:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 06:39:32 error https://web.archive.org/web/20060212224732id_/http://www.lcsd2.org:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 06:41:32 == stopping: chunk time limit (rerun to resume)
