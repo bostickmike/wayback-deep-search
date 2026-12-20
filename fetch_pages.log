@@ -7972,3 +7972,54 @@
 2026-12-20 11:50:20 error https://web.archive.org/web/20210728004805id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
 2026-12-20 11:57:26 error https://web.archive.org/web/20211027001946id_/https://lcsd2.org/wordpress/wp-content/uploads/2021/09/LCSD2-Education-Foundation-Administrator-Job-Desc None <urlopen error [Errno 111] Connection refused>
 2026-12-20 12:02:26 == stopping: chunk time limit (rerun to resume)
+2026-12-20 12:03:02 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-20 12:03:02 == run start: queue 69326, done 49089, to do 20188
+2026-12-20 12:04:05 error https://web.archive.org/web/20211027002200id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 12:11:18 error https://web.archive.org/web/20220128202449id_/https://mountainstar.lcsd2.org/staff_name/job-ang/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 12:17:18 error https://web.archive.org/web/20220517053526id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 12:23:57 error https://web.archive.org/web/20220630233457id_/https://mountainstar.lcsd2.org/staff_name/job-ang/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 12:29:49 error https://web.archive.org/web/20220814213716id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 12:36:41 error https://web.archive.org/web/20220819212343id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 12:43:18 error https://web.archive.org/web/20221203222225id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 12:49:18 error https://web.archive.org/web/20221208205322id_/https://mountainstar.lcsd2.org/staff_name/job-ang/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 12:56:02 error https://web.archive.org/web/20230329033206id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 13:03:16 error https://web.archive.org/web/20230630100930id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 13:09:54 error https://web.archive.org/web/20231206205011id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 13:17:12 error https://web.archive.org/web/20240416072822id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 13:23:49 error https://web.archive.org/web/20240514205029id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 13:29:50 error https://web.archive.org/web/20240601135641id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 13:36:25 error https://web.archive.org/web/20240714073449id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 13:42:26 error https://web.archive.org/web/20240717234215id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 13:48:28 error https://web.archive.org/web/20240807150149id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 13:55:09 error https://web.archive.org/web/20241014124204id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 14:01:10 error https://web.archive.org/web/20241214101546id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 14:07:47 error https://web.archive.org/web/20250322121435id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 14:14:31 error https://web.archive.org/web/20250426115639id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 14:20:31 error https://web.archive.org/web/20250504045600id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 14:26:49 error https://web.archive.org/web/20250710082257id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 14:32:53 error https://web.archive.org/web/20250712094611id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 14:39:34 error https://web.archive.org/web/20250806003827id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 14:45:52 error https://web.archive.org/web/20251011233035id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 14:51:52 error https://web.archive.org/web/20251016060624id_/https://mountainstar.lcsd2.org/38811/student-life/students-share-stories-from-opening-day-of-deer-huntin None <urlopen error [Errno 111] Connection refused>
+2026-12-20 14:57:48 error https://web.archive.org/web/20251029235723id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 15:04:41 error https://web.archive.org/web/20251101072652id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 15:16:52 error https://web.archive.org/web/20130328172158id_/http://www.libbyschools.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 15:22:51 error https://web.archive.org/web/20130529112304id_/http://www.libbyschools.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 15:29:27 error https://web.archive.org/web/20131219024156id_/http://www.libbyschools.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 15:35:29 error https://web.archive.org/web/20141009093622id_/http://www.libbyschools.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 15:41:29 error https://web.archive.org/web/20141108061425id_/http://www.libbyschools.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 15:47:29 error https://web.archive.org/web/20141129042726id_/http://www.libbyschools.org:80/employment?order=field_starting_date&sort=asc None <urlopen error [Errno 111] Connection refused>
+2026-12-20 15:58:19 error https://web.archive.org/web/20200205081701id_/http://www.libbyschools.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 16:04:20 error https://web.archive.org/web/20200418130641id_/https://www.libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 16:14:36 error https://web.archive.org/web/20210401230301id_/https://libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 16:20:52 error https://web.archive.org/web/20210401230303id_/https://libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 16:26:44 error https://web.archive.org/web/20210402070501id_/https://libbyschools.org/course/ap-english-literature-and-composition-ap-senior-english/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 16:33:22 error https://web.archive.org/web/20210402121103id_/https://libbyschools.org/course/ap-english-language-and-composition/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 16:41:13 error https://web.archive.org/web/20210601165658id_/https://libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 16:47:49 error https://web.archive.org/web/20210701200229id_/https://libbyschools.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 16:54:28 error https://web.archive.org/web/20210702100017id_/https://libbyschools.org/course/ap-english-literature-and-composition-ap-senior-english/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:04:23 progress 100 this run; 49189 of 69326
+2026-12-20 17:04:47 error https://web.archive.org/web/20210802053143id_/https://libbyschools.org/course/ap-english-literature-and-composition-ap-senior-english/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:11:16 error https://web.archive.org/web/20210802125144id_/https://libbyschools.org/course/ap-english-language-and-composition/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:17:52 error https://web.archive.org/web/20210803090814id_/https://libbyschools.org/2019/08/13/worth-a-watch-an-eye-opening-speech/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 17:23:30 == stopping: chunk time limit (rerun to resume)
