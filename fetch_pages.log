@@ -7920,3 +7920,55 @@
 2026-12-20 06:36:13 error https://web.archive.org/web/20050428140427id_/http://www.lcsd2.org:80/employment.html None <urlopen error [Errno 111] Connection refused>
 2026-12-20 06:39:32 error https://web.archive.org/web/20060212224732id_/http://www.lcsd2.org:80/employment.html None <urlopen error [Errno 111] Connection refused>
 2026-12-20 06:41:32 == stopping: chunk time limit (rerun to resume)
+2026-12-20 06:42:00 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-20 06:42:00 == run start: queue 69326, done 48919, to do 20358
+2026-12-20 06:44:30 error https://web.archive.org/web/20070218130324id_/http://www.lcsd2.org:80/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 06:50:36 error https://web.archive.org/web/20070804184001id_/http://www.lcsd2.org/employment.html None <urlopen error [Errno 111] Connection refused>
+2026-12-20 06:57:02 error https://web.archive.org/web/20080511210527id_/http://www.lcsd2.org/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 07:03:12 error https://web.archive.org/web/20080914122507id_/http://www.lcsd2.org:80/employment/certified-job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 07:11:03 error https://web.archive.org/web/20100102121907id_/http://www.lcsd2.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 07:17:09 error https://web.archive.org/web/20100225052140id_/http://www.lcsd2.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 07:23:43 error https://web.archive.org/web/20100429060146id_/http://www.lcsd2.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 07:29:54 error https://web.archive.org/web/20100701035723id_/http://www.lcsd2.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 07:36:00 error https://web.archive.org/web/20100813111907id_/http://www.lcsd2.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 07:42:47 error https://web.archive.org/web/20110821021029id_/http://www.lcsd2.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 07:56:33 error https://web.archive.org/web/20140704003620id_/http://www.lcsd2.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 08:03:01 error https://web.archive.org/web/20150201043931id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 08:08:46 error https://web.archive.org/web/20150206002339id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 08:14:52 error https://web.archive.org/web/20150225092330id_/http://www.lcsd2.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 08:21:23 error https://web.archive.org/web/20150404164942id_/http://www.svhs.lcsd2.org/staff_directory/kay_cranney/community_job_experiences None <urlopen error [Errno 111] Connection refused>
+2026-12-20 08:28:16 error https://web.archive.org/web/20150626160315id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 08:35:25 error https://web.archive.org/web/20151116082647id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 08:41:33 error https://web.archive.org/web/20151217054658id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 08:47:38 error https://web.archive.org/web/20160209142431id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 08:53:44 error https://web.archive.org/web/20160311231248id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 08:59:50 error https://web.archive.org/web/20160429003621id_/http://www.lcsd2.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 09:05:56 error https://web.archive.org/web/20160606234040id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 09:12:01 error https://web.archive.org/web/20160807225246id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 09:18:11 error https://web.archive.org/web/20160908170540id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 09:25:01 error https://web.archive.org/web/20161208054541id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 09:31:13 error https://web.archive.org/web/20170126160249id_/http://www.lcsd2.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 09:37:19 error https://web.archive.org/web/20170429003937id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 09:43:27 error https://web.archive.org/web/20170603220726id_/http://www.lcsd2.org:80/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-20 09:49:10 progress 100 this run; 49019 of 69326
+2026-12-20 09:52:27 error https://web.archive.org/web/20180208230538id_/http://lcsd2.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 09:59:47 error https://web.archive.org/web/20180610051217id_/http://lcsd2.org:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 10:05:53 error https://web.archive.org/web/20180812115438id_/http://lcsd2.org:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 10:12:00 error https://web.archive.org/web/20181015022205id_/http://lcsd2.org:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 10:18:30 error https://web.archive.org/web/20190115135817id_/http://lcsd2.org:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 10:25:13 error https://web.archive.org/web/20190317224931id_/http://lcsd2.org:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 10:31:19 error https://web.archive.org/web/20190424144842id_/http://lcsd2.org:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 10:37:48 error https://web.archive.org/web/20190518193953id_/http://lcsd2.org:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 10:43:54 error https://web.archive.org/web/20190619094355id_/http://lcsd2.org:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 10:52:29 error https://web.archive.org/web/20191017104906id_/http://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 10:58:34 error https://web.archive.org/web/20191118082111id_/http://lcsd2.org:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 11:04:59 error https://web.archive.org/web/20191218131310id_/http://lcsd2.org:80/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 11:11:53 error https://web.archive.org/web/20200804104716id_/https://lcsd2.org/school-re-opening-summary-2/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 11:18:00 error https://web.archive.org/web/20200812101513id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 11:24:30 error https://web.archive.org/web/20201204075013id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 11:30:36 error https://web.archive.org/web/20210226035206id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 11:37:26 error https://web.archive.org/web/20210517094456id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 11:44:15 error https://web.archive.org/web/20210623190013id_/https://svhs.lcsd2.org/https-www-zippia-com-job-search-high-school-jobs/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 11:50:20 error https://web.archive.org/web/20210728004805id_/https://lcsd2.org/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-20 11:57:26 error https://web.archive.org/web/20211027001946id_/https://lcsd2.org/wordpress/wp-content/uploads/2021/09/LCSD2-Education-Foundation-Administrator-Job-Desc None <urlopen error [Errno 111] Connection refused>
+2026-12-20 12:02:26 == stopping: chunk time limit (rerun to resume)
