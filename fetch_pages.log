@@ -8307,3 +8307,104 @@
 2026-12-21 14:43:58 error https://web.archive.org/web/20240410144511id_/https://www.lockwoodschool.org/ourpages/auto/2019/6/18/56697865/Classified%20Position.pdf None <urlopen error [Errno 111] Connection refused>
 2026-12-21 14:50:18 error https://web.archive.org/web/20240505141927id_/https://www.lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18962 None <urlopen error [Errno 111] Connection refused>
 2026-12-21 14:55:18 == stopping: chunk time limit (rerun to resume)
+2026-12-21 14:55:49 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-21 14:55:50 == run start: queue 69326, done 50248, to do 19029
+2026-12-21 14:57:03 error https://web.archive.org/web/20240505143523id_/https://www.lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18966 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:00:06 error https://web.archive.org/web/20240506020002id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18964 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:04:33 error https://web.archive.org/web/20240606091116id_/https://www.lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18965 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:07:23 error https://web.archive.org/web/20240606151600id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=22074 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:10:14 error https://web.archive.org/web/20240606151624id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18966 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:13:26 error https://web.archive.org/web/20240710142900id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=19741 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:16:14 error https://web.archive.org/web/20240711045014id_/https://www.lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18962 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:19:01 error https://web.archive.org/web/20240711060610id_/https://www.lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=19741 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:21:46 error https://web.archive.org/web/20240806162912id_/https://www.lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18962 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:24:30 error https://web.archive.org/web/20240806162943id_/https://www.lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=19741 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:27:14 error https://web.archive.org/web/20240807030308id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18964 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:30:58 error https://web.archive.org/web/20240904074657id_/https://www.lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18965 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:35:39 error https://web.archive.org/web/20250203142709id_/https://www.lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18962 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:38:42 error https://web.archive.org/web/20191020223122id_/https://www.loloschools.org/o/lolo-school/page/employment--428 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:42:17 error https://web.archive.org/web/20221102125640id_/https://www.loloschools.org/documents/employment/67783 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:45:01 error https://web.archive.org/web/20230602062714id_/https://www.loloschools.org/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:48:04 error https://web.archive.org/web/20240608135236id_/https://www.loloschools.org/documents/employment/67783 500 HTTP Error 500: INTERNAL SERVER ERROR
+2026-12-21 15:50:33 progress 100 this run; 50348 of 69326
+2026-12-21 15:51:59 error https://web.archive.org/web/20241104043317id_/https://www.loloschools.org/documents/employment/MISSION/VISION None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:55:16 error https://web.archive.org/web/20250618060232id_/https://www.loloschools.org/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 15:59:33 error https://web.archive.org/web/20200418193157id_/https://www.lonerockschool.org/district-information/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:03:45 error https://web.archive.org/web/20201125084817id_/https://www.lonerockschool.org/district-information/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:06:34 error https://web.archive.org/web/20210228163752id_/https://www.lonerockschool.org/district-information/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:09:24 error https://web.archive.org/web/20210518115151id_/https://www.lonerockschool.org/district-information/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:15:02 error https://web.archive.org/web/20211209030720id_/https://www.lonerockschool.org/district-information/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:17:45 error https://web.archive.org/web/20220102071210id_/https://www.lonerockschool.org/district-information/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:20:29 error https://web.archive.org/web/20220302023611id_/https://www.lonerockschool.org/district-information/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:23:35 error https://web.archive.org/web/20220602042215id_/https://www.lonerockschool.org/district-information/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:26:29 error https://web.archive.org/web/20220802235907id_/https://www.lonerockschool.org/documents/district-information/employment/315176 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:29:13 error https://web.archive.org/web/20220803012818id_/https://www.lonerockschool.org/o/lrsd/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:32:19 error https://web.archive.org/web/20220902145444id_/https://www.lonerockschool.org/documents/district-information/employment/hr-employment-forms/lunch-menus None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:34:49 progress 200 this run; 50448 of 69326
+2026-12-21 16:35:50 error https://web.archive.org/web/20221128081524id_/https://www.lonerockschool.org/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:39:09 error https://web.archive.org/web/20230102105619id_/https://www.lonerockschool.org/documents/district-information/employment/315176 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:41:52 error https://web.archive.org/web/20230321043041id_/https://www.lonerockschool.org/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:44:59 error https://web.archive.org/web/20230603165154id_/https://www.lonerockschool.org/documents/district-information/employment/315176 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:48:22 error https://web.archive.org/web/20230703041134id_/https://www.lonerockschool.org/documents/district-information/employment/315176 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:53:23 error https://web.archive.org/web/20240503060020id_/https://www.lonerockschool.org/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 16:56:08 error https://web.archive.org/web/20240508081053id_/https://www.lonerockschool.org/documents/district-information/employment/hr-employment-forms/lunch-menus None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:00:45 error https://web.archive.org/web/20240707072851id_/https://www.lonerockschool.org/documents/district-information/employment/hr-employment-forms/lunch-menus None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:03:27 error https://web.archive.org/web/20240804023533id_/https://www.lonerockschool.org/o/lrsd/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:06:22 error https://web.archive.org/web/20240903025529id_/https://www.lonerockschool.org/o/lrsd/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:09:06 error https://web.archive.org/web/20240903114924id_/https://www.lonerockschool.org/documents/district-information/employment/hr-employment-forms/315180 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:12:01 error https://web.archive.org/web/20241003110943id_/https://www.lonerockschool.org/documents/district-information/employment/hr-employment-forms/315180 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:17:56 error https://web.archive.org/web/20250125222536id_/https://www.lonerockschool.org/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:20:50 error https://web.archive.org/web/20250203032033id_/https://www.lonerockschool.org/o/lrsd/page/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:23:19 progress 300 this run; 50548 of 69326
+2026-12-21 17:25:08 error https://web.archive.org/web/20241002200233id_/https://www.lustregradeschool.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:28:02 error https://web.archive.org/web/20250422122641id_/https://www.lustregradeschool.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:30:50 error https://web.archive.org/web/20260616053850id_/https://www.lustregradeschool.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:33:34 error https://web.archive.org/web/20190919083947id_/http://www.lutherschool.com/career-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:37:25 error https://web.archive.org/web/20230322032826id_/http://www.lutherschool.com/career-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:40:31 error https://web.archive.org/web/20240625160043id_/http://www.lutherschool.com/career-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:44:02 error https://web.archive.org/web/20240710103342id_/http://www.lutherschool.com/career-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:47:02 error https://web.archive.org/web/20240920073525id_/http://www.lutherschool.com/career-opportunities.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:50:06 error https://web.archive.org/web/20211027074326id_/https://www.maltaschools.org/page/district-employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:53:01 error https://web.archive.org/web/20220925061013id_/https://www.maltaschools.org/page/district-employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 17:58:01 error https://web.archive.org/web/20240803044447id_/https://www.maltaschools.org/page/district-employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:00:44 error https://web.archive.org/web/20241103060542id_/https://www.maltaschools.org/page/district-employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:03:33 error https://web.archive.org/web/20250320055320id_/https://www.maltaschools.org/page/district-employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:06:24 error https://web.archive.org/web/20260316154734id_/https://www.maltaschools.org/page/district-employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:09:21 error https://web.archive.org/web/20160309070539id_/http://www.mcpsmt.org:80/cms/lib03/MT01001940/Centricity/Domain/692/3221%20Oct%2015%20Publications%20and None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:13:05 error https://web.archive.org/web/20190701201849id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/Domain/692/4331%20Dec%2018%20Use%20of%20School%20Pr None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:15:52 error https://web.archive.org/web/20190702005314id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/Domain/1522/Montana%20College%20and%20Career%20Read None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:18:35 error https://web.archive.org/web/20190702075605id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/domain/825/career%20and%20technical/Business%20and% None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:21:19 error https://web.archive.org/web/20190702075609id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/domain/825/career%20and%20technical/Keyboarding%20S None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:23:24 progress 400 this run; 50648 of 69326
+2026-12-21 18:24:23 error https://web.archive.org/web/20190702075618id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/domain/825/career%20and%20technical/Digital%20Film% None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:28:29 error https://web.archive.org/web/20190702075642id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/domain/825/career%20and%20technical/FACS%20Gr%208.p None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:31:10 error https://web.archive.org/web/20190702075645id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/domain/825/career%20and%20technical/Culinary%20Arts None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:33:58 error https://web.archive.org/web/20190702075649id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/domain/825/career%20and%20technical/Fashion%20Desig None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:36:40 error https://web.archive.org/web/20190702075653id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/domain/825/career%20and%20technical/Housing%20and%2 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:39:45 error https://web.archive.org/web/20190702075710id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/domain/825/career%20and%20technical/Health%20Scienc None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:47:27 error https://web.archive.org/web/20190702075737id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/domain/825/career%20and%20technical/Power%20Technol None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-21 18:51:50 error https://web.archive.org/web/20190702075746id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/domain/825/career%20and%20technical/Wood%20Technolo None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:54:31 error https://web.archive.org/web/20190702084117id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/Domain/1029/Career%20Cluster%20Inventory%20Activity None <urlopen error [Errno 111] Connection refused>
+2026-12-21 18:58:56 error https://web.archive.org/web/20240108115733id_/https://www.mcpsmt.org/cms/lib/MT01001940/Centricity/Domain/692/5231%20Sept%2023%20Personnel%20RecordsAD None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:04:39 error https://web.archive.org/web/20250812184620id_/https://bigsky.mcpsmt.org/academics/academic-counseling/career-information None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:06:46 progress 500 this run; 50748 of 69326
+2026-12-21 19:07:24 error https://web.archive.org/web/20250812184706id_/https://bigsky.mcpsmt.org/academics/academic-counseling/career-information/military None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:11:53 error https://web.archive.org/web/20251015230121id_/https://www.mcpsmt.org/~board/main-page-announcements/post/mcps-board-trustee-vacancy None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:15:04 error https://web.archive.org/web/20251116185625id_/https://www.mcpsmt.org/~board/main-page-announcements/post/mcps-board-trustee-vacancy None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:19:26 error https://web.archive.org/web/20251215073720id_/https://bigsky.mcpsmt.org/resources/counseling/career-information/mcis None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:24:56 error https://web.archive.org/web/20260209052742id_/https://bigsky.mcpsmt.org/resources/counseling/career-information/military None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:27:54 error https://web.archive.org/web/20260216121534id_/https://bigsky.mcpsmt.org/resources/counseling/career-information/apprenticeships None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:33:22 error https://web.archive.org/web/20260311105248id_/https://bigsky.mcpsmt.org/resources/counseling/career-information None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:37:38 error https://web.archive.org/web/20260414052822id_/https://bigsky.mcpsmt.org/resources/counseling/career-information None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:41:20 error https://web.archive.org/web/20260512173044id_/https://www.mcpsmt.org/our-district/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:44:09 error https://web.archive.org/web/20260512173151id_/https://www.mcpsmt.org/our-district/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:47:12 error https://web.archive.org/web/20260615171918id_/https://www.mcpsmt.org/~board/main-page-announcements/post/mcps-board-trustee-vacancy None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:49:56 error https://web.archive.org/web/20260717143504id_/https://www.mcpsmt.org/our-district/human-resources None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:53:18 error https://web.archive.org/web/20260808153927id_/https://www.mcpsmt.org/staff-services/human-resources/certified-staff None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:56:04 error https://web.archive.org/web/20260811203002id_/https://www.mcpsmt.org/staff-services/human-resources/title-ix None <urlopen error [Errno 111] Connection refused>
+2026-12-21 19:59:20 error https://web.archive.org/web/20101104234653id_/http://mea-mft.org/Articles/work_that_matters_saves_probation_parole_jobs.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:05:41 progress 600 this run; 50848 of 69326
+2026-12-21 20:07:20 error https://web.archive.org/web/20181015122436id_/http://www.mea-mft.org:80/Articles/help_pass_the_jobs_bill.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:10:27 error https://web.archive.org/web/20240503015723id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:14:50 error https://web.archive.org/web/20240803012829id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:16:50 == stopping: chunk time limit (rerun to resume)
