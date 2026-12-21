@@ -8114,3 +8114,85 @@
 2026-12-20 22:40:06 error https://web.archive.org/web/20220322115729id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
 2026-12-20 22:42:22 error https://web.archive.org/web/20220322115729id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
 2026-12-20 22:46:22 == stopping: chunk time limit (rerun to resume)
+2026-12-20 22:46:54 == pacing arm B: 15 s between requests, 120 s wait after a failed try
+2026-12-20 22:46:55 == run start: queue 69326, done 49601, to do 19676
+2026-12-20 22:48:08 error https://web.archive.org/web/20220402011723id_/http://www.lincolncountymt.us/current-job-openings 503 HTTP Error 503: Service Unavailable
+2026-12-20 22:51:09 error https://web.archive.org/web/20220402012051id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:53:25 error https://web.archive.org/web/20220402012051id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 22:58:23 error https://web.archive.org/web/20220402012401id_/http://www.lincolncountymt.us/index.php/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 23:01:44 error https://web.archive.org/web/20220402024128id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 23:15:10 error https://web.archive.org/web/20220602011811id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 23:21:44 error https://web.archive.org/web/20220702075637id_/http://www.lincolncountymt.us/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 23:27:16 error https://web.archive.org/web/20220702140404id_/http://www.lincolncountymt.us/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 23:30:24 error https://web.archive.org/web/20220702140434id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-20 23:33:43 error https://web.archive.org/web/20220702140647id_/http://www.lincolncountymt.us/index.php/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 23:39:12 error https://web.archive.org/web/20220802021012id_/http://www.lincolncountymt.us/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-20 23:48:56 error https://web.archive.org/web/20220902002037id_/http://www.lincolncountymt.us/human-resources-home None <urlopen error [Errno 111] Connection refused>
+2026-12-20 23:51:39 progress 100 this run; 49701 of 69326
+2026-12-20 23:53:19 error https://web.archive.org/web/20220902024413id_/http://www.lincolncountymt.us/index.php/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:02:13 error https://web.archive.org/web/20221002102818id_/http://www.lincolncountymt.us/current-job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:05:55 error https://web.archive.org/web/20221002103001id_/http://www.lincolncountymt.us/index.php/human-resources-contact None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:09:19 error https://web.archive.org/web/20221003122513id_/http://www.lincolncountymt.us/images/departments/human_resources/pdf/Documents_and_Forms/Vision_Enrollme None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:12:21 error https://web.archive.org/web/20221026010339id_/http://lincolncountymt.us/human-resources-home/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:16:02 error https://web.archive.org/web/20221026010457id_/http://lincolncountymt.us/human-resources-home/new-employees-info-forms/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:19:00 error https://web.archive.org/web/20221102044511id_/https://lincolncountymt.us/human-resources-home/current-job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:23:00 error https://web.archive.org/web/20221102122843id_/https://lincolncountymt.us/human-resources-home/human-resources-contact/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:26:22 error https://web.archive.org/web/20221126124906id_/https://lincolncountymt.us/human-resources-home/human-resources-contact/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:30:04 error https://web.archive.org/web/20221202115536id_/https://lincolncountymt.us/human-resources-home/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:34:07 error https://web.archive.org/web/20230102144119id_/https://lincolncountymt.us/human-resources-home/payroll/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:36:43 error https://web.archive.org/web/20230102144151id_/https://lincolncountymt.us/human-resources-home/human-resources-contact/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:40:10 error https://web.archive.org/web/20230128160239id_/https://lincolncountymt.us/wp-content/uploads/2023/01/Resolution-2023-02-Posting-Location.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:44:24 error https://web.archive.org/web/20230327203452id_/https://lincolncountymt.us/wp-content/uploads/2023/03/Weed-District-Board-Vacancy.pdf 503 HTTP Error 503: Service Unavailable
+2026-12-21 00:46:40 error https://web.archive.org/web/20230327203452id_/https://lincolncountymt.us/wp-content/uploads/2023/03/Weed-District-Board-Vacancy.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:51:01 progress 200 this run; 49801 of 69326
+2026-12-21 00:52:41 error https://web.archive.org/web/20230328153949id_/http://lincolncountymt.us/human-resources-home/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:56:02 error https://web.archive.org/web/20230529174043id_/https://lincolncountymt.us/wp-content/uploads/2023/05/LC-Airport-Board-Vacancies-1.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 00:58:18 error https://web.archive.org/web/20230529174043id_/https://lincolncountymt.us/wp-content/uploads/2023/05/LC-Airport-Board-Vacancies-1.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:02:55 error https://web.archive.org/web/20230529174159id_/https://lincolncountymt.us/wp-content/uploads/2023/05/LC-District-Board-Vacancies-1.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:05:10 error https://web.archive.org/web/20230529174159id_/https://lincolncountymt.us/wp-content/uploads/2023/05/LC-District-Board-Vacancies-1.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:11:15 error https://web.archive.org/web/20230529191255id_/https://lincolncountymt.us/wp-content/uploads/2023/05/LC-Tax-Appeal-Board-Vacancy-2.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:14:34 error https://web.archive.org/web/20230603203308id_/https://lincolncountymt.us/human-resources-home/payroll/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:20:48 error https://web.archive.org/web/20230925000815id_/https://lincolncountymt.us/human-resources-home/current-job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:24:29 error https://web.archive.org/web/20231129174039id_/https://lincolncountymt.us/human-resources-home/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:28:11 error https://web.archive.org/web/20240225192036id_/https://lincolncountymt.us/human-resources-home/payroll/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:31:54 error https://web.archive.org/web/20240310171031id_/https://lincolncountymt.us/wp-content/uploads/2024/02/Libby-Park-Board-Vacancies.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:36:59 error https://web.archive.org/web/20240719015519id_/https://lincolncountymt.us/wp-content/uploads/2024/05/LC-Board-Vacancies.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:41:40 error https://web.archive.org/web/20240903143310id_/https://lincolncountymt.us/human-resources-home/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:47:28 error https://web.archive.org/web/20241203112030id_/https://lincolncountymt.us/human-resources-home/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:51:29 error https://web.archive.org/web/20241211193146id_/https://lincolncountymt.us/human-resources-home/current-job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:54:07 error https://web.archive.org/web/20241230103039id_/https://lincolncountymt.us/human-resources-home/current-job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 01:58:32 error https://web.archive.org/web/20250125100039id_/https://lincolncountymt.us/human-resources-home/payroll/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:02:35 error https://web.archive.org/web/20250430072111id_/https://lincolncountymt.us/human-resources-home/human-resources-contact/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:07:23 error https://web.archive.org/web/20250708150904id_/https://lincolncountymt.us/human-resources-home/current-job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:11:14 progress 300 this run; 49901 of 69326
+2026-12-21 02:11:30 error https://web.archive.org/web/20250907023345id_/https://lincolncountymt.us/human-resources-home/new-employees-info-forms/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:14:39 error https://web.archive.org/web/20251013150644id_/https://lincolncountymt.us/wp-content/uploads/2025/09/LC-Board-Vacancies.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:21:43 error https://web.archive.org/web/20260215233223id_/https://lincolncountymt.us/human-resources-home/current-job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:26:59 error https://web.archive.org/web/20260512034933id_/https://lincolncountymt.us/human-resources-home/current-job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:30:50 error https://web.archive.org/web/20260719004233id_/https://lincolncountymt.us/human-resources-home/payroll/ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:35:27 error https://web.archive.org/web/20080516074835id_/http://www.lockwoodschool.org/admin/jobs/applications/bkground.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:39:37 error https://web.archive.org/web/20080725031500id_/http://www.lockwoodschool.org/admin/job_description/elem_principal.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:43:09 error https://web.archive.org/web/20080725033810id_/http://www.lockwoodschool.org/admin/job_description/business_manager.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:46:16 error https://web.archive.org/web/20080725035110id_/http://www.lockwoodschool.org/admin/job_description2/spec_educ_para.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:49:04 error https://web.archive.org/web/20080725035359id_/http://www.lockwoodschool.org/admin/job_description2/librarian_assist.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 02:52:09 error https://web.archive.org/web/20080725040330id_/http://www.lockwoodschool.org/admin/job_description/crossing_guard.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:00:11 error https://web.archive.org/web/20080828214157id_/http://www.lockwoodschool.org/admin/jobs/applications/certapp.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:03:40 error https://web.archive.org/web/20080906112256id_/http://www.lockwoodschool.org/admin/job_description2/school_nurse.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:06:16 error https://web.archive.org/web/20080906112334id_/http://www.lockwoodschool.org/admin/job_description/club_act_sponsor.htm 503 HTTP Error 503: Service Unavailable
+2026-12-21 03:08:41 error https://web.archive.org/web/20080906112334id_/http://www.lockwoodschool.org/admin/job_description/club_act_sponsor.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:13:48 error https://web.archive.org/web/20080906113718id_/http://www.lockwoodschool.org/admin/jobs/applications/teachassist1.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:16:32 error https://web.archive.org/web/20080906114319id_/http://www.lockwoodschool.org/admin/jobs/applications/custodial2.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:18:56 error https://web.archive.org/web/20080906114319id_/http://www.lockwoodschool.org/admin/jobs/applications/custodial2.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:24:05 error https://web.archive.org/web/20080906114655id_/http://www.lockwoodschool.org/admin/job_description/food_ser_assist.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:27:12 error https://web.archive.org/web/20080906120240id_/http://www.lockwoodschool.org/admin/job_description/food_ser_clerk.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:33:51 error https://web.archive.org/web/20081012184943id_/http://www.lockwoodschool.org/admin/jobs/applications/vets.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:37:01 error https://web.archive.org/web/20081012185239id_/http://www.lockwoodschool.org/admin/job_description2/librarian.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:41:11 error https://web.archive.org/web/20081201170436id_/http://www.lockwoodschool.org/library/freivaldswebpagenew/lessonlinks/exploringcareers.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:44:17 error https://web.archive.org/web/20081201171016id_/http://www.lockwoodschool.org/admin/job_description/admin_assist.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:48:26 error https://web.archive.org/web/20100309185111id_/http://www.lockwoodschool.org:80/admin/jobs/jobsindexlink.htm 503 HTTP Error 503: Service Unavailable
+2026-12-21 03:50:51 error https://web.archive.org/web/20100309185111id_/http://www.lockwoodschool.org:80/admin/jobs/jobsindexlink.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 03:55:11 progress 400 this run; 50001 of 69326
+2026-12-21 03:56:39 error https://web.archive.org/web/20120307232207id_/http://lockwoodschool.org:80/admin/jobs/finpr.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 04:00:06 error https://web.archive.org/web/20120420174832id_/http://lockwoodschool.org:80/admin/jobs/jobsindexlink.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 04:04:18 error https://web.archive.org/web/20130801103235id_/http://www.lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 04:07:02 == stopping: chunk time limit (rerun to resume)
