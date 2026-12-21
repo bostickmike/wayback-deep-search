@@ -8196,3 +8196,58 @@
 2026-12-21 04:00:06 error https://web.archive.org/web/20120420174832id_/http://lockwoodschool.org:80/admin/jobs/jobsindexlink.htm None <urlopen error [Errno 111] Connection refused>
 2026-12-21 04:04:18 error https://web.archive.org/web/20130801103235id_/http://www.lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
 2026-12-21 04:07:02 == stopping: chunk time limit (rerun to resume)
+2026-12-21 04:07:32 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-21 04:07:32 == run start: queue 69326, done 50014, to do 19263
+2026-12-21 04:09:15 error https://web.archive.org/web/20130818225857id_/http://www.lockwoodschool.org:80/admin/jobs/applications/teacher_app_packet/Checklist%20for%20Teacher%20 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 04:14:53 error https://web.archive.org/web/20130818225917id_/http://www.lockwoodschool.org:80/admin/jobs/applications/teacher_app_packet/Redissemination%20Form.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 04:21:49 error https://web.archive.org/web/20130922072923id_/http://lockwoodschool.org/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 04:27:48 error https://web.archive.org/web/20150625231305id_/http://lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 04:34:54 error https://web.archive.org/web/20160522084911id_/http://www.lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 04:41:18 error https://web.archive.org/web/20161116180201id_/http://lockwoodschool.org/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 04:47:17 error https://web.archive.org/web/20170704153424id_/http://lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 04:53:14 error https://web.archive.org/web/20170910092547id_/http://lockwoodschool.org:80/admin/jobs/subsitute_apps_info.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 04:59:13 error https://web.archive.org/web/20170910092626id_/http://lockwoodschool.org:80/admin/jobs/teacher_apps_info.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 05:05:33 error https://web.archive.org/web/20170911011136id_/http://lockwoodschool.org:80/admin/job_description/custodian.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-21 05:11:21 error https://web.archive.org/web/20170924004726id_/http://lockwoodschool.org:80/admin/jobs/para_app_info.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 05:18:43 error https://web.archive.org/web/20171114141737id_/http://lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 05:25:07 error https://web.archive.org/web/20180114161348id_/http://lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 05:31:05 error https://web.archive.org/web/20180423053149id_/http://lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 05:37:02 error https://web.archive.org/web/20180518202455id_/http://www.lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 05:43:00 error https://web.archive.org/web/20180729025429id_/http://lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 05:49:02 error https://web.archive.org/web/20180809071021id_/http://lockwoodschool.org:80/admin/jobs/subsitute_apps_info.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 05:54:41 error https://web.archive.org/web/20180828072448id_/http://www.lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 06:00:17 error https://web.archive.org/web/20181022074911id_/http://lockwoodschool.org:80/admin/jobs/maintenance_custodial_app_info.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 06:08:06 error https://web.archive.org/web/20190618183628id_/http://lockwoodschool.org/admin/jobs/subpara_app_info.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 06:15:21 error https://web.archive.org/web/20190618185356id_/http://www.lockwoodschool.org/admin/jobs/applications/subpara_position/Employee%20Info%20Sheet.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 06:21:22 error https://web.archive.org/web/20190618185358id_/http://www.lockwoodschool.org/admin/jobs/applications/subpara_position/Paraprofessional%20Application.pd None <urlopen error [Errno 111] Connection refused>
+2026-12-21 06:28:07 error https://web.archive.org/web/20190618185402id_/http://www.lockwoodschool.org/admin/jobs/applications/subpara_position/Special%20Ed%20Para.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 06:34:08 error https://web.archive.org/web/20190618185405id_/http://www.lockwoodschool.org/admin/jobs/applications/subpara_position/Work%20Keys%20Test%20info.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 06:40:27 error https://web.archive.org/web/20190618185411id_/http://www.lockwoodschool.org/admin/jobs/applications/maintenance_custodial/Employment%20Application.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 06:46:27 error https://web.archive.org/web/20190618185420id_/http://www.lockwoodschool.org/admin/jobs/applications/lunch_aide/Checklist%20for%20Lunch%20Aide.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 06:52:45 error https://web.archive.org/web/20190618185432id_/http://www.lockwoodschool.org/admin/jobs/applications/teacher_app_packet/Checklist%20for%20Teacher.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 06:58:20 error https://web.archive.org/web/20190618185444id_/http://www.lockwoodschool.org/admin/jobs/applications/teacher_app_packet/Teacher%20Application%20Fillabl None <urlopen error [Errno 111] Connection refused>
+2026-12-21 07:03:52 error https://web.archive.org/web/20190618185447id_/http://www.lockwoodschool.org/admin/jobs/applications/substitutes/Checklist%20for%20Substitute%20Teacher None <urlopen error [Errno 111] Connection refused>
+2026-12-21 07:09:32 error https://web.archive.org/web/20190618185455id_/http://www.lockwoodschool.org/admin/jobs/applications/substitutes/Montana%20New%20Hiring%20Form.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-21 07:16:33 error https://web.archive.org/web/20190618185503id_/http://www.lockwoodschool.org/admin/jobs/applications/substitutes/TRS%20Membership%20Election%20Sub_Part None <urlopen error [Errno 111] Connection refused>
+2026-12-21 07:22:54 error https://web.archive.org/web/20190618190048id_/http://lockwoodschool.org/admin/jobs/applications/maintenance_custodial/maintenance_custodial.zip None <urlopen error [Errno 111] Connection refused>
+2026-12-21 07:29:30 error https://web.archive.org/web/20190731121726id_/http://www.lockwoodschool.org:80/admin/jobs/jobsindexlink.html None <urlopen error [Errno 111] Connection refused>
+2026-12-21 07:36:21 progress 100 this run; 50114 of 69326
+2026-12-21 07:42:37 error https://web.archive.org/web/20211110052054id_/https://lockwoodschool.org/apps/accessibility/asi_at_tts.jsp?k=xRzE59MueHcVVtBDxOezzH1Q1o1MW09QKgbdg1RrZ None <urlopen error [Errno 111] Connection refused>
+2026-12-21 07:48:40 error https://web.archive.org/web/20211110164347id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18962 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 07:54:27 error https://web.archive.org/web/20211110164425id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18966 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 08:00:14 error https://web.archive.org/web/20211110180737id_/https://lockwoodschool.org/apps/accessibility/asi_at_tts.jsp?k=CSLp72pVaNP27xMe1i6lFotSWjXWvo8TO9736F1KO None <urlopen error [Errno 111] Connection refused>
+2026-12-21 08:07:03 error https://web.archive.org/web/20211209214226id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18966 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 08:12:50 error https://web.archive.org/web/20220103192053id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18966 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 08:18:53 error https://web.archive.org/web/20220202201044id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18962 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 08:25:43 error https://web.archive.org/web/20220403210635id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18966 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 08:31:30 error https://web.archive.org/web/20220503064436id_/https://lockwoodschool.org/apps/accessibility/asi_at_sr.jsp?k=G1M0DotI1x0ax5XwV4lmqnB4gv0RKatQEFDxUT2kA2 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 08:38:04 error https://web.archive.org/web/20220704170144id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18966 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 08:44:06 error https://web.archive.org/web/20220704174738id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=20007 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 08:49:56 error https://web.archive.org/web/20220704174904id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=19741 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 08:55:43 error https://web.archive.org/web/20220704175037id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18962 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 09:01:15 error https://web.archive.org/web/20220704175039id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18962 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 09:07:39 error https://web.archive.org/web/20220802235543id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=19741 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 09:13:11 error https://web.archive.org/web/20220803010526id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18966 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 09:18:58 error https://web.archive.org/web/20220803010635id_/https://lockwoodschool.org/apps/jobs/show_job.jsp?REC_ID=18964 None <urlopen error [Errno 111] Connection refused>
+2026-12-21 09:24:34 error https://web.archive.org/web/20220803040229id_/https://lockwoodschool.org/apps/accessibility/asi_at_sr.jsp?k=wTD7zdZ9gkveArDjDveo2Mh0iju53lDjobWbKsl2GM None <urlopen error [Errno 111] Connection refused>
+2026-12-21 09:29:34 == stopping: chunk time limit (rerun to resume)
