@@ -8544,3 +8544,59 @@
 2026-12-22 06:47:29 error https://web.archive.org/web/20111229164504id_/http://www.montanadigitalacademy.org/program/employment-opportunities?format=pdf None <urlopen error timed out>
 2026-12-22 06:55:12 error https://web.archive.org/web/20111229164705id_/http://www.montanadigitalacademy.org/employment?format=pdf None <urlopen error timed out>
 2026-12-22 07:00:12 == stopping: chunk time limit (rerun to resume)
+2026-12-22 07:00:44 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-22 07:00:44 == run start: queue 69326, done 51068, to do 18209
+2026-12-22 07:00:49 error https://web.archive.org/web/20111229164705id_/http://www.montanadigitalacademy.org/employment?format=pdf 503 HTTP Error 503: Service Unavailable
+2026-12-22 07:06:50 error https://web.archive.org/web/20111229165021id_/http://www.montanadigitalacademy.org/component/content/article/45-mtda-program/210-school-personnel-and- None <urlopen error [Errno 111] Connection refused>
+2026-12-22 07:12:50 error https://web.archive.org/web/20111229165040id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings?tmpl=component&prin None <urlopen error [Errno 111] Connection refused>
+2026-12-22 07:18:55 error https://web.archive.org/web/20111229165041id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 07:24:57 error https://web.archive.org/web/20111229165058id_/http://www.montanadigitalacademy.org/component/content/article/45-mtda-program/210-school-personnel-and- None <urlopen error [Errno 111] Connection refused>
+2026-12-22 07:30:57 error https://web.archive.org/web/20111229165101id_/http://www.montanadigitalacademy.org/component/content/article/45-mtda-program/210-school-personnel-and- None <urlopen error [Errno 111] Connection refused>
+2026-12-22 07:36:58 error https://web.archive.org/web/20120114095113id_/http://www.montanadigitalacademy.org:80/program/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-22 07:43:00 error https://web.archive.org/web/20120306191801id_/http://www.montanadigitalacademy.org/program/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-22 07:49:01 error https://web.archive.org/web/20120330165537id_/http://www.montanadigitalacademy.org/program/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-22 07:55:02 error https://web.archive.org/web/20120330165557id_/http://www.montanadigitalacademy.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-22 08:01:02 error https://web.archive.org/web/20120330170040id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings None <urlopen error [Errno 111] Connection refused>
+2026-12-22 08:07:02 error https://web.archive.org/web/20120330170127id_/http://www.montanadigitalacademy.org/program/employment-opportunities?tmpl=component&print=1&page= None <urlopen error [Errno 111] Connection refused>
+2026-12-22 08:13:02 error https://web.archive.org/web/20120330170128id_/http://www.montanadigitalacademy.org/program/employment-opportunities?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 08:19:03 error https://web.archive.org/web/20120330170140id_/http://www.montanadigitalacademy.org/documents/recruitment/MTDAConnectAcademicCoachDescription.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 08:24:09 error https://web.archive.org/web/20120330170140id_/http://www.montanadigitalacademy.org/documents/recruitment/MTDAConnectAcademicCoachDescription.pdf 503 HTTP Error 503: Service Unavailable
+2026-12-22 08:35:10 error https://web.archive.org/web/20120330170335id_/http://www.montanadigitalacademy.org/employment?tmpl=component&print=1&page= None <urlopen error [Errno 111] Connection refused>
+2026-12-22 08:41:11 error https://web.archive.org/web/20120330170336id_/http://www.montanadigitalacademy.org/employment?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 08:47:12 error https://web.archive.org/web/20120330171645id_/http://www.montanadigitalacademy.org/component/content/article/45-mtda-program/210-school-personnel-and- None <urlopen error [Errno 111] Connection refused>
+2026-12-22 08:53:12 error https://web.archive.org/web/20120330171727id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 08:59:13 error https://web.archive.org/web/20120330171919id_/http://www.montanadigitalacademy.org/component/content/article/45-mtda-program/210-school-personnel-and- None <urlopen error [Errno 111] Connection refused>
+2026-12-22 09:05:13 error https://web.archive.org/web/20120630170059id_/http://www.montanadigitalacademy.org/program/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-22 09:11:13 error https://web.archive.org/web/20120630170121id_/http://www.montanadigitalacademy.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-22 09:17:14 error https://web.archive.org/web/20120630170503id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings None <urlopen error [Errno 111] Connection refused>
+2026-12-22 09:23:14 error https://web.archive.org/web/20120630170531id_/http://www.montanadigitalacademy.org/program/employment-opportunities?tmpl=component&print=1&page= None <urlopen error [Errno 111] Connection refused>
+2026-12-22 09:29:14 error https://web.archive.org/web/20120630170532id_/http://www.montanadigitalacademy.org/program/employment-opportunities?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 09:35:15 error https://web.archive.org/web/20120630171602id_/http://www.montanadigitalacademy.org/employment?tmpl=component&print=1&page= None <urlopen error [Errno 111] Connection refused>
+2026-12-22 09:41:14 error https://web.archive.org/web/20120630171604id_/http://www.montanadigitalacademy.org/employment?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 09:47:20 error https://web.archive.org/web/20120630173704id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 09:53:14 error https://web.archive.org/web/20120930165359id_/http://www.montanadigitalacademy.org/program/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-22 09:59:09 error https://web.archive.org/web/20120930165419id_/http://www.montanadigitalacademy.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-22 10:05:03 error https://web.archive.org/web/20120930165516id_/http://www.montanadigitalacademy.org/program/employment-opportunities?tmpl=component&print=1&page= None <urlopen error [Errno 111] Connection refused>
+2026-12-22 10:10:58 error https://web.archive.org/web/20120930165517id_/http://www.montanadigitalacademy.org/program/employment-opportunities?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 10:16:53 error https://web.archive.org/web/20120930165638id_/http://www.montanadigitalacademy.org/employment?tmpl=component&print=1&page= None <urlopen error [Errno 111] Connection refused>
+2026-12-22 10:22:47 error https://web.archive.org/web/20120930165639id_/http://www.montanadigitalacademy.org/employment?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 10:28:42 error https://web.archive.org/web/20120930165756id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 10:34:37 error https://web.archive.org/web/20121230165547id_/http://www.montanadigitalacademy.org/program/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-22 10:40:39 error https://web.archive.org/web/20121230165607id_/http://www.montanadigitalacademy.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-22 10:46:39 error https://web.archive.org/web/20121230165704id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings None <urlopen error [Errno 111] Connection refused>
+2026-12-22 10:52:39 error https://web.archive.org/web/20121230165725id_/http://www.montanadigitalacademy.org/program/employment-opportunities?tmpl=component&print=1&page= None <urlopen error [Errno 111] Connection refused>
+2026-12-22 10:58:39 error https://web.archive.org/web/20121230165728id_/http://www.montanadigitalacademy.org/program/employment-opportunities?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 11:04:41 error https://web.archive.org/web/20121230165923id_/http://www.montanadigitalacademy.org/employment?tmpl=component&print=1&page= None <urlopen error [Errno 111] Connection refused>
+2026-12-22 11:10:40 error https://web.archive.org/web/20121230165925id_/http://www.montanadigitalacademy.org/employment?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 11:16:42 error https://web.archive.org/web/20121230170204id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 11:22:42 error https://web.archive.org/web/20130125201848id_/http://montanadigitalacademy.org:80/program/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-22 11:28:42 error https://web.archive.org/web/20130330164225id_/http://www.montanadigitalacademy.org/program/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-22 11:34:43 error https://web.archive.org/web/20130330164243id_/http://www.montanadigitalacademy.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-22 11:40:43 error https://web.archive.org/web/20130330164411id_/http://www.montanadigitalacademy.org/program/employment-opportunities?tmpl=component&print=1&page= None <urlopen error [Errno 111] Connection refused>
+2026-12-22 11:46:43 error https://web.archive.org/web/20130330164413id_/http://www.montanadigitalacademy.org/program/employment-opportunities?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 11:51:48 error https://web.archive.org/web/20130330164413id_/http://www.montanadigitalacademy.org/program/employment-opportunities?format=pdf 503 HTTP Error 503: Service Unavailable
+2026-12-22 12:02:50 error https://web.archive.org/web/20130330164556id_/http://www.montanadigitalacademy.org/employment?tmpl=component&print=1&page= None <urlopen error [Errno 111] Connection refused>
+2026-12-22 12:08:50 error https://web.archive.org/web/20130330164558id_/http://www.montanadigitalacademy.org/employment?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 12:14:50 error https://web.archive.org/web/20130330165007id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 12:19:56 error https://web.archive.org/web/20130330165007id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings?format=pdf 503 HTTP Error 503: Service Unavailable
+2026-12-22 12:29:56 == stopping: chunk time limit (rerun to resume)
