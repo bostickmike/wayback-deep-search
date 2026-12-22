@@ -8504,3 +8504,43 @@
 2026-12-22 01:32:45 error https://web.archive.org/web/20220402073212id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
 2026-12-22 01:36:51 error https://web.archive.org/web/20220502012117id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
 2026-12-22 01:38:51 == stopping: chunk time limit (rerun to resume)
+2026-12-22 01:39:25 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-22 01:39:25 == run start: queue 69326, done 50982, to do 18295
+2026-12-22 01:44:27 error https://web.archive.org/web/20220502012118id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 01:51:58 error https://web.archive.org/web/20220602005214id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 02:00:52 error https://web.archive.org/web/20220702111223id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 02:08:28 error https://web.archive.org/web/20220802194412id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 02:16:00 error https://web.archive.org/web/20220902091304id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 02:23:21 error https://web.archive.org/web/20220930163137id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 02:31:08 error https://web.archive.org/web/20221002054323id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 02:36:13 error https://web.archive.org/web/20221002054323id_/https://monfortonschool.org/contact-us/job-openings/ 503 HTTP Error 503: Service Unavailable
+2026-12-22 02:48:56 error https://web.archive.org/web/20221102070137id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 02:56:39 error https://web.archive.org/web/20221203103327id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 03:04:24 error https://web.archive.org/web/20230102165010id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 03:12:08 error https://web.archive.org/web/20230602021733id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 03:21:25 error https://web.archive.org/web/20230702212843id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 03:30:35 error https://web.archive.org/web/20240506203708id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 03:44:19 error https://web.archive.org/web/20240805135119id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 03:52:03 error https://web.archive.org/web/20240917115602id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 03:59:48 error https://web.archive.org/web/20241103163305id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 04:07:31 error https://web.archive.org/web/20250103235619id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 04:12:36 error https://web.archive.org/web/20250103235619id_/https://monfortonschool.org/contact-us/job-openings/ 503 HTTP Error 503: Service Unavailable
+2026-12-22 04:25:22 error https://web.archive.org/web/20250501104252id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 04:32:45 error https://web.archive.org/web/20250820095627id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 04:41:58 error https://web.archive.org/web/20100913231853id_/http://montanadigitalacademy.org:80/employment/wanted-ipc None <urlopen error timed out>
+2026-12-22 04:51:11 error https://web.archive.org/web/20101229161832id_/http://www.montanadigitalacademy.org/component/content/article/37-rokstories-samples/63-employment?forma None <urlopen error timed out>
+2026-12-22 05:03:25 error https://web.archive.org/web/20101229162141id_/http://www.montanadigitalacademy.org/documents/recruitment/MTDALeadTeacher.pdf None <urlopen error timed out>
+2026-12-22 05:11:08 error https://web.archive.org/web/20101229162144id_/http://www.montanadigitalacademy.org/documents/recruitment/MTDAApplication.doc None <urlopen error timed out>
+2026-12-22 05:18:30 error https://web.archive.org/web/20101229162147id_/http://www.montanadigitalacademy.org/documents/recruitment/20102011Interlocal.docx None <urlopen error timed out>
+2026-12-22 05:27:45 error https://web.archive.org/web/20110329162036id_/http://www.montanadigitalacademy.org/component/content/article/37-rokstories-samples/63-employment?forma None <urlopen error timed out>
+2026-12-22 05:35:08 error https://web.archive.org/web/20110329162249id_/http://www.montanadigitalacademy.org/employment?format=pdf None <urlopen error timed out>
+2026-12-22 05:40:35 error https://web.archive.org/web/20110329162256id_/http://www.montanadigitalacademy.org/employment?tmpl=component&print=1&page= 503 HTTP Error 503: Service Unavailable
+2026-12-22 05:48:18 error https://web.archive.org/web/20110629162119id_/http://www.montanadigitalacademy.org/component/content/article/37-rokstories-samples/63-employment None <urlopen error timed out>
+2026-12-22 06:01:58 error https://web.archive.org/web/20110629162446id_/http://www.montanadigitalacademy.org/documents/recruitment/MTDAMasterApplicationMay2011.doc None <urlopen error timed out>
+2026-12-22 06:09:44 error https://web.archive.org/web/20110929162351id_/http://www.montanadigitalacademy.org/program/employment-opportunities None <urlopen error timed out>
+2026-12-22 06:17:09 error https://web.archive.org/web/20110929162414id_/http://www.montanadigitalacademy.org/employment None <urlopen error timed out>
+2026-12-22 06:25:59 error https://web.archive.org/web/20110929162517id_/http://www.montanadigitalacademy.org/program/employment-opportunities?tmpl=component&print=1&page= None <urlopen error timed out>
+2026-12-22 06:33:43 error https://web.archive.org/web/20110929162641id_/http://www.montanadigitalacademy.org/employment?format=pdf None <urlopen error timed out>
+2026-12-22 06:47:29 error https://web.archive.org/web/20111229164504id_/http://www.montanadigitalacademy.org/program/employment-opportunities?format=pdf None <urlopen error timed out>
+2026-12-22 06:55:12 error https://web.archive.org/web/20111229164705id_/http://www.montanadigitalacademy.org/employment?format=pdf None <urlopen error timed out>
+2026-12-22 07:00:12 == stopping: chunk time limit (rerun to resume)
