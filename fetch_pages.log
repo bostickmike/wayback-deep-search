@@ -8408,3 +8408,99 @@
 2026-12-21 20:10:27 error https://web.archive.org/web/20240503015723id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
 2026-12-21 20:14:50 error https://web.archive.org/web/20240803012829id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
 2026-12-21 20:16:50 == stopping: chunk time limit (rerun to resume)
+2026-12-21 20:17:24 == pacing arm B: 15 s between requests, 120 s wait after a failed try
+2026-12-21 20:17:24 == run start: queue 69326, done 50867, to do 18410
+2026-12-21 20:18:05 error https://web.archive.org/web/20240803140902id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:20:52 error https://web.archive.org/web/20240902192648id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:23:37 error https://web.archive.org/web/20240903031713id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:26:22 error https://web.archive.org/web/20241002162715id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:29:14 error https://web.archive.org/web/20241002184619id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:32:17 error https://web.archive.org/web/20241102214014id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:35:02 error https://web.archive.org/web/20241103081617id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:37:07 error https://web.archive.org/web/20241103081617id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities 503 HTTP Error 503: Service Unavailable
+2026-12-21 20:42:17 error https://web.archive.org/web/20241203012716id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:44:22 error https://web.archive.org/web/20241203012716id_/https://www.melstonepublicschools.org/page/employment-opportunities 503 HTTP Error 503: Service Unavailable
+2026-12-21 20:49:09 error https://web.archive.org/web/20241203063838id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:51:56 error https://web.archive.org/web/20241214070126id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 20:54:01 error https://web.archive.org/web/20241214070126id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities 503 HTTP Error 503: Service Unavailable
+2026-12-21 20:58:45 error https://web.archive.org/web/20241214080717id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:01:40 error https://web.archive.org/web/20250103021759id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:04:26 error https://web.archive.org/web/20250103090948id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:07:12 error https://web.archive.org/web/20250202203440id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:10:03 error https://web.archive.org/web/20250203000952id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:12:22 error https://web.archive.org/web/20250203000952id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities 503 HTTP Error 503: Service Unavailable
+2026-12-21 21:17:09 error https://web.archive.org/web/20250422162231id_/https://www.melstonepublicschools.org/o/mpsmt/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:19:56 error https://web.archive.org/web/20250422172148id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:22:43 error https://web.archive.org/web/20250809063726id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:25:30 error https://web.archive.org/web/20251216190718id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:28:15 error https://web.archive.org/web/20260316215354id_/https://www.melstonepublicschools.org/page/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:30:21 error https://web.archive.org/web/20260316215354id_/https://www.melstonepublicschools.org/page/employment-opportunities 503 HTTP Error 503: Service Unavailable
+2026-12-21 21:35:05 error https://web.archive.org/web/20221002034706id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:37:52 error https://web.archive.org/web/20230205143356id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:40:37 error https://web.archive.org/web/20230220090712id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:43:22 error https://web.archive.org/web/20230602222622id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:46:11 error https://web.archive.org/web/20231211160144id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:48:57 error https://web.archive.org/web/20240529153230id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:51:02 error https://web.archive.org/web/20240529153230id_/https://www.miamielementary.com/employment 503 HTTP Error 503: Service Unavailable
+2026-12-21 21:56:05 error https://web.archive.org/web/20240917091331id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 21:58:53 error https://web.archive.org/web/20250114145849id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:01:41 error https://web.archive.org/web/20250119101312id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:04:29 error https://web.archive.org/web/20250429013912id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:07:14 error https://web.archive.org/web/20250814112900id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:09:19 error https://web.archive.org/web/20250814112900id_/https://www.miamielementary.com/employment 503 HTTP Error 503: Service Unavailable
+2026-12-21 22:13:24 error https://web.archive.org/web/20250814112900id_/https://www.miamielementary.com/employment 503 HTTP Error 503: Service Unavailable
+2026-12-21 22:19:24 gave up https://web.archive.org/web/20250814112900id_/https://www.miamielementary.com/employment
+2026-12-21 22:20:11 error https://web.archive.org/web/20260120122847id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:22:56 error https://web.archive.org/web/20260422021919id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:26:00 error https://web.archive.org/web/20260617134103id_/https://www.miamielementary.com/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:28:45 error https://web.archive.org/web/20120314132238id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:31:30 error https://web.archive.org/web/20121113200953id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:34:15 error https://web.archive.org/web/20130420034333id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:36:59 error https://web.archive.org/web/20150304053003id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:39:44 error https://web.archive.org/web/20150402040902id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:42:29 error https://web.archive.org/web/20150502202145id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:45:14 error https://web.archive.org/web/20150818121639id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:47:59 error https://web.archive.org/web/20150918073936id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:50:45 error https://web.archive.org/web/20151018214345id_/http://www.monfortonschool.org/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:53:30 error https://web.archive.org/web/20160407134512id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:56:15 error https://web.archive.org/web/20160508180519id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 22:58:59 error https://web.archive.org/web/20160513194425id_/http://www.monfortonschool.org/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 23:01:53 error https://web.archive.org/web/20160609083350id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 23:04:40 error https://web.archive.org/web/20160711042030id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 23:08:14 error https://web.archive.org/web/20160811063420id_/http://www.monfortonschool.org:80/contact/job-openings 503 HTTP Error 503: Service Unavailable
+2026-12-21 23:18:31 error https://web.archive.org/web/20171225162542id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 23:20:36 error https://web.archive.org/web/20171225162542id_/http://www.monfortonschool.org:80/contact/job-openings 503 HTTP Error 503: Service Unavailable
+2026-12-21 23:24:41 error https://web.archive.org/web/20171225162542id_/http://www.monfortonschool.org:80/contact/job-openings 503 HTTP Error 503: Service Unavailable
+2026-12-21 23:30:41 gave up https://web.archive.org/web/20171225162542id_/http://www.monfortonschool.org:80/contact/job-openings
+2026-12-21 23:31:33 error https://web.archive.org/web/20180226065050id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 23:35:51 error https://web.archive.org/web/20180429231625id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-21 23:43:02 error https://web.archive.org/web/20180903085528id_/http://www.monfortonschool.org:80/contact/job-openings None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:01:18 error https://web.archive.org/web/20191015043217id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:04:17 error https://web.archive.org/web/20191210163321id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:07:02 error https://web.archive.org/web/20200420233416id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:10:01 error https://web.archive.org/web/20200422174442id_/https://monfortonschool.org/contact-us/job-openings/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:17:14 error https://web.archive.org/web/20200619054126id_/https://monfortonschool.org/contact-us/job-openings/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:21:30 error https://web.archive.org/web/20200707051406id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error timed out>
+2026-12-22 00:25:36 error https://web.archive.org/web/20201007171121id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:28:16 error https://web.archive.org/web/20201108162217id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:30:59 error https://web.archive.org/web/20201207213142id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:35:04 error https://web.archive.org/web/20210202181232id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:39:30 error https://web.archive.org/web/20210401234723id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:43:56 error https://web.archive.org/web/20210501205534id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:48:15 error https://web.archive.org/web/20210602004157id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:50:56 error https://web.archive.org/web/20210701225607id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:53:56 error https://web.archive.org/web/20210701225608id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:56:55 error https://web.archive.org/web/20210801213525id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 00:59:41 error https://web.archive.org/web/20210909033720id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 01:01:57 progress 100 this run; 50967 of 69326
+2026-12-22 01:04:02 error https://web.archive.org/web/20211008193812id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 01:06:43 error https://web.archive.org/web/20211008193813id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 01:09:48 error https://web.archive.org/web/20211109223419id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 01:14:15 error https://web.archive.org/web/20211130184428id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 01:18:24 error https://web.archive.org/web/20211209060438id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 01:21:05 error https://web.archive.org/web/20220102052215id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 01:23:47 error https://web.archive.org/web/20220102052216id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 01:26:55 error https://web.archive.org/web/20220202012105id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 01:32:45 error https://web.archive.org/web/20220402073212id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 01:36:51 error https://web.archive.org/web/20220502012117id_/https://monfortonschool.org/contact-us/job-openings/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 01:38:51 == stopping: chunk time limit (rerun to resume)
