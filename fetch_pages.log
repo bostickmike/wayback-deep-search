@@ -8600,3 +8600,94 @@
 2026-12-22 12:14:50 error https://web.archive.org/web/20130330165007id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings?format=pdf None <urlopen error [Errno 111] Connection refused>
 2026-12-22 12:19:56 error https://web.archive.org/web/20130330165007id_/http://www.montanadigitalacademy.org/school-personnel-and-site-facilitator-trainings?format=pdf 503 HTTP Error 503: Service Unavailable
 2026-12-22 12:29:56 == stopping: chunk time limit (rerun to resume)
+2026-12-22 12:30:27 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-22 12:30:27 == run start: queue 69326, done 51117, to do 18160
+2026-12-22 12:32:34 error https://web.archive.org/web/20130630164316id_/http://www.montanadigitalacademy.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-22 12:36:02 error https://web.archive.org/web/20130630164802id_/http://www.montanadigitalacademy.org/employment?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 12:38:52 error https://web.archive.org/web/20130811064258id_/http://montanadigitalacademy.org/program/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-22 12:42:29 error https://web.archive.org/web/20130930164821id_/http://www.montanadigitalacademy.org/employment?tmpl=component&print=1&page= None <urlopen error [Errno 111] Connection refused>
+2026-12-22 12:45:14 error https://web.archive.org/web/20131102071227id_/http://www.montanadigitalacademy.org/program/employment-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-22 12:48:19 error https://web.archive.org/web/20131230165728id_/http://www.montanadigitalacademy.org/employment?format=pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-22 12:51:07 error https://web.archive.org/web/20141010075915id_/http://montanadigitalacademy.org:80/programs/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 12:54:37 error https://web.archive.org/web/20150513065406id_/http://montanadigitalacademy.org/2014/08/29/opening-emails-out-on-monday/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 12:57:20 error https://web.archive.org/web/20150907233428id_/http://montanadigitalacademy.org/programs/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:00:07 error https://web.archive.org/web/20160101120448id_/http://montanadigitalacademy.org:80/programs/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:04:10 error https://web.archive.org/web/20160505120601id_/http://montanadigitalacademy.org/programs/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:07:49 error https://web.archive.org/web/20170305212540id_/http://montanadigitalacademy.org/programs/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:11:00 error https://web.archive.org/web/20170605221311id_/http://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:14:44 error https://web.archive.org/web/20170906031903id_/http://montanadigitalacademy.org/programs/employment-opportunities/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:18:15 progress 100 this run; 51217 of 69326
+2026-12-22 13:19:17 error https://web.archive.org/web/20180606013005id_/http://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:23:17 error https://web.archive.org/web/20181206050410id_/http://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:26:52 error https://web.archive.org/web/20190305215734id_/http://montanadigitalacademy.org/resources/employment-opportunities/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:30:00 error https://web.archive.org/web/20190306051856id_/http://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:32:42 error https://web.archive.org/web/20190417114612id_/http://montanadigitalacademy.org:80/resources/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:35:24 error https://web.archive.org/web/20190606004227id_/http://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:38:39 error https://web.archive.org/web/20190606093157id_/https://montanadigitalacademy.org/2014/08/29/opening-emails-out-on-monday/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:41:38 error https://web.archive.org/web/20190723224159id_/http://montanadigitalacademy.org/resources/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:44:46 error https://web.archive.org/web/20190905233519id_/https://montanadigitalacademy.org/resources/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:47:36 error https://web.archive.org/web/20190906025319id_/http://montanadigitalacademy.org/2014/08/29/opening-emails-out-on-monday/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:50:23 error https://web.archive.org/web/20190906043230id_/http://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:54:04 error https://web.archive.org/web/20191115054245id_/http://montanadigitalacademy.org/resources/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 13:56:48 error https://web.archive.org/web/20191205214120id_/http://montanadigitalacademy.org/resources/employment-opportunities/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:00:25 error https://web.archive.org/web/20200305221819id_/http://montanadigitalacademy.org/resources/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:03:21 error https://web.archive.org/web/20200402202016id_/https://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:06:04 error https://web.archive.org/web/20200606091004id_/https://montanadigitalacademy.org/resources/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:08:24 progress 200 this run; 51317 of 69326
+2026-12-22 14:09:03 error https://web.archive.org/web/20200608015751id_/https://montanadigitalacademy.org/2014/08/29/opening-emails-out-on-monday/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:12:37 error https://web.archive.org/web/20200908205017id_/https://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:15:21 error https://web.archive.org/web/20200909103130id_/https://montanadigitalacademy.org/2014/08/29/opening-emails-out-on-monday/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:18:16 error https://web.archive.org/web/20201028145640id_/https://montanadigitalacademy.org/2014/08/29/opening-emails-out-on-monday/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:21:00 error https://web.archive.org/web/20201031022612id_/https://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:23:46 error https://web.archive.org/web/20201205220350id_/http://montanadigitalacademy.org/resources/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:26:30 error https://web.archive.org/web/20201206085535id_/http://montanadigitalacademy.org/resources/employment-opportunities/edr/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:29:13 error https://web.archive.org/web/20201206225144id_/https://montanadigitalacademy.org/contact-mtda-staff/name/sarah-job/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:32:52 error https://web.archive.org/web/20201207110326id_/https://montanadigitalacademy.org/resources/employment-opportunities/mtda/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:35:44 error https://web.archive.org/web/20201208013951id_/https://montanadigitalacademy.org/resources/employment-opportunities/edr/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:38:41 error https://web.archive.org/web/20201223221714id_/http://montanadigitalacademy.org/contact-mtda-staff/name/sarah-job/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:41:39 error https://web.archive.org/web/20201224020958id_/https://montanadigitalacademy.org/resources/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:44:29 error https://web.archive.org/web/20201224161922id_/http://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:47:43 error https://web.archive.org/web/20201225032234id_/https://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:50:31 error https://web.archive.org/web/20210121085510id_/https://montanadigitalacademy.org/2014/08/29/opening-emails-out-on-monday/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:54:13 error https://web.archive.org/web/20210227095706id_/http://montanadigitalacademy.org/course-catalog/ap-literature-and-composition-a-b/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 14:58:31 error https://web.archive.org/web/20210324070901id_/http://montanadigitalacademy.org/course-catalog/ap-literature-and-composition-a-b/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:02:14 error https://web.archive.org/web/20210325033154id_/http://montanadigitalacademy.org/course-catalog/ap-language-composition-a-b/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:05:02 error https://web.archive.org/web/20210325105715id_/https://montanadigitalacademy.org/contact-mtda-staff/name/sarah-job/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:08:57 error https://web.archive.org/web/20210326011859id_/https://montanadigitalacademy.org/ap-language-and-composition-big-500x500/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:15:36 error https://web.archive.org/web/20210326122545id_/https://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-22 15:18:23 error https://web.archive.org/web/20210326174439id_/https://montanadigitalacademy.org/ap-literature-and-composition-big-500x500/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:20:46 progress 300 this run; 51417 of 69326
+2026-12-22 15:21:02 error https://web.archive.org/web/20210413013349id_/https://montanadigitalacademy.org/2014/08/29/opening-emails-out-on-monday/ 503 HTTP Error 503: Service Unavailable
+2026-12-22 15:24:23 error https://web.archive.org/web/20210423153530id_/http://montanadigitalacademy.org/contact-mtda-staff/name/sarah-job/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:31:16 error https://web.archive.org/web/20210625223654id_/http://montanadigitalacademy.org/course-catalog/ap-language-composition-a-b/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:34:39 error https://web.archive.org/web/20210626103207id_/https://montanadigitalacademy.org/resources/employment-opportunities/mtda/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:37:27 error https://web.archive.org/web/20210626104518id_/https://montanadigitalacademy.org/course-catalog/ap-literature-and-composition-a-b/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:42:12 error https://web.archive.org/web/20210627130342id_/http://montanadigitalacademy.org/2014/08/29/opening-emails-out-on-monday/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:48:23 error https://web.archive.org/web/20210920205603id_/http://montanadigitalacademy.org/resources/employment-opportunities/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:53:25 error https://web.archive.org/web/20210925130119id_/https://montanadigitalacademy.org/course-catalog/ap-literature-and-composition-a-b/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 15:56:13 error https://web.archive.org/web/20210926100908id_/http://montanadigitalacademy.org/resources/employment-opportunities/edr/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 16:00:34 error https://web.archive.org/web/20210927212203id_/http://montanadigitalacademy.org/ap-literature-and-composition-big-500x500/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 16:03:20 error https://web.archive.org/web/20210928135414id_/http://montanadigitalacademy.org/2014/08/29/opening-emails-out-on-monday/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 16:06:08 error https://web.archive.org/web/20210928191013id_/https://montanadigitalacademy.org/ap-language-and-composition-big-500x500/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 16:08:56 error https://web.archive.org/web/20210929042616id_/http://montanadigitalacademy.org/resources/employment-opportunities/edr/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 16:12:04 progress 400 this run; 51517 of 69326
+2026-12-22 16:16:01 error https://web.archive.org/web/20211021115813id_/http://montanadigitalacademy.org/course-catalog/ap-literature-and-composition-a-b/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 16:18:47 error https://web.archive.org/web/20211024071049id_/http://montanadigitalacademy.org/2014/08/29/opening-emails-out-on-monday/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 16:25:31 error https://web.archive.org/web/20211217140134id_/http://montanadigitalacademy.org/course-catalog/ap-language-composition-a-b/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 16:32:22 error https://web.archive.org/web/20211225083752id_/http://montanadigitalacademy.org/resources/employment-opportunities/mtda/ 503 HTTP Error 503: Service Unavailable
+2026-12-22 16:34:46 error https://web.archive.org/web/20211225083752id_/http://montanadigitalacademy.org/resources/employment-opportunities/mtda/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 16:39:33 error https://web.archive.org/web/20211225194601id_/https://montanadigitalacademy.org/category/course-catalog/career-and-technical/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 16:46:57 error https://web.archive.org/web/20211227085138id_/https://montanadigitalacademy.org/2017/04/04/432017-summer-cr-opening-delayed/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-22 16:56:03 error https://web.archive.org/web/20220324032957id_/https://montanadigitalacademy.org/resources/employment-opportunities/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-22 16:58:50 error https://web.archive.org/web/20220324080445id_/http://montanadigitalacademy.org/course-catalog/ap-language-composition-a-b/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 17:04:12 error https://web.archive.org/web/20220326191801id_/https://montanadigitalacademy.org/course-catalog/ap-literature-and-composition-a-b/embed/ 503 HTTP Error 503: Service Unavailable
+2026-12-22 17:07:47 progress 500 this run; 51617 of 69326
+2026-12-22 17:10:18 error https://web.archive.org/web/20220518033914id_/http://montanadigitalacademy.org/course-catalog/ap-literature-and-composition-a-b/ 503 HTTP Error 503: Service Unavailable
+2026-12-22 17:12:23 error https://web.archive.org/web/20220518033914id_/http://montanadigitalacademy.org/course-catalog/ap-literature-and-composition-a-b/ 503 HTTP Error 503: Service Unavailable
+2026-12-22 17:21:45 error https://web.archive.org/web/20220624195545id_/http://montanadigitalacademy.org/contact-mtda-staff/name/sarah-job/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-22 17:24:54 error https://web.archive.org/web/20220626021647id_/https://montanadigitalacademy.org/resources/employment-opportunities/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 17:31:32 error https://web.archive.org/web/20220626152038id_/http://montanadigitalacademy.org/resources/employment-opportunities/montana-digital-academy-1/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-22 17:34:54 error https://web.archive.org/web/20220627052225id_/https://montanadigitalacademy.org/course-catalog/ap-language-composition-a-b/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-22 17:37:44 error https://web.archive.org/web/20220627103417id_/https://montanadigitalacademy.org/resources/employment-opportunities/montana-digital-academy-1/ 503 HTTP Error 503: Service Unavailable
+2026-12-22 17:46:39 error https://web.archive.org/web/20220630093149id_/https://montanadigitalacademy.org/resources/employment-opportunities/edready-sublogo-v1/embed/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-22 17:50:38 == stopping: chunk time limit (rerun to resume)
