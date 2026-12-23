@@ -8990,3 +8990,74 @@
 2026-12-23 15:14:40 error https://web.archive.org/web/20120103232826id_/http://mt.org:80/JobListings.php None <urlopen error [Errno 111] Connection refused>
 2026-12-23 15:17:43 error https://web.archive.org/web/20140602071515id_/http://mt.org:80/JobListings.php None <urlopen error [Errno 111] Connection refused>
 2026-12-23 15:19:43 == stopping: chunk time limit (rerun to resume)
+2026-12-23 15:20:18 == pacing arm B: 15 s between requests, 120 s wait after a failed try
+2026-12-23 15:20:18 == run start: queue 69326, done 52500, to do 16777
+2026-12-23 15:22:39 error https://web.archive.org/web/20150320171721id_/http://mt.org/JobListings.php None <urlopen error timed out>
+2026-12-23 15:27:10 error https://web.archive.org/web/20160222032237id_/http://mt.org/JobListings.php None <urlopen error timed out>
+2026-12-23 15:31:50 error https://web.archive.org/web/20201204110619id_/https://www.mt.org/Jobs.php None <urlopen error timed out>
+2026-12-23 15:36:29 error https://web.archive.org/web/20210225041445id_/https://www.mtclassifieds.mt.org/BrowseAds.php?node4=Y&cat=Employment None <urlopen error timed out>
+2026-12-23 15:44:50 error https://web.archive.org/web/20250215060650id_/https://www.mtclassifieds.mt.org/BrowseAds.php?node4=Y&subnode4A=Y&cat=Employment%20%3E%3E%20Job%20Openi None <urlopen error timed out>
+2026-12-23 15:50:12 error https://web.archive.org/web/19970501160042id_/http://www.fvcc.cc.mt.us:80/depts/human.resources/openings/Mathematics.Instructor.txt None <urlopen error timed out>
+2026-12-23 15:54:54 error https://web.archive.org/web/19980611145453id_/http://www.dawson.cc.mt.us:80/studserv/Career.htm None <urlopen error timed out>
+2026-12-23 15:59:35 error https://web.archive.org/web/19980613012331id_/http://www.fvcc.cc.mt.us:80/depts/human.resources/openings/ None <urlopen error timed out>
+2026-12-23 16:04:16 error https://web.archive.org/web/19980613012349id_/http://www.fvcc.cc.mt.us:80/depts/career.center/toc.htm None <urlopen error timed out>
+2026-12-23 16:08:58 error https://web.archive.org/web/19980613013153id_/http://www.fvcc.cc.mt.us:80/depts/career.center/officeinfo.htm None <urlopen error timed out>
+2026-12-23 16:13:39 error https://web.archive.org/web/19980613013206id_/http://www.fvcc.cc.mt.us:80/depts/career.center/planning.htm None <urlopen error timed out>
+2026-12-23 16:18:20 error https://web.archive.org/web/19980613013218id_/http://www.fvcc.cc.mt.us:80/depts/career.center/resource.htm None <urlopen error timed out>
+2026-12-23 16:22:59 error https://web.archive.org/web/19980613013230id_/http://www.fvcc.cc.mt.us:80/depts/career.center/inventory.htm None <urlopen error timed out>
+2026-12-23 16:27:37 error https://web.archive.org/web/19980613013243id_/http://www.fvcc.cc.mt.us:80/depts/career.center/results.htm None <urlopen error timed out>
+2026-12-23 16:32:13 error https://web.archive.org/web/19980613013255id_/http://www.fvcc.cc.mt.us:80/depts/career.center/resumeinfo.htm None <urlopen error timed out>
+2026-12-23 16:36:49 error https://web.archive.org/web/19980613013307id_/http://www.fvcc.cc.mt.us:80/depts/career.center/empservices.htm None <urlopen error timed out>
+2026-12-23 16:41:24 error https://web.archive.org/web/19980613013320id_/http://www.fvcc.cc.mt.us:80/depts/career.center/fair.htm None <urlopen error timed out>
+2026-12-23 16:46:05 error https://web.archive.org/web/19980613013333id_/http://www.fvcc.cc.mt.us:80/depts/career.center/resumeworksheet.htm None <urlopen error timed out>
+2026-12-23 16:50:36 error https://web.archive.org/web/19980623225812id_/http://www.dkmc.cc.mt.us:80/catalog/personnel.htm None <urlopen error timed out>
+2026-12-23 16:54:52 error https://web.archive.org/web/19990218162324id_/http://www.fvcc.cc.mt.us:80/depts/human.resources/openings/ None <urlopen error timed out>
+2026-12-23 16:59:23 error https://web.archive.org/web/19991004191305id_/http://ci.billings.mt.us:80/government/hr/ None <urlopen error timed out>
+2026-12-23 17:04:12 error https://web.archive.org/web/19991115060952id_/http://ci.billings.mt.us:80/government/hr/jobs.html None <urlopen error timed out>
+2026-12-23 17:08:56 error https://web.archive.org/web/20000123110951id_/http://ci.billings.mt.us:80/government/hr/header.html None <urlopen error timed out>
+2026-12-23 17:13:27 error https://web.archive.org/web/20000308213854id_/http://www.dawson.cc.mt.us:80/employment.htm None <urlopen error timed out>
+2026-12-23 17:17:59 error https://web.archive.org/web/20000309232154id_/http://www.fvcc.cc.mt.us:80/depts/human.resources/openings/release.form.html None <urlopen error timed out>
+2026-12-23 17:22:31 error https://web.archive.org/web/20000603125008id_/http://www.dkmc.cc.mt.us:80/personnel.htm None <urlopen error timed out>
+2026-12-23 17:28:02 error https://web.archive.org/web/20000817115833id_/http://www.dawson.cc.mt.us:80/employment.htm None <urlopen error timed out>
+2026-12-23 17:33:37 error https://web.archive.org/web/20001011184739id_/http://ci.billings.mt.us:80/government/hr/glance.php3 None <urlopen error timed out>
+2026-12-23 17:39:35 error https://web.archive.org/web/20001017235219id_/http://www.fvcc.cc.mt.us:80/newfvcc/jobspage/jobs.html None <urlopen error timed out>
+2026-12-23 17:44:19 error https://web.archive.org/web/20001109044800id_/http://www.fvcc.cc.mt.us:80/depts/human.resources/openings/ None <urlopen error timed out>
+2026-12-23 17:48:55 error https://web.archive.org/web/20001109051300id_/http://www.fvcc.cc.mt.us:80/newfvcc/jobspage/jobs.html None <urlopen error timed out>
+2026-12-23 17:53:18 error https://web.archive.org/web/20001119014700id_/http://www.dawson.cc.mt.us:80/faculty/Ciscoposition.htm None <urlopen error timed out>
+2026-12-23 17:58:00 error https://web.archive.org/web/20001208162900id_/http://ci.billings.mt.us:80/fire/Employment.htm None <urlopen error timed out>
+2026-12-23 18:02:42 error https://web.archive.org/web/20010124081500id_/http://ci.billings.mt.us:80/government/hr/emp_app.htm None <urlopen error timed out>
+2026-12-23 18:08:28 error https://web.archive.org/web/20010210214752id_/http://ci.billings.mt.us:80/government/hr/emp_app.htm None <urlopen error timed out>
+2026-12-23 18:11:53 progress 100 this run; 52600 of 69326
+2026-12-23 18:14:14 error https://web.archive.org/web/20010224005901id_/http://www.fvcc.cc.mt.us:80/newfvcc/depts/career.center/ None <urlopen error timed out>
+2026-12-23 18:19:05 error https://web.archive.org/web/20010306072532id_/http://www.fvcc.cc.mt.us:80/depts/career.center/grad2.htm None <urlopen error timed out>
+2026-12-23 18:23:30 error https://web.archive.org/web/20010306072854id_/http://www.fvcc.cc.mt.us:80/depts/career.center/internship.htm None <urlopen error timed out>
+2026-12-23 18:28:03 error https://web.archive.org/web/20010306072916id_/http://www.fvcc.cc.mt.us:80/depts/career.center/interview.htm None <urlopen error timed out>
+2026-12-23 18:32:28 error https://web.archive.org/web/20010306072930id_/http://www.fvcc.cc.mt.us:80/depts/career.center/inventory.htm None <urlopen error timed out>
+2026-12-23 18:36:46 error https://web.archive.org/web/20010306073009id_/http://www.fvcc.cc.mt.us:80/depts/career.center/counsel.htm None <urlopen error timed out>
+2026-12-23 18:41:25 error https://web.archive.org/web/20010306101521id_/http://www.fvcc.cc.mt.us:80/depts/career.center/mission.htm None <urlopen error timed out>
+2026-12-23 18:45:56 error https://web.archive.org/web/20010306101928id_/http://www.fvcc.cc.mt.us:80/depts/career.center/pop.htm None <urlopen error timed out>
+2026-12-23 18:50:33 error https://web.archive.org/web/20010411040549id_/http://www.co.cascade.mt.us:80/Department/hr/index.htm None <urlopen error timed out>
+2026-12-23 18:55:09 error https://web.archive.org/web/20010420033200id_/http://ci.billings.mt.us:80/government/hr/header.html None <urlopen error timed out>
+2026-12-23 18:59:50 error https://web.archive.org/web/20010421072046id_/http://ci.billings.mt.us:80/government/hr/emp_app.htm None <urlopen error timed out>
+2026-12-23 19:05:01 error https://web.archive.org/web/20010505002821id_/http://www.fvcc.cc.mt.us:80/depts/human.resources/openings/?N=D None <urlopen error timed out>
+2026-12-23 19:09:39 error https://web.archive.org/web/20010506060649id_/http://www.fvcc.cc.mt.us:80/jobs/ None <urlopen error timed out>
+2026-12-23 19:14:21 error https://web.archive.org/web/20010507115707id_/http://www.fvcc.cc.mt.us:80/depts/career.center/grad2.htm None <urlopen error timed out>
+2026-12-23 19:19:04 error https://web.archive.org/web/20010508150946id_/http://www.fvcc.cc.mt.us:80/depts/human.resources/openings/?S=D None <urlopen error timed out>
+2026-12-23 19:23:48 error https://web.archive.org/web/20010509231626id_/http://www.fvcc.cc.mt.us:80/jobs/?D=A None <urlopen error timed out>
+2026-12-23 19:28:31 error https://web.archive.org/web/20010509232234id_/http://www.fvcc.cc.mt.us:80/jobs/?N=D None <urlopen error timed out>
+2026-12-23 19:33:05 error https://web.archive.org/web/20010509232959id_/http://www.fvcc.cc.mt.us:80/jobs/index.spml None <urlopen error timed out>
+2026-12-23 19:37:40 error https://web.archive.org/web/20010510040015id_/http://www.fvcc.cc.mt.us:80/depts/career.center/resumeworksheet.htm None <urlopen error timed out>
+2026-12-23 19:42:15 error https://web.archive.org/web/20010522192759id_/http://www.fvcc.cc.mt.us:80/jobs/openings/?M=A None <urlopen error timed out>
+2026-12-23 19:46:47 error https://web.archive.org/web/20010522193512id_/http://www.fvcc.cc.mt.us:80/jobs/openings/?S=A None <urlopen error timed out>
+2026-12-23 19:51:19 error https://web.archive.org/web/20010612201631id_/http://www.dkmc.cc.mt.us:80/stw/career/haven/Default.htm None <urlopen error timed out>
+2026-12-23 19:55:58 error https://web.archive.org/web/20010622174035id_/http://ci.billings.mt.us:80/government/hr/glance.php3 None <urlopen error timed out>
+2026-12-23 20:02:11 error https://web.archive.org/web/20010718053305id_/http://www.fvcc.cc.mt.us:80/depts/career.center/counsel.htm None <urlopen error timed out>
+2026-12-23 20:06:50 error https://web.archive.org/web/20010718054729id_/http://www.fvcc.cc.mt.us:80/depts/career.center/inventory.htm None <urlopen error timed out>
+2026-12-23 20:11:51 error https://web.archive.org/web/20010718055901id_/http://www.fvcc.cc.mt.us:80/depts/career.center/officeinfo.htm None <urlopen error timed out>
+2026-12-23 20:16:33 error https://web.archive.org/web/20010726102411id_/http://www.fvcc.cc.mt.us:80/depts/human.resources/openings/?M=A None <urlopen error timed out>
+2026-12-23 20:21:15 error https://web.archive.org/web/20010726103026id_/http://www.fvcc.cc.mt.us:80/depts/human.resources/openings/?S=A None <urlopen error timed out>
+2026-12-23 20:25:46 error https://web.archive.org/web/20010801165137id_/http://www.fvcc.cc.mt.us:80/depts/human.resources/openings/ None <urlopen error timed out>
+2026-12-23 20:30:18 error https://web.archive.org/web/20010803083442id_/http://www.dkmc.cc.mt.us:80/stw/career/kcyn/Default.htm None <urlopen error timed out>
+2026-12-23 20:35:06 error https://web.archive.org/web/20010823193501id_/http://www.co.cascade.mt.us:80/Department/hr/jobs.htm None <urlopen error timed out>
+2026-12-23 20:39:39 error https://web.archive.org/web/20011021223144id_/http://www.dkmc.cc.mt.us:80/tbic/job.htm None <urlopen error timed out>
+2026-12-23 20:41:39 == stopping: chunk time limit (rerun to resume)
