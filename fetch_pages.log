@@ -9161,3 +9161,69 @@
 2026-12-24 07:13:55 error https://web.archive.org/web/20060514132251id_/http://ci.belgrade.mt.us:80/employment/hippa.pdf None <urlopen error [Errno 111] Connection refused>
 2026-12-24 07:19:55 error https://web.archive.org/web/20060514214034id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
 2026-12-24 07:24:55 == stopping: chunk time limit (rerun to resume)
+2026-12-24 07:25:28 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-24 07:25:28 == run start: queue 69326, done 52868, to do 16409
+2026-12-24 07:30:01 error https://web.archive.org/web/20060711033504id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-24 07:35:35 error https://web.archive.org/web/20060823014615id_/http://www.co.cascade.mt.us:80/?p=departament&ido=90&px=employment None <urlopen error timed out>
+2026-12-24 07:39:58 error https://web.archive.org/web/20060902152945id_/http://www.dawson.cc.mt.us:80/faculty_staff/Employment.asp None <urlopen error timed out>
+2026-12-24 07:45:23 error https://web.archive.org/web/20061003200838id_/http://www.co.cascade.mt.us/?p=departament&ido=90&px=employment None <urlopen error timed out>
+2026-12-24 07:51:27 error https://web.archive.org/web/20061023214025id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error timed out>
+2026-12-24 07:53:32 error https://web.archive.org/web/20061023214025id_/http://ci.billings.mt.us:80/Work/jobgrid.php 503 HTTP Error 503: Service Unavailable
+2026-12-24 08:00:13 error https://web.archive.org/web/20061207093257id_/http://www.dawson.cc.mt.us:80/building_expansion/openingevents.asp None <urlopen error timed out>
+2026-12-24 08:05:21 error https://web.archive.org/web/20070113224655id_/http://ci.billings.mt.us:80/Online/forms/HR/emp_app.htm None <urlopen error timed out>
+2026-12-24 08:09:43 error https://web.archive.org/web/20070120052217id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error timed out>
+2026-12-24 08:14:04 error https://web.archive.org/web/20070203235938id_/http://www.dawson.cc.mt.us:80/academics/Catalog/DCCPersonnel.asp None <urlopen error timed out>
+2026-12-24 08:18:27 error https://web.archive.org/web/20070204070040id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error timed out>
+2026-12-24 08:23:20 error https://web.archive.org/web/20070404184740id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error timed out>
+2026-12-24 08:30:03 error https://web.archive.org/web/20070607213010id_/http://ci.billings.mt.us:80/Work/jobGrid.php None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-24 08:34:26 error https://web.archive.org/web/20070609124518id_/http://ci.billings.mt.us/Work/jobgrid.php None <urlopen error timed out>
+2026-12-24 08:38:47 error https://web.archive.org/web/20070623193331id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error timed out>
+2026-12-24 08:41:03 error https://web.archive.org/web/20070630112740id_/http://www.co.cascade.mt.us/?p=departament&ido=90&px=employment 503 HTTP Error 503: Service Unavailable
+2026-12-24 08:47:00 error https://web.archive.org/web/20070829090915id_/http://ci.billings.mt.us:80/firedp/index/..%5Cemployment%5Ccpat.htm None <urlopen error timed out>
+2026-12-24 08:52:05 error https://web.archive.org/web/20071001123327id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error timed out>
+2026-12-24 08:59:23 error https://web.archive.org/web/20071026161034id_/http://www.dawson.cc.mt.us:80/recruiter.asp None <urlopen error timed out>
+2026-12-24 09:02:26 progress 100 this run; 52968 of 69326
+2026-12-24 09:05:38 error https://web.archive.org/web/20080125162056id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error timed out>
+2026-12-24 09:10:23 error https://web.archive.org/web/20080313122607id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error timed out>
+2026-12-24 09:17:34 error https://web.archive.org/web/20080531131420id_/http://ci.billings.mt.us:80/jobs.asp?jobID=34 None <urlopen error timed out>
+2026-12-24 09:22:21 error https://web.archive.org/web/20080531131444id_/http://ci.billings.mt.us:80/jobs.asp?jobID=38 None <urlopen error timed out>
+2026-12-24 09:29:09 error https://web.archive.org/web/20080905224317id_/http://ci.billings.mt.us:80/jobs.asp? None <urlopen error timed out>
+2026-12-24 09:34:02 error https://web.archive.org/web/20081011203524id_/http://ci.billings.mt.us:80/jobs.asp?jobID=45 None <urlopen error timed out>
+2026-12-24 09:39:12 error https://web.archive.org/web/20081206050149id_/http://www.co.cascade.mt.us:80/?p=departament&ido=90&px=employment None <urlopen error timed out>
+2026-12-24 09:44:17 error https://web.archive.org/web/20081229064731id_/http://ci.billings.mt.us:80/jobs.asp?jobID=45 None <urlopen error timed out>
+2026-12-24 09:46:45 error https://web.archive.org/web/20081229064740id_/http://ci.billings.mt.us:80/jobs.asp?jobID=85 503 HTTP Error 503: Service Unavailable
+2026-12-24 09:52:32 error https://web.archive.org/web/20090203234144id_/http://ci.billings.mt.us:80/jobs.aspx?jobID=100 None <urlopen error timed out>
+2026-12-24 09:57:17 error https://web.archive.org/web/20090204004830id_/http://ci.billings.mt.us:80/%2Fjobs.aspx None <urlopen error timed out>
+2026-12-24 10:02:12 error https://web.archive.org/web/20090305090450id_/http://ci.billings.mt.us:80/jobs.asp?jobID=10 None <urlopen error timed out>
+2026-12-24 10:06:33 error https://web.archive.org/web/20090305090500id_/http://ci.billings.mt.us:80/jobs.asp?jobID=104 None <urlopen error timed out>
+2026-12-24 10:10:57 error https://web.archive.org/web/20090305090516id_/http://ci.billings.mt.us:80/jobs.asp?jobID=107 None <urlopen error timed out>
+2026-12-24 10:18:02 progress 200 this run; 53068 of 69326
+2026-12-24 10:21:39 error https://web.archive.org/web/20090305090904id_/http://ci.billings.mt.us:80/jobs.asp?jobID=85 None <urlopen error timed out>
+2026-12-24 10:30:21 error https://web.archive.org/web/20090522114314id_/http://ci.billings.mt.us:80/jobs.aspx?jobID=36 None <urlopen error timed out>
+2026-12-24 10:37:59 error https://web.archive.org/web/20100128182957id_/http://ci.billings.mt.us:80/jobs.aspx None <urlopen error timed out>
+2026-12-24 10:42:20 error https://web.archive.org/web/20100301071244id_/http://ci.billings.mt.us:80/jobs.aspx None <urlopen error timed out>
+2026-12-24 10:45:00 error https://web.archive.org/web/20100304162845id_/http://ci.billings.mt.us:80/Jobs.aspx? 503 HTTP Error 503: Service Unavailable
+2026-12-24 10:54:47 error https://web.archive.org/web/20110514161320id_/http://www.ci.belgrade.mt.us/employment/ None <urlopen error timed out>
+2026-12-24 10:57:03 error https://web.archive.org/web/20110608192528id_/http://www.co.cascade.mt.us/?p=departament&ido=90&px=employment 503 HTTP Error 503: Service Unavailable
+2026-12-24 11:01:35 error https://web.archive.org/web/20110611053145id_/http://ci.billings.mt.us:80/list.aspx?Mode=Subscribe#jobs None <urlopen error timed out>
+2026-12-24 11:07:43 error https://web.archive.org/web/20111030044256id_/http://www.co.cascade.mt.us:80/?p=departament&ido=90&px=employment None <urlopen error timed out>
+2026-12-24 11:13:11 progress 300 this run; 53168 of 69326
+2026-12-24 11:15:41 error https://web.archive.org/web/20120404170155id_/http://ci.billings.mt.us:80/jobs.aspx? None <urlopen error timed out>
+2026-12-24 11:22:21 error https://web.archive.org/web/20120708020002id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-24 11:28:58 error https://web.archive.org/web/20120901070949id_/http://ci.billings.mt.us:80/jobs.aspx?isEmployer=False&jobID=18 None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-24 11:34:35 error https://web.archive.org/web/20120903005430id_/http://ci.billings.mt.us:80/jobs.aspx?isEmployer=False&jobID=22 None <urlopen error timed out>
+2026-12-24 11:36:53 error https://web.archive.org/web/20120903005451id_/http://ci.billings.mt.us:80/jobs.aspx?isEmployer=False&jobID=25 503 HTTP Error 503: Service Unavailable
+2026-12-24 11:41:58 error https://web.archive.org/web/20121003231653id_/http://ci.billings.mt.us/DocumentCenter/Index/,d.style.position= None <urlopen error timed out>
+2026-12-24 11:47:23 error https://web.archive.org/web/20121212072618id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error timed out>
+2026-12-24 11:54:24 error https://web.archive.org/web/20130529200223id_/http://ci.billings.mt.us:80/Jobs.aspx? None <urlopen error timed out>
+2026-12-24 12:02:07 error https://web.archive.org/web/20130704105146id_/http://ci.billings.mt.us:80/Jobs.aspx?UniqueId=90&From=All&CommunityJobs=False&JobID=TEMPORARY-ONCALL-TR None <urlopen error timed out>
+2026-12-24 12:07:34 error https://web.archive.org/web/20130705031944id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=Planning-94 None <urlopen error timed out>
+2026-12-24 12:12:09 error https://web.archive.org/web/20130707070613id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=Public-Works-Solid-Waste-111 None <urlopen error timed out>
+2026-12-24 12:17:14 error https://web.archive.org/web/20130714025719id_/http://www.ci.belgrade.mt.us:80/employment/ None <urlopen error timed out>
+2026-12-24 12:21:36 error https://web.archive.org/web/20130802211131id_/http://ci.billings.mt.us:80/Jobs.aspx? None <urlopen error timed out>
+2026-12-24 12:26:21 error https://web.archive.org/web/20130920214200id_/http://www.ci.belgrade.mt.us:80/employment/ None <urlopen error timed out>
+2026-12-24 12:30:46 error https://web.archive.org/web/20131005193548id_/http://www.ci.billings.mt.us:80/Jobs.aspx? None <urlopen error timed out>
+2026-12-24 12:35:53 error https://web.archive.org/web/20131104104503id_/http://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Parking-88 None <urlopen error timed out>
+2026-12-24 12:40:15 error https://web.archive.org/web/20131104131439id_/http://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Community-Development-93 None <urlopen error timed out>
+2026-12-24 12:44:36 error https://web.archive.org/web/20131104141849id_/http://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Human-Resources-86 None <urlopen error timed out>
+2026-12-24 12:46:36 == stopping: chunk time limit (rerun to resume)
