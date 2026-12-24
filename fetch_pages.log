@@ -9061,3 +9061,47 @@
 2026-12-23 20:35:06 error https://web.archive.org/web/20010823193501id_/http://www.co.cascade.mt.us:80/Department/hr/jobs.htm None <urlopen error timed out>
 2026-12-23 20:39:39 error https://web.archive.org/web/20011021223144id_/http://www.dkmc.cc.mt.us:80/tbic/job.htm None <urlopen error timed out>
 2026-12-23 20:41:39 == stopping: chunk time limit (rerun to resume)
+2026-12-23 20:42:12 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-23 20:42:13 == run start: queue 69326, done 52676, to do 16601
+2026-12-23 20:44:45 error https://web.archive.org/web/20011205080331id_/http://ci.billings.mt.us:80/government/hr/default.htm None <urlopen error timed out>
+2026-12-23 20:52:17 error https://web.archive.org/web/20011208000316id_/http://www.fvcc.cc.mt.us:80/openings/ None <urlopen error timed out>
+2026-12-23 21:00:11 error https://web.archive.org/web/20011221222954id_/http://ci.billings.mt.us:80/government/hr/emp_app.htm None <urlopen error timed out>
+2026-12-23 21:07:43 error https://web.archive.org/web/20011222053638id_/http://ci.billings.mt.us:80/government/hr/contracts.htm None <urlopen error timed out>
+2026-12-23 21:14:59 error https://web.archive.org/web/20020205024906id_/http://ci.belgrade.mt.us:80/employment.htm None <urlopen error timed out>
+2026-12-23 21:23:48 error https://web.archive.org/web/20020415143041id_/http://ci.billings.mt.us:80/government/hr/contracts.htm None <urlopen error timed out>
+2026-12-23 21:31:04 error https://web.archive.org/web/20020416011221id_/http://ci.billings.mt.us:80/government/works/HomeComposting/home_composting.htm None <urlopen error timed out>
+2026-12-23 21:38:20 error https://web.archive.org/web/20020420114752id_/http://ci.billings.mt.us:80/fire/index/..%5cemployment%5ccpat.htm None <urlopen error timed out>
+2026-12-23 21:46:42 error https://web.archive.org/web/20020610194042id_/http://www.co.cascade.mt.us:80/Department/hr/index.htm None <urlopen error timed out>
+2026-12-23 21:54:01 error https://web.archive.org/web/20020612173613id_/http://www.fvcc.cc.mt.us:80/openings/index.shtml None <urlopen error timed out>
+2026-12-23 22:02:20 error https://web.archive.org/web/20020616175449id_/http://www.ci.billings.mt.us:80/admin_mgt/PersonnelCost_files/oledata.mso None <urlopen error timed out>
+2026-12-23 22:10:47 error https://web.archive.org/web/20020806053238id_/http://www.co.cascade.mt.us:80/Department/hr/index.htm None <urlopen error timed out>
+2026-12-23 22:18:24 error https://web.archive.org/web/20020825045931id_/http://www.co.cascade.mt.us:80/HR/opps.htm None <urlopen error timed out>
+2026-12-23 22:26:01 error https://web.archive.org/web/20020921015028id_/http://www.co.cascade.mt.us:80/HR/HR.htm None <urlopen error timed out>
+2026-12-23 22:33:32 error https://web.archive.org/web/20021013135802id_/http://www.co.cascade.mt.us:80/HR/opps.htm None <urlopen error timed out>
+2026-12-23 22:41:03 error https://web.archive.org/web/20021019161032id_/http://ci.billings.mt.us:80/government/hr/emp_app.htm None <urlopen error timed out>
+2026-12-23 22:49:54 error https://web.archive.org/web/20030223185212id_/http://www.dawson.cc.mt.us:80/library/personnel.html None <urlopen error timed out>
+2026-12-23 22:57:09 error https://web.archive.org/web/20030404020837id_/http://ci.billings.mt.us:80/government/hr/summer_jobs.htm None <urlopen error timed out>
+2026-12-23 23:05:12 error https://web.archive.org/web/20030606110203id_/http://ci.billings.mt.us:80/government/hr/fire.pdf None <urlopen error timed out>
+2026-12-23 23:13:03 error https://web.archive.org/web/20030623141602id_/http://ci.belgrade.mt.us:80/employment.htm None <urlopen error timed out>
+2026-12-23 23:18:29 error https://web.archive.org/web/20030703075709id_/http://www.co.cascade.mt.us:80/HR/opps.htm 503 HTTP Error 503: Service Unavailable
+2026-12-23 23:25:54 error https://web.archive.org/web/20030806015547id_/http://www.co.cascade.mt.us:80/HR/HR.htm None <urlopen error timed out>
+2026-12-23 23:33:37 error https://web.archive.org/web/20030807014546id_/http://ci.billings.mt.us:80/government/hr/emp_app.htm None <urlopen error timed out>
+2026-12-23 23:41:50 error https://web.archive.org/web/20030826054709id_/http://www.co.cascade.mt.us:80/HR/postings/taxclerk.pdf None <urlopen error timed out>
+2026-12-23 23:50:46 error https://web.archive.org/web/20031005231210id_/http://ci.belgrade.mt.us:80/employment.htm None <urlopen error timed out>
+2026-12-23 23:58:34 error https://web.archive.org/web/20031024081501id_/http://www.dawson.cc.mt.us:80/library/personnel.html None <urlopen error timed out>
+2026-12-24 00:08:36 error https://web.archive.org/web/20031129152240id_/http://ci.belgrade.mt.us:80/employment.htm None <urlopen error timed out>
+2026-12-24 00:18:35 error https://web.archive.org/web/20040215183952id_/http://ci.billings.mt.us:80/Online/forms/HR/emp_app.htm None <urlopen error timed out>
+2026-12-24 00:26:19 error https://web.archive.org/web/20040222225131id_/http://ci.billings.mt.us:80/PublicWorks/composting.php None <urlopen error timed out>
+2026-12-24 00:34:02 progress 100 this run; 52776 of 69326
+2026-12-24 00:36:02 error https://web.archive.org/web/20040603070412id_/http://www.ci.belgrade.mt.us:80/employment.htm None <urlopen error timed out>
+2026-12-24 00:43:42 error https://web.archive.org/web/20040611061701id_/http://co.cascade.mt.us:80/new/?p=employment None <urlopen error timed out>
+2026-12-24 00:51:25 error https://web.archive.org/web/20040613053934id_/http://www.co.cascade.mt.us:80/HR/ombudsman.pdf None <urlopen error timed out>
+2026-12-24 00:59:22 error https://web.archive.org/web/20040616123539id_/http://www.ci.billings.mt.us:80/work/jobGrid.php None <urlopen error timed out>
+2026-12-24 01:08:28 error https://web.archive.org/web/20040804192742id_/http://www.ci.belgrade.mt.us:80/employment.htm None <urlopen error timed out>
+2026-12-24 01:16:26 error https://web.archive.org/web/20040807224302id_/http://ci.billings.mt.us:80/firedp/job/job.htm None <urlopen error timed out>
+2026-12-24 01:23:47 error https://web.archive.org/web/20040812203127id_/http://www.co.cascade.mt.us:80/?p=employment None <urlopen error timed out>
+2026-12-24 01:31:27 error https://web.archive.org/web/20040816091917id_/http://dawson.cc.mt.us:80/faculty_staff/Employment.asp None <urlopen error timed out>
+2026-12-24 01:40:52 error https://web.archive.org/web/20041029111153id_/http://ci.billings.mt.us:80/Work/jobGrid.php None <urlopen error timed out>
+2026-12-24 01:48:13 error https://web.archive.org/web/20041030062850id_/http://ci.billings.mt.us:80/Online/forms/HR/emp_app.htm None <urlopen error timed out>
+2026-12-24 01:57:23 error https://web.archive.org/web/20050206201111id_/http://ci.belgrade.mt.us:80/employment.htm None <urlopen error timed out>
+2026-12-24 02:02:23 == stopping: chunk time limit (rerun to resume)
