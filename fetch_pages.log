@@ -9105,3 +9105,59 @@
 2026-12-24 01:48:13 error https://web.archive.org/web/20041030062850id_/http://ci.billings.mt.us:80/Online/forms/HR/emp_app.htm None <urlopen error timed out>
 2026-12-24 01:57:23 error https://web.archive.org/web/20050206201111id_/http://ci.belgrade.mt.us:80/employment.htm None <urlopen error timed out>
 2026-12-24 02:02:23 == stopping: chunk time limit (rerun to resume)
+2026-12-24 02:02:57 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-24 02:02:57 == run start: queue 69326, done 52814, to do 16463
+2026-12-24 02:03:57 error https://web.archive.org/web/20050220175122id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-24 02:09:56 error https://web.archive.org/web/20050306211334id_/http://ci.billings.mt.us:80/firedp/job/job.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-24 02:15:58 error https://web.archive.org/web/20050307123343id_/http://www.co.cascade.mt.us:80/?p=departament&ido=90&px=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-24 02:21:58 error https://web.archive.org/web/20050324030023id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 02:27:58 error https://web.archive.org/web/20050405033928id_/http://co.cascade.mt.us:80/?p=departament&ido=90&px=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-24 02:33:58 error https://web.archive.org/web/20050408160200id_/http://ci.billings.mt.us:80/Work/jobGrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 02:39:57 error https://web.archive.org/web/20050514074227id_/http://www.co.cascade.mt.us:80/?p=departament&ido=84&px=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-24 02:45:58 error https://web.archive.org/web/20050614232557id_/http://www.ci.belgrade.mt.us:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-24 02:51:57 error https://web.archive.org/web/20050831204624id_/http://co.cascade.mt.us:80/?p=departament&ido=90&px=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-24 02:57:58 error https://web.archive.org/web/20050901095840id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 03:03:58 error https://web.archive.org/web/20050904190303id_/http://ci.billings.mt.us:80/Work/jobGrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 03:09:57 error https://web.archive.org/web/20051019040505id_/http://www.dawson.cc.mt.us/faculty_staff/Employment.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-24 03:15:55 error https://web.archive.org/web/20051025042600id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 03:22:05 error https://web.archive.org/web/20051029100751id_/http://www.dawson.cc.mt.us/faculty_staff/Employment.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-24 03:28:04 error https://web.archive.org/web/20051108041726id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 03:34:04 error https://web.archive.org/web/20051109171738id_/http://www.dawson.cc.mt.us/dccLibrary/librarypersonnel.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-24 03:40:05 error https://web.archive.org/web/20051109182917id_/http://www.dawson.cc.mt.us/academics/Catalog/DCCPersonnel.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-24 03:46:05 error https://web.archive.org/web/20051114233756id_/http://www.co.cascade.mt.us/?p=departament&ido=90&px=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-24 03:52:04 error https://web.archive.org/web/20051120115031id_/http://ci.billings.mt.us/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 03:58:04 error https://web.archive.org/web/20051130231930id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 04:04:03 error https://web.archive.org/web/20051219091625id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-24 04:10:04 error https://web.archive.org/web/20051224002242id_/http://www.dawson.cc.mt.us:80/faculty_staff/Employment.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-24 04:16:04 error https://web.archive.org/web/20051224034207id_/http://www.co.cascade.mt.us:80/?p=departament&ido=90&px=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-24 04:21:55 error https://web.archive.org/web/20051224041719id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 04:27:52 error https://web.archive.org/web/20051231135006id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 04:33:55 error https://web.archive.org/web/20060104200108id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 04:39:54 error https://web.archive.org/web/20060107013318id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 04:45:54 error https://web.archive.org/web/20060111234138id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 04:51:52 error https://web.archive.org/web/20060130154720id_/http://www.co.cascade.mt.us:80/?p=departament&ido=90&px=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-24 04:57:48 error https://web.archive.org/web/20060201232541id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 05:03:49 error https://web.archive.org/web/20060202235511id_/http://www.co.cascade.mt.us:80/?p=departament&ido=90&px=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-24 05:09:49 error https://web.archive.org/web/20060204221827id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 05:15:49 error https://web.archive.org/web/20060206165813id_/http://www.co.cascade.mt.us:80/?p=departament&ido=90&px=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-24 05:21:57 error https://web.archive.org/web/20060208234603id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-24 05:27:02 error https://web.archive.org/web/20060208234603id_/http://ci.belgrade.mt.us:80/employment/ 503 HTTP Error 503: Service Unavailable
+2026-12-24 05:38:02 error https://web.archive.org/web/20060209205804id_/http://www.dawson.cc.mt.us:80/faculty_staff/Employment.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-24 05:44:01 error https://web.archive.org/web/20060210042017id_/http://www.co.cascade.mt.us:80/?p=employment None <urlopen error [Errno 111] Connection refused>
+2026-12-24 05:50:01 error https://web.archive.org/web/20060210134903id_/http://www.co.cascade.mt.us:80/?p=departament&amp;ido=90&amp;px=currentjobs None <urlopen error [Errno 111] Connection refused>
+2026-12-24 05:55:58 error https://web.archive.org/web/20060210134937id_/http://www.co.cascade.mt.us:80/?p=departament&ido=90&px=currentjobs None <urlopen error [Errno 111] Connection refused>
+2026-12-24 06:01:59 error https://web.archive.org/web/20060215164938id_/http://www.co.cascade.mt.us:80/?p=departament&ido=90&px=currentjobs None <urlopen error [Errno 111] Connection refused>
+2026-12-24 06:07:58 error https://web.archive.org/web/20060215175544id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 06:13:58 error https://web.archive.org/web/20060403062420id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 06:19:58 error https://web.archive.org/web/20060414131639id_/http://ci.billings.mt.us:80/Work/jobGrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 06:25:57 error https://web.archive.org/web/20060417190133id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 06:31:56 error https://web.archive.org/web/20060419003914id_/http://ci.billings.mt.us:80/Online/PDF/Headlines/summerjobs.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-24 06:37:57 error https://web.archive.org/web/20060419004059id_/http://ci.billings.mt.us:80/Online/forms/HR/emp_app.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-24 06:43:56 error https://web.archive.org/web/20060424051329id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 06:49:56 error https://web.archive.org/web/20060428125248id_/http://www.dawson.cc.mt.us:80/building_expansion/openingevents.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-24 06:55:55 error https://web.archive.org/web/20060508033850id_/http://www.dawson.cc.mt.us:80/faculty_staff/Employment.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-24 07:01:56 error https://web.archive.org/web/20060508034224id_/http://www.dawson.cc.mt.us:80/building_expansion/openingevents.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-24 07:07:55 error https://web.archive.org/web/20060511221440id_/http://www.ci.belgrade.mt.us:80/employment.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-24 07:13:55 error https://web.archive.org/web/20060514132251id_/http://ci.belgrade.mt.us:80/employment/hippa.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-24 07:19:55 error https://web.archive.org/web/20060514214034id_/http://ci.billings.mt.us:80/Work/jobgrid.php None <urlopen error [Errno 111] Connection refused>
+2026-12-24 07:24:55 == stopping: chunk time limit (rerun to resume)
