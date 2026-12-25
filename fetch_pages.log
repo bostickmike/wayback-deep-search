@@ -9540,3 +9540,61 @@
 2026-12-25 15:34:52 error https://web.archive.org/web/20190711232350id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Engineering-109 None <urlopen error timed out>
 2026-12-25 15:39:25 error https://web.archive.org/web/20190711232354id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Solid-Waste-111 None <urlopen error timed out>
 2026-12-25 15:41:25 == stopping: chunk time limit (rerun to resume)
+2026-12-25 15:41:53 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-25 15:41:53 == run start: queue 69326, done 54273, to do 15004
+2026-12-25 15:42:33 error https://web.archive.org/web/20190711232356id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-StreetTraffic-O None <urlopen error [Errno 111] Connection refused>
+2026-12-25 15:48:20 error https://web.archive.org/web/20190711232358id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Wastewater-Trea None <urlopen error [Errno 111] Connection refused>
+2026-12-25 15:54:05 error https://web.archive.org/web/20190711232400id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Water-Treatment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 15:59:49 error https://web.archive.org/web/20190711232401id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Temporary-or-Short-Term-Empl None <urlopen error [Errno 111] Connection refused>
+2026-12-25 16:05:35 error https://web.archive.org/web/20190711232403id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Billings-Public-Library-136 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 16:11:22 error https://web.archive.org/web/20190711232405id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Fiscal-Services None <urlopen error [Errno 111] Connection refused>
+2026-12-25 16:17:28 error https://web.archive.org/web/20190711232509id_/https://www.ci.billings.mt.us/RSSFeed.aspx?ModID=1&CID=Notice-of-Board-Commission-Vacancies-19 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 16:23:13 error https://web.archive.org/web/20190711233255id_/https://www.ci.billings.mt.us/660/Job-Descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-25 16:28:57 error https://web.archive.org/web/20190711233648id_/https://www.ci.billings.mt.us/2232/Exposition-Gateway-Project None <urlopen error [Errno 111] Connection refused>
+2026-12-25 16:34:42 error https://web.archive.org/web/20190711233736id_/https://co.carbon.mt.us/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-25 16:40:28 error https://web.archive.org/web/20190712015143id_/https://co.carbon.mt.us/employment/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-25 16:46:12 error https://web.archive.org/web/20190712035554id_/https://www.ci.billings.mt.us/list.aspx?CommunityJobs=False&Mode=Subscribe None <urlopen error [Errno 111] Connection refused>
+2026-12-25 16:52:13 error https://web.archive.org/web/20190712035609id_/https://www.ci.billings.mt.us/Myaccount.aspx?From=Jobs&RegisterProfile=Jobs None <urlopen error [Errno 111] Connection refused>
+2026-12-25 16:57:59 error https://web.archive.org/web/20190717202158id_/https://ci.billings.mt.us/Jobs.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-25 17:03:46 error https://web.archive.org/web/20190718152308id_/http://co.carbon.mt.us:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-25 17:09:57 error https://web.archive.org/web/20190722113513id_/https://ci.billings.mt.us/660/Job-Descriptions None <urlopen error [Errno 111] Connection refused>
+2026-12-25 17:15:41 error https://web.archive.org/web/20190723152622id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Communications-Center-96 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 17:21:25 error https://web.archive.org/web/20190723152814id_/https://www.ci.billings.mt.us/RSSFeed.aspx?ModID=1&CID=Notice-of-Board-Commission-Vacancies-19 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 17:27:10 error https://web.archive.org/web/20190723154151id_/https://www.ci.billings.mt.us/Jobs.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-25 17:32:58 error https://web.archive.org/web/20190723162706id_/https://www.ci.billings.mt.us/Jobs.aspx?UniqueId=136&From=All&CommunityJobs=False&JobID=ASSISTANT-LIBRAR None <urlopen error [Errno 111] Connection refused>
+2026-12-25 17:38:43 error https://web.archive.org/web/20190724000857id_/https://www.ci.billings.mt.us/jobs.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-25 17:44:29 error https://web.archive.org/web/20190724001533id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Fleet-Services-85 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 17:50:17 error https://web.archive.org/web/20190724025454id_/https://ci.billings.mt.us/469/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 17:55:22 error https://web.archive.org/web/20190724025454id_/https://ci.billings.mt.us/469/Employment 503 HTTP Error 503: Service Unavailable
+2026-12-25 18:06:08 error https://web.archive.org/web/20190724082732id_/https://ci.billings.mt.us/429/Hiring-Process None <urlopen error [Errno 111] Connection refused>
+2026-12-25 18:11:55 error https://web.archive.org/web/20190724085648id_/https://ci.billings.mt.us/413/Firefighter-Vacancies None <urlopen error [Errno 111] Connection refused>
+2026-12-25 18:17:43 error https://web.archive.org/web/20190730225223id_/https://ci.billings.mt.us/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 18:23:28 error https://web.archive.org/web/20190731071640id_/http://co.carbon.mt.us:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-25 18:29:13 error https://web.archive.org/web/20190817223817id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=MET-Transit-90 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 18:34:54 error https://web.archive.org/web/20190817223953id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=All-0 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 18:40:38 error https://web.archive.org/web/20190817224152id_/https://www.ci.billings.mt.us/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 18:46:22 error https://web.archive.org/web/20190817230818id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Legal-97 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 18:52:08 error https://web.archive.org/web/20190817231219id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Community-Development-93 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 18:57:50 error https://web.archive.org/web/20190817231346id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Distribution-Co None <urlopen error [Errno 111] Connection refused>
+2026-12-25 19:03:30 error https://web.archive.org/web/20190817231402id_/https://www.ci.billings.mt.us/2232/Exposition-Gateway-Project None <urlopen error [Errno 111] Connection refused>
+2026-12-25 19:09:12 error https://web.archive.org/web/20190817233011id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Finance-84 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 19:14:57 error https://web.archive.org/web/20190817233337id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Police-Department-104 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 19:20:46 error https://web.archive.org/web/20190817234343id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Code-Enforcement-92 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 19:26:25 error https://web.archive.org/web/20190817234411id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Billings-Public-Library-136 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 19:32:06 error https://web.archive.org/web/20190819181736id_/https://www.ci.billings.mt.us/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=COLLECTION-WORKE None <urlopen error [Errno 111] Connection refused>
+2026-12-25 19:37:49 error https://web.archive.org/web/20190819181750id_/https://www.ci.billings.mt.us/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 19:43:29 error https://web.archive.org/web/20190819181756id_/https://www.ci.billings.mt.us/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=PARK-ATTENDANT-P None <urlopen error [Errno 111] Connection refused>
+2026-12-25 19:49:09 error https://web.archive.org/web/20190819181801id_/https://www.ci.billings.mt.us/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=ADULT-SOCCER-REF None <urlopen error [Errno 111] Connection refused>
+2026-12-25 19:54:50 error https://web.archive.org/web/20190819181849id_/https://www.ci.billings.mt.us/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=TENNIS-IS-ELEMEN None <urlopen error [Errno 111] Connection refused>
+2026-12-25 20:00:30 error https://web.archive.org/web/20190819181926id_/https://www.ci.billings.mt.us/jobs.aspx?CommunityJobs=False None <urlopen error [Errno 111] Connection refused>
+2026-12-25 20:06:11 error https://web.archive.org/web/20190819190530id_/https://www.ci.billings.mt.us/jobs.aspx?CommunityJobs=False&CatID=Temporary-or-Short-Term-Employment-116 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 20:11:51 error https://web.archive.org/web/20190819191124id_/https://www.ci.billings.mt.us/Myaccount.aspx?From=Jobs&RegisterProfile=Jobs None <urlopen error [Errno 111] Connection refused>
+2026-12-25 20:17:31 error https://web.archive.org/web/20190819191656id_/https://www.ci.billings.mt.us/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=FLAG-FOOTBALL-CO None <urlopen error [Errno 111] Connection refused>
+2026-12-25 20:23:11 error https://web.archive.org/web/20190819191929id_/https://www.ci.billings.mt.us/Jobs.aspx?UniqueId=96&From=All&CommunityJobs=False&JobID=EMERGENCY-SERVICE None <urlopen error [Errno 111] Connection refused>
+2026-12-25 20:28:51 error https://web.archive.org/web/20190819192646id_/https://www.ci.billings.mt.us/jobs.aspx?CommunityJobs=False&CatID=Parks-102 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 20:34:31 error https://web.archive.org/web/20190821043315id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=City-Clerk-82 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 20:40:16 error https://web.archive.org/web/20190821044214id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Communications-Center-96 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 20:45:59 error https://web.archive.org/web/20190821045226id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=MET-Transit-90 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 20:51:44 error https://web.archive.org/web/20190821051138id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Animal-Control-105 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 20:57:24 error https://web.archive.org/web/20190821051845id_/https://ci.billings.mt.us/108/Human-Resources None <urlopen error [Errno 111] Connection refused>
+2026-12-25 21:02:24 == stopping: chunk time limit (rerun to resume)
