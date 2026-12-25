@@ -9387,3 +9387,97 @@
 2026-12-25 04:44:33 error https://web.archive.org/web/20160421112333id_/http://ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=WADING-POOL-MAINTE None <urlopen error [Errno 111] Connection refused>
 2026-12-25 04:51:10 error https://web.archive.org/web/20160421112349id_/http://ci.billings.mt.us:80/Jobs.aspx?UniqueId=96&From=All&CommunityJobs=False&JobID=EMERGENCY-SERVICES- None <urlopen error [Errno 111] Connection refused>
 2026-12-25 04:56:10 == stopping: chunk time limit (rerun to resume)
+2026-12-25 04:56:38 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-25 04:56:38 == run start: queue 69326, done 53738, to do 15539
+2026-12-25 04:57:29 error https://web.archive.org/web/20160426224823id_/http://ci.billings.mt.us:80/jobs.aspx? None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:02:16 error https://web.archive.org/web/20160430133855id_/http://ci.billings.mt.us/Jobs.aspx?UniqueId=109&From=Public-Works-Engineering-109&CommunityJobs=False&Jo None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:05:39 error https://web.archive.org/web/20160430140920id_/http://ci.billings.mt.us/Jobs.aspx?UniqueId=116&From=Temporary-or-Short-Term-Employment-116&CommunityJob None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:09:10 error https://web.archive.org/web/20160430163213id_/http://ci.billings.mt.us/Jobs.aspx?UniqueId=116&From=Temporary-or-Short-Term-Employment-116&CommunityJob None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:15:18 error https://web.archive.org/web/20160503221936id_/http://ci.billings.mt.us:80/Jobs.aspx?UniqueId=94&From=All&CommunityJobs=False&JobID=PLANNING-AND-COMMUN None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:19:21 error https://web.archive.org/web/20160504011841id_/http://ci.billings.mt.us:80/common/modules/Jobs2/JobPostingHelp.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:22:09 error https://web.archive.org/web/20160504011920id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=Temporary-or-Short-Term-Employment-116 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:24:59 error https://web.archive.org/web/20160521044056id_/http://ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=SERVICE-WORKERMET- None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:29:52 error https://web.archive.org/web/20160530232906id_/http://ci.billings.mt.us:80/Jobs.aspx?UniqueId=114&From=All&CommunityJobs=False&JobID=PLANT-MAINTENANCE- None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:32:38 error https://web.archive.org/web/20160613030140id_/http://ci.billings.mt.us:80/Jobs.aspx? None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:36:01 error https://web.archive.org/web/20160614073457id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=Public-Works-Distribution--Collection-10 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:38:49 error https://web.archive.org/web/20160614073541id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=Code-Enforcement-92 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:43:19 error https://web.archive.org/web/20160621032318id_/http://ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=URBAN-FORESTRY-TEC None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:47:04 error https://web.archive.org/web/20160703163928id_/http://ci.billings.mt.us:80/412/Current-Job-Vacancies None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:49:52 error https://web.archive.org/web/20160704033302id_/http://ci.billings.mt.us:80/list.aspx?Mode=Subscribe#cityJobs None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:52:08 error https://web.archive.org/web/20160704033302id_/http://ci.billings.mt.us:80/list.aspx?Mode=Subscribe#cityJobs 503 HTTP Error 503: Service Unavailable
+2026-12-25 05:56:56 error https://web.archive.org/web/20160704033307id_/http://ci.billings.mt.us:80/list.aspx?CommunityJobs=False&Mode=Subscribe#cityJobs None <urlopen error [Errno 111] Connection refused>
+2026-12-25 05:59:58 error https://web.archive.org/web/20160704033331id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=SeasonalSummer-Employment-81 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:03:01 error https://web.archive.org/web/20160704033411id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:05:49 error https://web.archive.org/web/20160704033416id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=Communications-Center-96 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:08:34 error https://web.archive.org/web/20160704033421id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=Public-Works-Water-Treatment-114 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:11:37 error https://web.archive.org/web/20160704033426id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=Temporary-or-Short-Term-Employment-116 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:14:40 error https://web.archive.org/web/20160712081957id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=Billings-Logan-International-Airport-89 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:17:27 error https://web.archive.org/web/20160715154719id_/http://ci.billings.mt.us:80/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:20:58 error https://web.archive.org/web/20160725214527id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=92&From=All&CommunityJobs=False&JobID=CODE-ENFORCEMEN 503 HTTP Error 503: Service Unavailable
+2026-12-25 06:23:46 error https://web.archive.org/web/20160725214611id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=COOKING-INSTRU None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:26:18 progress 100 this run; 53838 of 69326
+2026-12-25 06:27:32 error https://web.archive.org/web/20160726043717id_/http://www.ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=Legal-97 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:30:27 error https://web.archive.org/web/20160801142303id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:32:49 error https://web.archive.org/web/20160801142303id_/http://ci.belgrade.mt.us:80/employment/ 503 HTTP Error 503: Service Unavailable
+2026-12-25 06:36:54 error https://web.archive.org/web/20160801142303id_/http://ci.belgrade.mt.us:80/employment/ 503 HTTP Error 503: Service Unavailable
+2026-12-25 06:42:54 gave up https://web.archive.org/web/20160801142303id_/http://ci.belgrade.mt.us:80/employment/
+2026-12-25 06:44:04 error https://web.archive.org/web/20160806133416id_/http://ci.billings.mt.us:80/1927/Police-Officer-Vacancies None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:46:52 error https://web.archive.org/web/20160807100919id_/http://ci.billings.mt.us:80/Jobs.aspx? None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:50:44 error https://web.archive.org/web/20160816042304id_/http://ci.billings.mt.us:80/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 06:53:35 error https://web.archive.org/web/20160830234650id_/http://ci.billings.mt.us:80/413/Firefighter-Vacancies 503 HTTP Error 503: Service Unavailable
+2026-12-25 06:59:03 error https://web.archive.org/web/20161021000928id_/http://ci.billings.mt.us:80/108/Human-Resources None <urlopen error [Errno 111] Connection refused>
+2026-12-25 07:01:59 error https://web.archive.org/web/20161103012328id_/http://ci.billings.mt.us:80/413/Firefighter-Vacancies None <urlopen error [Errno 111] Connection refused>
+2026-12-25 07:05:03 error https://web.archive.org/web/20161110002223id_/http://ci.billings.mt.us:80/412/Current-Job-Vacancies None <urlopen error [Errno 111] Connection refused>
+2026-12-25 07:11:51 error https://web.archive.org/web/20161124044102id_/http://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Fire-Department-95 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 07:14:37 error https://web.archive.org/web/20161124044114id_/http://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Legal-97 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 07:18:41 error https://web.archive.org/web/20161124044423id_/http://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Commercial-Meter-107 503 HTTP Error 503: Service Unavailable
+2026-12-25 07:23:03 error https://web.archive.org/web/20161124044616id_/http://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Billings-Public-Library-136 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 07:27:45 error https://web.archive.org/web/20161130075142id_/http://co.carbon.mt.us/employment/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-25 07:30:14 error https://web.archive.org/web/20161213173632id_/http://ci.belgrade.mt.us/employment/Circ-Clerk.docx 503 HTTP Error 503: Service Unavailable
+2026-12-25 07:32:38 error https://web.archive.org/web/20161213173632id_/http://ci.belgrade.mt.us/employment/Circ-Clerk.docx None <urlopen error [Errno 111] Connection refused>
+2026-12-25 07:39:14 error https://web.archive.org/web/20170116224320id_/http://ci.billings.mt.us/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 07:41:39 progress 200 this run; 53938 of 69326
+2026-12-25 07:41:44 error https://web.archive.org/web/20170204161627id_/http://co.carbon.mt.us/employment/embed/ 503 HTTP Error 503: Service Unavailable
+2026-12-25 07:44:09 error https://web.archive.org/web/20170204161627id_/http://co.carbon.mt.us/employment/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-25 07:49:00 error https://web.archive.org/web/20170207204050id_/http://co.carbon.mt.us/employment/embed/ None <urlopen error [Errno 111] Connection refused>
+2026-12-25 07:51:54 error https://web.archive.org/web/20170217164258id_/http://ci.billings.mt.us/jobs.aspx 503 HTTP Error 503: Service Unavailable
+2026-12-25 07:56:04 error https://web.archive.org/web/20170324105640id_/http://ci.billings.mt.us:80/1927/Police-Officer-Vacancies None <urlopen error [Errno 111] Connection refused>
+2026-12-25 07:58:29 error https://web.archive.org/web/20170324105640id_/http://ci.billings.mt.us:80/1927/Police-Officer-Vacancies None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:03:40 error https://web.archive.org/web/20170410023217id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=POOLCONCESSION None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:07:28 error https://web.archive.org/web/20170410023530id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=BATTING-CAGE-A None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:10:16 error https://web.archive.org/web/20170410023540id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=MAINTENANCE-WO None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:13:15 error https://web.archive.org/web/20170410023556id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=POOL-MANAGER-R None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:16:53 error https://web.archive.org/web/20170410023833id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=AIRFIELD-MAINT None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:19:46 error https://web.archive.org/web/20170410023843id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=LEARN-TO-SWIM- None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:22:56 error https://web.archive.org/web/20170410023853id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=RESTROOM-ATTEN None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:26:52 error https://web.archive.org/web/20170410092420id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=ADULT-SOCCER-R None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:31:04 error https://web.archive.org/web/20170411183120id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=HERBICIDE-APPL None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:35:49 error https://web.archive.org/web/20170419094317id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:39:00 error https://web.archive.org/web/20170423164853id_/http://www.ci.billings.mt.us:80/jobs.aspx 503 HTTP Error 503: Service Unavailable
+2026-12-25 08:41:24 error https://web.archive.org/web/20170423164853id_/http://www.ci.billings.mt.us:80/jobs.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:47:38 error https://web.archive.org/web/20170507231340id_/http://www.ci.billings.mt.us:80/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:50:05 error https://web.archive.org/web/20170524082753id_/http://www.ci.billings.mt.us:80/1927/Police-Officer-Vacancies 503 HTTP Error 503: Service Unavailable
+2026-12-25 08:52:56 error https://web.archive.org/web/20170607002040id_/http://ci.billings.mt.us:80/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 08:59:37 error https://web.archive.org/web/20170911142858id_/http://www.ci.billings.mt.us:80/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:02:01 error https://web.archive.org/web/20170911142858id_/http://www.ci.billings.mt.us:80/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:07:13 error https://web.archive.org/web/20170920115131id_/http://ci.billings.mt.us:80/1927/Police-Officer-Vacancies None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:10:44 error https://web.archive.org/web/20171001033709id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=FLAG-FOOTBALL- None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:13:41 error https://web.archive.org/web/20171001033922id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=96&From=All&CommunityJobs=False&JobID=EMERGENCY-SERVI None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:16:09 error https://web.archive.org/web/20171001034157id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=ADULT-SOCCER-R 503 HTTP Error 503: Service Unavailable
+2026-12-25 09:18:56 error https://web.archive.org/web/20171001034347id_/http://www.ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=MAINTENANCE-WO None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:21:21 progress 300 this run; 54038 of 69326
+2026-12-25 09:22:54 error https://web.archive.org/web/20171009232435id_/http://ci.billings.mt.us:80/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:26:02 error https://web.archive.org/web/20171029163328id_/http://ci.billings.mt.us:80/jobs.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:28:41 error https://web.archive.org/web/20171129194305id_/http://ci.billings.mt.us:80/jobs.aspx 503 HTTP Error 503: Service Unavailable
+2026-12-25 09:31:06 error https://web.archive.org/web/20171129194305id_/http://ci.billings.mt.us:80/jobs.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:36:36 error https://web.archive.org/web/20171230174821id_/http://ci.billings.mt.us:80/jobs.aspx None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:39:52 error https://web.archive.org/web/20180115131812id_/http://www.ci.billings.mt.us:80/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:43:04 error https://web.archive.org/web/20180202000441id_/http://www.ci.billings.mt.us:80/Jobs.aspx? None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:52:03 error https://web.archive.org/web/20180607235728id_/http://www.ci.billings.mt.us:80/Jobs.aspx? None <urlopen error [Errno 111] Connection refused>
+2026-12-25 09:56:48 error https://web.archive.org/web/20180713094930id_/http://ci.belgrade.mt.us:80/employment/ None <urlopen error [Errno 111] Connection refused>
+2026-12-25 10:00:37 error https://web.archive.org/web/20180715221800id_/http://ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=COLLECTION-WORKER- None <urlopen error [Errno 111] Connection refused>
+2026-12-25 10:03:43 error https://web.archive.org/web/20180715221815id_/http://ci.billings.mt.us:80/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=LANDFILL-WORKER-SO None <urlopen error [Errno 111] Connection refused>
+2026-12-25 10:09:19 error https://web.archive.org/web/20180716000849id_/http://ci.billings.mt.us:80/411/Employment None <urlopen error [Errno 111] Connection refused>
+2026-12-25 10:12:54 error https://web.archive.org/web/20180716001125id_/http://ci.billings.mt.us:80/list.aspx?Mode=Subscribe#cityJobs None <urlopen error [Errno 111] Connection refused>
+2026-12-25 10:15:42 error https://web.archive.org/web/20180716001156id_/http://ci.billings.mt.us:80/jobs.aspx?CommunityJobs=False&CatID=Animal-Control-105 None <urlopen error [Errno 111] Connection refused>
+2026-12-25 10:17:42 == stopping: chunk time limit (rerun to resume)
