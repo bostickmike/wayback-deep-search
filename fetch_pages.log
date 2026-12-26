@@ -9720,3 +9720,26 @@
 2026-12-26 07:40:07 error https://web.archive.org/web/20200527051631id_/https://www.ci.billings.mt.us/Jobs.aspx?UniqueId=116&CommunityJobs=False&JobID=MAINTENANCE-LABOR-STREETT None <urlopen error timed out>
 2026-12-26 07:46:53 error https://web.archive.org/web/20200527100809id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Information-Technology-87 None <urlopen error timed out>
 2026-12-26 07:48:53 == stopping: chunk time limit (rerun to resume)
+2026-12-26 07:49:53 == pacing arm B: 15 s between requests, 120 s wait after a failed try
+2026-12-26 07:49:53 == run start: queue 69326, done 54614, to do 14663
+2026-12-26 08:17:44 progress 100 this run; 54714 of 69326
+2026-12-26 08:45:43 progress 200 this run; 54814 of 69326
+2026-12-26 09:09:28 error https://web.archive.org/web/20201029051159id_/https://ci.billings.mt.us/Jobs.aspx?UniqueId=109&From=All&CommunityJobs=False&JobID=ENGINEER-I-1469 503 HTTP Error 503: Service Unavailable
+2026-12-26 09:16:59 progress 300 this run; 54914 of 69326
+2026-12-26 09:48:07 progress 400 this run; 55014 of 69326
+2026-12-26 10:17:00 progress 500 this run; 55114 of 69326
+2026-12-26 10:33:40 error https://web.archive.org/web/20210620155711id_/https://ci.billings.mt.us/2777/Recruiting-Hiring None <urlopen error [Errno 111] Connection refused>
+2026-12-26 10:35:55 error https://web.archive.org/web/20210620162236id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Legal-97 None <urlopen error [Errno 111] Connection refused>
+2026-12-26 10:38:42 error https://web.archive.org/web/20210620165509id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Facility-Services-83 None <urlopen error [Errno 111] Connection refused>
+2026-12-26 10:41:30 error https://web.archive.org/web/20210620170912id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Billings-Logan-International-Air None <urlopen error [Errno 111] Connection refused>
+2026-12-26 10:43:46 error https://web.archive.org/web/20210620171311id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Parks-102 None <urlopen error [Errno 111] Connection refused>
+2026-12-26 10:46:33 error https://web.archive.org/web/20210621092057id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Recreation-103 None <urlopen error [Errno 111] Connection refused>
+2026-12-26 10:52:16 error https://web.archive.org/web/20210621102333id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Water-Quality-1 None <urlopen error [Errno 111] Connection refused>
+2026-12-26 10:55:22 error https://web.archive.org/web/20210621103730id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Municipal-Court-98 None <urlopen error [Errno 111] Connection refused>
+2026-12-26 11:02:58 progress 600 this run; 55214 of 69326
+2026-12-26 11:16:29 error https://web.archive.org/web/20210909030709id_/https://www.ci.billings.mt.us/108/Human-Resources 503 HTTP Error 503: Service Unavailable
+2026-12-26 11:36:01 progress 700 this run; 55314 of 69326
+2026-12-26 12:02:42 progress 800 this run; 55414 of 69326
+2026-12-26 12:29:18 progress 900 this run; 55514 of 69326
+2026-12-26 12:56:31 progress 1000 this run; 55614 of 69326
+2026-12-26 13:09:57 == stopping: chunk time limit (rerun to resume)
