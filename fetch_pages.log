@@ -9743,3 +9743,23 @@
 2026-12-26 12:29:18 progress 900 this run; 55514 of 69326
 2026-12-26 12:56:31 progress 1000 this run; 55614 of 69326
 2026-12-26 13:09:57 == stopping: chunk time limit (rerun to resume)
+2026-12-26 13:10:55 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-26 13:10:55 == run start: queue 69326, done 55665, to do 13612
+2026-12-26 13:38:18 progress 100 this run; 55765 of 69326
+2026-12-26 13:43:39 error https://web.archive.org/web/20220610020505id_/https://ci.billings.mt.us/Jobs.aspx?UniqueId=95&From=All&CommunityJobs=False&JobID=PROBATIONARY-FIREFIGH 504 HTTP Error 504: Gateway Time-out
+2026-12-26 14:13:15 progress 200 this run; 55865 of 69326
+2026-12-26 14:32:15 error https://web.archive.org/web/20240903143247id_/https://co.carbon.mt.us/employment/ None <urlopen error timed out>
+2026-12-26 14:50:09 error https://web.archive.org/web/20060211041713id_/http://www.mtsba.org:80/HTML_OPEN/current_openings.html 503 HTTP Error 503: Service Unavailable
+2026-12-26 14:55:38 error https://web.archive.org/web/20070304100405id_/http://www.mtsba.org:80/HTML_OPEN/current_openings.html 503 HTTP Error 503: Service Unavailable
+2026-12-26 15:02:40 progress 300 this run; 55965 of 69326
+2026-12-26 15:06:31 error https://web.archive.org/web/20100714193256id_/http://www.mtsba.org:80/AdministrativeOpenings/PlainsPublicSchoolsCLOSED/tabid/588/Default.aspx 503 HTTP Error 503: Service Unavailable
+2026-12-26 15:34:32 error https://web.archive.org/web/20180314230421id_/http://www.mtsba.org:80/currentsuptopenings 503 HTTP Error 503: Service Unavailable
+2026-12-26 15:49:55 progress 400 this run; 56065 of 69326
+2026-12-26 16:12:40 error https://web.archive.org/web/20071020000852id_/http://natronaschools.org:80/hr/fred/ 503 HTTP Error 503: Service Unavailable
+2026-12-26 16:30:53 error https://web.archive.org/web/20071220093510id_/http://www.natronaschools.org/hr/fred/partnerships/S0377BF05-03DB8A4A?Templates=EF&FormID=186 503 HTTP Error 503: Service Unavailable
+2026-12-26 16:36:52 progress 500 this run; 56165 of 69326
+2026-12-26 17:07:36 progress 600 this run; 56265 of 69326
+2026-12-26 17:35:51 progress 700 this run; 56365 of 69326
+2026-12-26 18:02:25 progress 800 this run; 56465 of 69326
+2026-12-26 18:29:35 progress 900 this run; 56565 of 69326
+2026-12-26 18:31:02 == stopping: chunk time limit (rerun to resume)
