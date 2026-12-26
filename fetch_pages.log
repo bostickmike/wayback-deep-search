@@ -9654,3 +9654,69 @@
 2026-12-26 02:16:23 error https://web.archive.org/web/20190823030109id_/https://www.ci.billings.mt.us/413/Firefighter-Vacancies None <urlopen error [Errno 111] Connection refused>
 2026-12-26 02:22:19 error https://web.archive.org/web/20190823031300id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Environmental-A None <urlopen error [Errno 111] Connection refused>
 2026-12-26 02:27:19 == stopping: chunk time limit (rerun to resume)
+2026-12-26 02:27:58 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-26 02:27:58 == run start: queue 69326, done 54382, to do 14895
+2026-12-26 02:30:17 error https://web.archive.org/web/20190823063302id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Cemetery-100 None <urlopen error timed out>
+2026-12-26 02:34:34 error https://web.archive.org/web/20190823070543id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Temporary-or-Short-Term-Empl None <urlopen error timed out>
+2026-12-26 02:42:54 error https://web.archive.org/web/20190826002603id_/https://www.ci.billings.mt.us/429/Hiring-Process None <urlopen error timed out>
+2026-12-26 02:51:10 error https://web.archive.org/web/20190917192613id_/https://ci.billings.mt.us/469/Employment None <urlopen error timed out>
+2026-12-26 02:56:44 error https://web.archive.org/web/20190919205451id_/https://www.ci.billings.mt.us/jobs.aspx None <urlopen error timed out>
+2026-12-26 03:02:19 error https://web.archive.org/web/20190923025445id_/https://www.ci.billings.mt.us/Jobs.aspx None <urlopen error timed out>
+2026-12-26 03:09:48 error https://web.archive.org/web/20191016114014id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Recreation-103 None <urlopen error timed out>
+2026-12-26 03:14:12 error https://web.archive.org/web/20191016114210id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Planning-94 None <urlopen error timed out>
+2026-12-26 03:18:32 error https://web.archive.org/web/20191016114854id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Cemetery-100 None <urlopen error timed out>
+2026-12-26 03:22:50 error https://web.archive.org/web/20191016120226id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Engineering-109 None <urlopen error timed out>
+2026-12-26 03:27:09 error https://web.archive.org/web/20191016121009id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Building-91 None <urlopen error timed out>
+2026-12-26 03:31:49 error https://web.archive.org/web/20191016122505id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Parks-102 None <urlopen error timed out>
+2026-12-26 03:37:23 error https://web.archive.org/web/20191016122952id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-StreetTraffic-O None <urlopen error timed out>
+2026-12-26 03:41:49 error https://web.archive.org/web/20191016124647id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Facility-Services-83 None <urlopen error timed out>
+2026-12-26 03:46:25 error https://web.archive.org/web/20191017174630id_/https://www.ci.billings.mt.us/411/Employment None <urlopen error timed out>
+2026-12-26 03:54:35 error https://web.archive.org/web/20191020211641id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=All-0 None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-26 04:00:24 error https://web.archive.org/web/20191020223508id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Finance-84 None <urlopen error timed out>
+2026-12-26 04:04:55 error https://web.archive.org/web/20191020225508id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Billings-Public-Library-136 None <urlopen error timed out>
+2026-12-26 04:10:27 error https://web.archive.org/web/20191023043830id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Administration-106 None <urlopen error timed out>
+2026-12-26 04:14:57 error https://web.archive.org/web/20191023051434id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Recreation-103 None <urlopen error timed out>
+2026-12-26 04:19:14 error https://web.archive.org/web/20191023054043id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Water-Treatment-114 None <urlopen error timed out>
+2026-12-26 04:26:01 error https://web.archive.org/web/20191023062045id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Code-Enforcement-92 None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-26 04:30:33 error https://web.archive.org/web/20191023064616id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Finance-84 None <urlopen error timed out>
+2026-12-26 04:35:04 error https://web.archive.org/web/20191023094809id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=City-Clerk-82 None <urlopen error timed out>
+2026-12-26 04:39:22 error https://web.archive.org/web/20191023102044id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=MET-Transit-90 None <urlopen error timed out>
+2026-12-26 04:43:39 error https://web.archive.org/web/20191023104817id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Animal-Control-105 None <urlopen error timed out>
+2026-12-26 04:48:09 error https://web.archive.org/web/20191023113309id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Temporary-or-Short-Term-Employme None <urlopen error timed out>
+2026-12-26 04:53:48 error https://web.archive.org/web/20191023113802id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Billings-Public-Library-136 None <urlopen error timed out>
+2026-12-26 04:55:58 progress 100 this run; 54482 of 69326
+2026-12-26 04:59:24 error https://web.archive.org/web/20191023115454id_/https://ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Billings-Logan-International-Air None <urlopen error timed out>
+2026-12-26 05:03:46 error https://web.archive.org/web/20191024054315id_/http://co.carbon.mt.us/employment/ None <urlopen error timed out>
+2026-12-26 05:08:08 error https://web.archive.org/web/20191115152621id_/https://ci.billings.mt.us/413/Firefighter-Vacancies None <urlopen error timed out>
+2026-12-26 05:14:02 error https://web.archive.org/web/20191120090401id_/https://ci.billings.mt.us/jobs.aspx None <urlopen error timed out>
+2026-12-26 05:21:18 error https://web.archive.org/web/20191206234324id_/https://ci.billings.mt.us/411/Employment None <urlopen error timed out>
+2026-12-26 05:28:22 error https://web.archive.org/web/20191207224752id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Code-Enforcement-92 None <urlopen error timed out>
+2026-12-26 05:32:57 error https://web.archive.org/web/20191208074641id_/https://www.ci.billings.mt.us/429/Hiring-Process None <urlopen error timed out>
+2026-12-26 05:38:36 error https://web.archive.org/web/20191208085631id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Solid-Waste-111 None <urlopen error timed out>
+2026-12-26 05:43:06 error https://web.archive.org/web/20191209095542id_/https://www.ci.billings.mt.us/411/Employment None <urlopen error timed out>
+2026-12-26 05:50:01 error https://web.archive.org/web/20191215150047id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Human-Resources-86 None <urlopen error timed out>
+2026-12-26 05:54:24 error https://web.archive.org/web/20191215150711id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Planning-94 None <urlopen error timed out>
+2026-12-26 05:58:47 error https://web.archive.org/web/20191215153236id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Engineering-109 None <urlopen error timed out>
+2026-12-26 06:03:04 error https://web.archive.org/web/20191215154158id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Information-Technology-87 None <urlopen error timed out>
+2026-12-26 06:08:31 error https://web.archive.org/web/20191215160150id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Municipal-Court-98 None <urlopen error timed out>
+2026-12-26 06:12:48 error https://web.archive.org/web/20191215160735id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Temporary-or-Short-Term-Empl None <urlopen error timed out>
+2026-12-26 06:17:16 error https://web.archive.org/web/20191216121545id_/https://www.ci.billings.mt.us/Jobs.aspx?UniqueId=116&From=All&CommunityJobs=False&JobID=TENNIS-IS-ELEMEN None <urlopen error timed out>
+2026-12-26 06:22:41 error https://web.archive.org/web/20191216123529id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Fleet-Services-85 None <urlopen error timed out>
+2026-12-26 06:27:00 error https://web.archive.org/web/20191216134310id_/https://www.ci.billings.mt.us/jobs.aspx?CommunityJobs=False&CatID=Parks-102 None <urlopen error timed out>
+2026-12-26 06:31:18 error https://web.archive.org/web/20200419035655id_/http://co.carbon.mt.us/employment/ None <urlopen error timed out>
+2026-12-26 06:40:49 error https://web.archive.org/web/20200428191319id_/https://www.ci.billings.mt.us/Jobs.aspx?UniqueId=116&CommunityJobs=False&JobID=MAINTENANCE-WORKER-DISTRI None <urlopen error timed out>
+2026-12-26 06:48:03 error https://web.archive.org/web/20200428191809id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=MET-Transit-90 None <urlopen error timed out>
+2026-12-26 06:52:24 error https://web.archive.org/web/20200428191824id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Code-Enforcement-92 None <urlopen error timed out>
+2026-12-26 06:56:52 error https://web.archive.org/web/20200428191840id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Fire-Department-95 None <urlopen error timed out>
+2026-12-26 07:01:21 error https://web.archive.org/web/20200428191857id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Municipal-Court-98 None <urlopen error timed out>
+2026-12-26 07:05:37 error https://web.archive.org/web/20200428191914id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Parks-102 None <urlopen error timed out>
+2026-12-26 07:07:58 progress 200 this run; 54582 of 69326
+2026-12-26 07:10:07 error https://web.archive.org/web/20200428191935id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Animal-Control-105 None <urlopen error timed out>
+2026-12-26 07:14:23 error https://web.archive.org/web/20200428191948id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Distribution-Co None <urlopen error timed out>
+2026-12-26 07:18:54 error https://web.archive.org/web/20200428192019id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Water-Treatment None <urlopen error timed out>
+2026-12-26 07:23:12 error https://web.archive.org/web/20200429011708id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Public-Works-Fiscal-Services None <urlopen error timed out>
+2026-12-26 07:27:35 error https://web.archive.org/web/20200518062047id_/https://www.ci.billings.mt.us/DocumentCenter/View/41978/Board-and-Commission-Vacancies-6-2020 None <urlopen error timed out>
+2026-12-26 07:33:11 error https://web.archive.org/web/20200523234553id_/https://www.ci.billings.mt.us/jobs.aspx None <urlopen error timed out>
+2026-12-26 07:40:07 error https://web.archive.org/web/20200527051631id_/https://www.ci.billings.mt.us/Jobs.aspx?UniqueId=116&CommunityJobs=False&JobID=MAINTENANCE-LABOR-STREETT None <urlopen error timed out>
+2026-12-26 07:46:53 error https://web.archive.org/web/20200527100809id_/https://www.ci.billings.mt.us/RSSFeed.aspx?CommunityJobs=False&ModID=66&CID=Information-Technology-87 None <urlopen error timed out>
+2026-12-26 07:48:53 == stopping: chunk time limit (rerun to resume)
