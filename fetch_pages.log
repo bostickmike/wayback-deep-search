@@ -9947,3 +9947,52 @@
 2026-12-27 05:08:50 error https://web.archive.org/web/20190711193643id_/https://www.noxonschools.com/site/handlers/filedownload.ashx?moduleinstanceid=745&dataid=1251&FileName=E None <urlopen error [Errno 111] Connection refused>
 2026-12-27 05:11:25 error https://web.archive.org/web/20210202140255id_/https://www.noxonschools.com/District/1173-Military-Recruitment.html None <urlopen error [Errno 111] Connection refused>
 2026-12-27 05:13:25 == stopping: chunk time limit (rerun to resume)
+2026-12-27 05:14:00 == pacing arm B: 15 s between requests, 120 s wait after a failed try
+2026-12-27 05:14:00 == run start: queue 69326, done 56896, to do 12381
+2026-12-27 05:16:16 error https://web.archive.org/web/20210302061030id_/https://www.noxonschools.com/District/1113-Employment.html None <urlopen error timed out>
+2026-12-27 05:24:41 error https://web.archive.org/web/20210401195240id_/https://www.noxonschools.com/District/1173-Military-Recruitment.html None <urlopen error timed out>
+2026-12-27 05:28:59 error https://web.archive.org/web/20210401195242id_/https://www.noxonschools.com/District/1173-Military-Recruitment.html None <urlopen error timed out>
+2026-12-27 05:33:30 error https://web.archive.org/web/20210422174935id_/https://noxonschools.com/District/1173-Military-Recruitment.html None <urlopen error timed out>
+2026-12-27 05:39:33 error https://web.archive.org/web/20210501193950id_/https://www.noxonschools.com/District/1173-Military-Recruitment.html None <urlopen error timed out>
+2026-12-27 05:45:29 error https://web.archive.org/web/20210601205920id_/https://www.noxonschools.com/District/1173-Military-Recruitment.html None <urlopen error timed out>
+2026-12-27 05:52:34 error https://web.archive.org/web/20210701145644id_/https://www.noxonschools.com/District/1113-Employment.html None <urlopen error timed out>
+2026-12-27 05:59:54 error https://web.archive.org/web/20210801143439id_/https://www.noxonschools.com/District/1113-Employment.html None <urlopen error timed out>
+2026-12-27 06:08:37 error https://web.archive.org/web/20210802035952id_/https://www.noxonschools.com/District/News/1217-Open-Coaching-Positions.html None <urlopen error timed out>
+2026-12-27 06:14:16 error https://web.archive.org/web/20210908180528id_/https://www.noxonschools.com/District/1113-Employment.html None <urlopen error timed out>
+2026-12-27 06:18:33 error https://web.archive.org/web/20210908180705id_/https://www.noxonschools.com/District/1173-Military-Recruitment.html None <urlopen error timed out>
+2026-12-27 06:23:05 error https://web.archive.org/web/20211008165313id_/https://www.noxonschools.com/District/1113-Employment.html None <urlopen error timed out>
+2026-12-27 06:27:23 error https://web.archive.org/web/20211008165315id_/https://www.noxonschools.com/District/1113-Employment.html None <urlopen error timed out>
+2026-12-27 06:31:39 error https://web.archive.org/web/20211008170020id_/https://www.noxonschools.com/District/1173-Military-Recruitment.html None <urlopen error timed out>
+2026-12-27 06:37:39 error https://web.archive.org/web/20211108163129id_/https://www.noxonschools.com/District/1113-Employment.html None <urlopen error timed out>
+2026-12-27 06:41:55 error https://web.archive.org/web/20211108203219id_/https://www.noxonschools.com/District/1173-Military-Recruitment.html None <urlopen error timed out>
+2026-12-27 06:50:40 error https://web.archive.org/web/20220101222235id_/https://www.noxonschools.com/District/1113-Employment.html None <urlopen error timed out>
+2026-12-27 07:00:30 error https://web.archive.org/web/20220201230318id_/https://www.noxonschools.com/District/1113-Employment.html None <urlopen error timed out>
+2026-12-27 07:16:13 error https://web.archive.org/web/20220501233356id_/https://www.noxonschools.com/District/1173-Military-Recruitment.html None <urlopen error timed out>
+2026-12-27 07:23:16 error https://web.archive.org/web/20220601184248id_/https://www.noxonschools.com/ajax/responsive/Jobs/jobs_content.cfm?ppid=229&alias=District&scid=1&ad=0 None <urlopen error timed out>
+2026-12-27 07:27:32 error https://web.archive.org/web/20220601184542id_/https://www.noxonschools.com/District/1113-Employment.html None <urlopen error timed out>
+2026-12-27 07:35:59 error https://web.archive.org/web/20220702085656id_/https://www.noxonschools.com/District/1113-Employment.html None <urlopen error timed out>
+2026-12-27 07:44:40 error https://web.archive.org/web/20220801234510id_/https://www.noxonschools.com/District/1173-Military-Recruitment.html None <urlopen error timed out>
+2026-12-27 07:54:58 error https://web.archive.org/web/20240502233458id_/https://www.noxonschools.com/o/nps/page/jobs2 None <urlopen error timed out>
+2026-12-27 08:06:56 error https://web.archive.org/web/20240602194945id_/https://www.noxonschools.com/o/nps/page/jobs2 None <urlopen error timed out>
+2026-12-27 08:14:14 error https://web.archive.org/web/20240603020828id_/https://www.noxonschools.com/documents/view-jobs/308064 None <urlopen error timed out>
+2026-12-27 08:18:38 error https://web.archive.org/web/20240603032841id_/https://www.noxonschools.com/documents/view-jobs/-114.0030672 None <urlopen error timed out>
+2026-12-27 08:24:53 error https://web.archive.org/web/20240603083608id_/https://www.noxonschools.com/documents/view-jobs/2024-25-openings/425354 None <urlopen error timed out>
+2026-12-27 08:32:07 error https://web.archive.org/web/20240603095058id_/https://www.noxonschools.com/documents/our-district/employment/-114.0030672 None <urlopen error timed out>
+2026-12-27 08:36:45 error https://web.archive.org/web/20240612224509id_/https://www.noxonschools.com/o/nps/page/jobs2 None <urlopen error timed out>
+2026-12-27 08:44:01 progress 100 this run; 56996 of 69326
+2026-12-27 08:46:01 error https://web.archive.org/web/20240704062631id_/https://www.noxonschools.com/documents/view-jobs/2024-25-openings/425354 None <urlopen error timed out>
+2026-12-27 09:01:57 error https://web.archive.org/web/20240811162312id_/https://www.noxonschools.com/o/nps/page/jobs2 None <urlopen error timed out>
+2026-12-27 09:06:27 error https://web.archive.org/web/20240902171341id_/https://www.noxonschools.com/o/nps/page/jobs2 None <urlopen error timed out>
+2026-12-27 09:10:49 error https://web.archive.org/web/20240903015810id_/https://www.noxonschools.com/documents/view-jobs/2023-2024-openings/425354 None <urlopen error timed out>
+2026-12-27 09:22:20 error https://web.archive.org/web/20241002164009id_/https://www.noxonschools.com/o/nps/page/jobs2 None <urlopen error timed out>
+2026-12-27 09:28:26 error https://web.archive.org/web/20241002212456id_/https://www.noxonschools.com/documents/view-jobs/2024-25-openings/425354 None <urlopen error timed out>
+2026-12-27 09:32:48 error https://web.archive.org/web/20241002212514id_/https://www.noxonschools.com/documents/our-district/employment/308003 None <urlopen error timed out>
+2026-12-27 09:38:35 error https://web.archive.org/web/20241102212222id_/https://www.noxonschools.com/o/nps/page/jobs2 None <urlopen error timed out>
+2026-12-27 09:42:52 error https://web.archive.org/web/20241103100647id_/https://www.noxonschools.com/documents/view-jobs/308064 None <urlopen error timed out>
+2026-12-27 09:48:40 error https://web.archive.org/web/20241103100955id_/https://www.noxonschools.com/documents/view-jobs/2023-2024-openings/11/3/2024 None <urlopen error timed out>
+2026-12-27 09:57:29 error https://web.archive.org/web/20241103233229id_/https://www.noxonschools.com/documents/our-district/employment/resources/308004 None <urlopen error timed out>
+2026-12-27 10:09:08 error https://web.archive.org/web/20241203233754id_/https://www.noxonschools.com/documents/view-jobs/308064 None <urlopen error timed out>
+2026-12-27 10:23:54 error https://web.archive.org/web/20250104000751id_/https://www.noxonschools.com/documents/our-district/employment/308003 None <urlopen error timed out>
+2026-12-27 10:28:19 error https://web.archive.org/web/20250104043546id_/https://www.noxonschools.com/documents/view-jobs/2024-25-openings/425354 None <urlopen error timed out>
+2026-12-27 10:32:44 error https://web.archive.org/web/20250104043553id_/https://www.noxonschools.com/documents/view-jobs/1/3/2025 None <urlopen error timed out>
+2026-12-27 10:34:44 == stopping: chunk time limit (rerun to resume)
