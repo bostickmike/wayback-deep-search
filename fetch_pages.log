@@ -10380,3 +10380,50 @@
 2026-12-28 13:15:31 error https://web.archive.org/web/20221003102257id_/https://jobs.parkcounty.org/jobs/92/Behavioral-Health-Peer-Support-Specialist/apply None <urlopen error [Errno 111] Connection refused>
 2026-12-28 13:21:11 error https://web.archive.org/web/20221003103842id_/https://jobs.parkcounty.org/jobs/25/Road-Operator-Mechanic None <urlopen error [Errno 111] Connection refused>
 2026-12-28 13:26:11 == stopping: chunk time limit (rerun to resume)
+2026-12-28 13:26:43 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-28 13:26:44 == run start: queue 69326, done 58112, to do 11165
+2026-12-28 13:27:38 error https://web.archive.org/web/20221003103938id_/https://jobs.parkcounty.org/jobs/59/Deputy-Clerk-of-District-Court None <urlopen error [Errno 111] Connection refused>
+2026-12-28 13:34:35 error https://web.archive.org/web/20221003115352id_/https://jobs.parkcounty.org/jobs/48/MSU-Extension-Financial-and-Educations-Program-Coordinator/apply None <urlopen error [Errno 111] Connection refused>
+2026-12-28 13:42:37 error https://web.archive.org/web/20221003121117id_/https://jobs.parkcounty.org/jobs/48/MSU-Extension-Financial-and-Educations-Program-Coordinator None <urlopen error [Errno 111] Connection refused>
+2026-12-28 13:49:33 error https://web.archive.org/web/20221129034856id_/https://jobs.parkcounty.org/jobs/81/Events-Community-Coordinator/apply None <urlopen error [Errno 111] Connection refused>
+2026-12-28 13:55:59 error https://web.archive.org/web/20221129044749id_/https://jobs.parkcounty.org/jobs/59/Deputy-Clerk-of-District-Court/apply None <urlopen error [Errno 111] Connection refused>
+2026-12-28 14:07:13 error https://web.archive.org/web/20230127071212id_/https://www.parkcounty.org/Government-Departments/Human-Resources/ None <urlopen error [Errno 111] Connection refused>
+2026-12-28 14:14:41 error https://web.archive.org/web/20230219221400id_/https://jobs.parkcounty.org/jobs/7/Sheriff-Deputy-JOB-10301019-open-until-filled None <urlopen error [Errno 111] Connection refused>
+2026-12-28 14:23:33 error https://web.archive.org/web/20230219221401id_/https://jobs.parkcounty.org/my-applications/ None <urlopen error [Errno 111] Connection refused>
+2026-12-28 14:29:28 error https://web.archive.org/web/20230321211449id_/https://jobs.parkcounty.org/ None <urlopen error [Errno 111] Connection refused>
+2026-12-28 14:37:58 error https://web.archive.org/web/20230604163108id_/https://jobs.parkcounty.org/jobs/107/Short-Term-Road-Worker-1 None <urlopen error [Errno 111] Connection refused>
+2026-12-28 14:45:27 error https://web.archive.org/web/20230604164355id_/https://jobs.parkcounty.org/jobs/110/-2/apply None <urlopen error [Errno 111] Connection refused>
+2026-12-28 14:56:36 error https://web.archive.org/web/20230604175224id_/https://jobs.parkcounty.org/jobs/40/Fairgrounds/apply None <urlopen error [Errno 111] Connection refused>
+2026-12-28 15:03:07 error https://web.archive.org/web/20230604175542id_/https://jobs.parkcounty.org/jobs/110/-2 None <urlopen error [Errno 111] Connection refused>
+2026-12-28 15:09:01 error https://web.archive.org/web/20230604175658id_/https://jobs.parkcounty.org/jobs/109/Motor-Vehicle-Tax-Clerk-2/apply None <urlopen error [Errno 111] Connection refused>
+2026-12-28 15:15:18 error https://web.archive.org/web/20230605153944id_/https://www.parkcounty.org/Government-Departments/Attorney-Office/Opening-Digital-Discovery/ None <urlopen error [Errno 111] Connection refused>
+2026-12-28 15:22:46 error https://web.archive.org/web/20230608174037id_/https://www.parkcounty.org/Yellowstone-Gateway-Museum/News/LOCAL-ART-EXHIBIT-OPENING-EXPLORING-YELLOWSTO None <urlopen error [Errno 111] Connection refused>
+2026-12-28 15:28:41 error https://web.archive.org/web/20230708163424id_/https://jobs.parkcounty.org/ None <urlopen error [Errno 111] Connection refused>
+2026-12-28 15:34:36 error https://web.archive.org/web/20230709082153id_/https://jobs.parkcounty.org/my-applications/ None <urlopen error [Errno 111] Connection refused>
+2026-12-28 15:40:30 error https://web.archive.org/web/20230710000952id_/https://jobs.parkcounty.org/jobs/108/Chico-Green-Box-Caretaker-Road-Worker None <urlopen error [Errno 111] Connection refused>
+2026-12-28 15:50:40 error https://web.archive.org/web/20231004023856id_/https://jobs.parkcounty.org/jobs/77/Legal-Assistant-Paralegal/apply None <urlopen error [Errno 111] Connection refused>
+2026-12-28 15:58:07 error https://web.archive.org/web/20231014084214id_/https://jobs.parkcounty.org/jobs/116/Commissioner-Appointment-for-District-2-Vacancy None <urlopen error [Errno 111] Connection refused>
+2026-12-28 16:04:02 error https://web.archive.org/web/20231015035618id_/https://jobs.parkcounty.org/ None <urlopen error [Errno 111] Connection refused>
+2026-12-28 16:10:32 error https://web.archive.org/web/20231015035925id_/https://jobs.parkcounty.org/jobs/100/Interim-Facilities-Maintenance-Technician None <urlopen error [Errno 111] Connection refused>
+2026-12-28 16:20:40 error https://web.archive.org/web/20231202221341id_/https://jobs.parkcounty.org/ None <urlopen error [Errno 111] Connection refused>
+2026-12-28 16:27:48 progress 100 this run; 58212 of 69326
+2026-12-28 16:28:12 error https://web.archive.org/web/20240226110104id_/https://jobs.parkcounty.org/my-applications/ None <urlopen error [Errno 111] Connection refused>
+2026-12-28 16:34:06 error https://web.archive.org/web/20240226111304id_/https://jobs.parkcounty.org/jobs/47/Justice-Court-Clerk None <urlopen error [Errno 111] Connection refused>
+2026-12-28 16:41:03 error https://web.archive.org/web/20240226114429id_/https://jobs.parkcounty.org/ None <urlopen error [Errno 111] Connection refused>
+2026-12-28 16:46:58 error https://web.archive.org/web/20240226114909id_/https://jobs.parkcounty.org/jobs/109/Motor-Vehicle-Tax-Clerk-2/apply None <urlopen error [Errno 111] Connection refused>
+2026-12-28 16:56:35 error https://web.archive.org/web/20240305225829id_/https://jobs.parkcounty.org/jobs/122/Justice-of-the-Peace None <urlopen error [Errno 111] Connection refused>
+2026-12-28 17:02:29 error https://web.archive.org/web/20240311080138id_/https://jobs.parkcounty.org/jobs/114/Deputy-Clerk-Clerk-Recorder-s- None <urlopen error [Errno 111] Connection refused>
+2026-12-28 17:17:17 error https://web.archive.org/web/20240417162237id_/https://jobs.parkcounty.org/jobs/128/Deputy-Clerk-of-District-Court-1 None <urlopen error [Errno 111] Connection refused>
+2026-12-28 17:28:58 error https://web.archive.org/web/20240522211749id_/https://jobs.parkcounty.org/ None <urlopen error [Errno 111] Connection refused>
+2026-12-28 17:35:25 error https://web.archive.org/web/20240522215317id_/https://jobs.parkcounty.org/jobs/131/Angel-Line-Relief-Bus-Driver None <urlopen error [Errno 111] Connection refused>
+2026-12-28 17:41:50 error https://web.archive.org/web/20240618180232id_/https://jobs.parkcounty.org/jobs/100/Interim-Facilities-Maintenance-Technician None <urlopen error [Errno 111] Connection refused>
+2026-12-28 17:48:16 error https://web.archive.org/web/20240618183538id_/https://jobs.parkcounty.org/jobs/47/Justice-Court-Clerk None <urlopen error [Errno 111] Connection refused>
+2026-12-28 17:54:47 error https://web.archive.org/web/20240618191208id_/https://jobs.parkcounty.org/jobs/48/MSU-Extension-Financial-and-Educations-Program-Coordinator/apply None <urlopen error [Errno 111] Connection refused>
+2026-12-28 18:03:07 error https://web.archive.org/web/20240618191838id_/https://jobs.parkcounty.org/jobs/124/-3 None <urlopen error [Errno 111] Connection refused>
+2026-12-28 18:09:38 error https://web.archive.org/web/20240618192503id_/https://jobs.parkcounty.org/jobs/127/Public-Health-Nurse-Prevention-Specialist-1 None <urlopen error [Errno 111] Connection refused>
+2026-12-28 18:15:43 error https://web.archive.org/web/20240618192541id_/https://jobs.parkcounty.org/jobs/125/Short-Term-Road-Worker-2 None <urlopen error [Errno 111] Connection refused>
+2026-12-28 18:23:49 error https://web.archive.org/web/20240712054251id_/https://jobs.parkcounty.org/jobs/129/Deputy-County-Attorney-2 None <urlopen error [Errno 111] Connection refused>
+2026-12-28 18:31:18 error https://web.archive.org/web/20240712063033id_/https://jobs.parkcounty.org/jobs/37/Detention-Officer None <urlopen error [Errno 111] Connection refused>
+2026-12-28 18:37:18 error https://web.archive.org/web/20240712073957id_/https://jobs.parkcounty.org/jobs/7/Sheriff-Deputy-JOB-10301019-open-until-filled None <urlopen error [Errno 111] Connection refused>
+2026-12-28 18:43:20 error https://web.archive.org/web/20240712094412id_/https://jobs.parkcounty.org/jobs/107/Short-Term-Road-Worker- None <urlopen error [Errno 111] Connection refused>
+2026-12-28 18:48:20 == stopping: chunk time limit (rerun to resume)
