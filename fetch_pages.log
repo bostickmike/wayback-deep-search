@@ -10823,3 +10823,75 @@
 2026-12-30 12:51:51 progress 500 this run; 65856 of 69326
 2026-12-30 13:44:14 progress 600 this run; 65956 of 69326
 2026-12-30 13:46:19 == stopping: chunk time limit (rerun to resume)
+2026-12-30 13:46:51 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-30 13:46:52 == run start: queue 69326, done 65960, to do 3316
+2026-12-30 13:49:32 error https://web.archive.org/web/20200924045718id_/https://www.swanriverschool.org/human-resources/ None <urlopen error timed out>
+2026-12-30 13:54:54 error https://web.archive.org/web/20210104230644id_/https://www.swanriverschool.org/opening-ceremonies-about-the-research/ None <urlopen error timed out>
+2026-12-30 13:59:38 error https://web.archive.org/web/20210211220957id_/https://www.swanriverschool.org/opening-ceremonies-about-the-research/capture44/embed/ None <urlopen error timed out>
+2026-12-30 14:06:35 error https://web.archive.org/web/20210601210039id_/https://www.swanriverschool.org/opening-ceremonies-about-the-research/ None <urlopen error timed out>
+2026-12-30 14:10:53 error https://web.archive.org/web/20210621140252id_/https://www.swanriverschool.org/opening-ceremonies-about-the-research/ None <urlopen error timed out>
+2026-12-30 14:15:12 error https://web.archive.org/web/20210701201032id_/https://www.swanriverschool.org/opening-ceremonies-about-the-research/ None <urlopen error timed out>
+2026-12-30 14:19:31 error https://web.archive.org/web/20210801143802id_/https://www.swanriverschool.org/human-resources/ None <urlopen error timed out>
+2026-12-30 14:23:49 error https://web.archive.org/web/20211008162054id_/https://www.swanriverschool.org/human-resources/ 503 HTTP Error 503: Service Unavailable
+2026-12-30 14:25:55 error https://web.archive.org/web/20211008162054id_/https://www.swanriverschool.org/human-resources/ 503 HTTP Error 503: Service Unavailable
+2026-12-30 14:32:01 error https://web.archive.org/web/20211108164710id_/https://www.swanriverschool.org/human-resources/ 503 HTTP Error 503: Service Unavailable
+2026-12-30 14:35:09 error https://web.archive.org/web/20211109054824id_/https://www.swanriverschool.org/opening-ceremonies-about-the-research/ 503 HTTP Error 503: Service Unavailable
+2026-12-30 14:37:38 error https://web.archive.org/web/20211109054828id_/https://www.swanriverschool.org/opening-ceremonies-about-the-research/ 503 HTTP Error 503: Service Unavailable
+2026-12-30 14:42:19 error https://web.archive.org/web/20211208221242id_/https://www.swanriverschool.org/human-resources/ None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-30 14:46:38 error https://web.archive.org/web/20220101230949id_/https://www.swanriverschool.org/human-resources/ None <urlopen error timed out>
+2026-12-30 14:50:56 error https://web.archive.org/web/20220102021659id_/https://www.swanriverschool.org/opening-ceremonies-about-the-research/ None <urlopen error timed out>
+2026-12-30 14:55:20 error https://web.archive.org/web/20220201234645id_/https://www.swanriverschool.org/human-resources/ None <urlopen error timed out>
+2026-12-30 15:01:00 error https://web.archive.org/web/20220501223918id_/https://www.swanriverschool.org/opening-ceremonies-about-the-research/ None <urlopen error timed out>
+2026-12-30 15:05:28 error https://web.archive.org/web/20220628123202id_/https://www.swanriverschool.org/human-resources/ None <urlopen error timed out>
+2026-12-30 15:09:49 error https://web.archive.org/web/20220701234026id_/https://www.swanriverschool.org/human-resources/ None <urlopen error timed out>
+2026-12-30 15:14:32 error https://web.archive.org/web/20220802125024id_/https://www.swanriverschool.org/opening-ceremonies-about-the-research/?relatedposts=1 None <urlopen error timed out>
+2026-12-30 15:18:50 error https://web.archive.org/web/20221102050411id_/https://www.swanriverschool.org/human-resources/ None <urlopen error timed out>
+2026-12-30 15:20:55 progress 100 this run; 66060 of 69326
+2026-12-30 15:23:15 error https://web.archive.org/web/20221203140232id_/https://www.swanriverschool.org/human-resources/ None <urlopen error timed out>
+2026-12-30 15:27:56 error https://web.archive.org/web/20230323105921id_/https://www.swanriverschool.org/wp-content/uploads/2023/02/School-Board-Vacancy-4.pdf None <urlopen error timed out>
+2026-12-30 15:32:18 error https://web.archive.org/web/20230323112541id_/https://www.swanriverschool.org/human-resources/ None <urlopen error timed out>
+2026-12-30 15:36:40 error https://web.archive.org/web/20230429004902id_/https://www.swanriverschool.org/wp-content/uploads/2023/02/School-Board-Vacancy-4.pdf None <urlopen error timed out>
+2026-12-30 15:41:18 error https://web.archive.org/web/20230702003708id_/https://www.swanriverschool.org/human-resources/ None <urlopen error timed out>
+2026-12-30 15:45:50 error https://web.archive.org/web/20241005061824id_/https://swanriverschool.org/opening-ceremonies-about-the-research/ None <urlopen error timed out>
+2026-12-30 15:50:31 error https://web.archive.org/web/20230531193616id_/https://www.swanvalleyelementary.org/careers.html None <urlopen error timed out>
+2026-12-30 15:55:02 error https://web.archive.org/web/20240303053949id_/https://www.swanvalleyelementary.org/careers.html None <urlopen error timed out>
+2026-12-30 16:01:30 error https://web.archive.org/web/20250416093502id_/https://www.swcsd2.org/page/human-resources None <urlopen error timed out>
+2026-12-30 16:06:06 error https://web.archive.org/web/20260924183142id_/https://www.swcsd2.org/page/bid-postings None <urlopen error timed out>
+2026-12-30 16:10:57 error https://web.archive.org/web/20261103101341id_/https://www.swcsd2.org/page/human-resources/ None <urlopen error timed out>
+2026-12-30 16:15:46 error https://web.archive.org/web/20160615162025id_/http://www.sweetwater1.org:80/www/sweetwatercsd1/site/Hosting/School%20Board/8-a-VacancyNotice041116.pdf None <urlopen error timed out>
+2026-12-30 16:20:03 error https://web.archive.org/web/20160808000500id_/http://www.sweetwater1.org:80/groups/4814/human_resources/about_us None <urlopen error timed out>
+2026-12-30 16:26:09 error https://web.archive.org/web/20170117191802id_/http://www.sweetwater1.org:80/groups/4814/human_resources/new_staff None <urlopen error timed out>
+2026-12-30 16:29:50 progress 200 this run; 66160 of 69326
+2026-12-30 16:33:44 error https://web.archive.org/web/20180101030937id_/http://www.sweetwater1.org:80/groups/4814/human_resources/human_resources_homepage None <urlopen error timed out>
+2026-12-30 16:39:28 error https://web.archive.org/web/20181028110851id_/http://rshs.sweetwater1.org:80/career_academies None <urlopen error timed out>
+2026-12-30 16:45:37 error https://web.archive.org/web/20190420004943id_/http://www.sweetwater1.org:80/groups/4814/human_resources/human_resources_homepage None <urlopen error timed out>
+2026-12-30 16:53:24 error https://web.archive.org/web/20190719183802id_/http://rshs.sweetwater1.org/career_academies None <urlopen error timed out>
+2026-12-30 17:00:22 error https://web.archive.org/web/20190825023639id_/http://www.sweetwater1.org/groups/4814/human_resources/community_resources None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-30 17:04:45 error https://web.archive.org/web/20190825034326id_/http://www.sweetwater1.org/groups/4814/human_resources/employee_engagement_and_feedback None <urlopen error timed out>
+2026-12-30 17:09:04 error https://web.archive.org/web/20190825071837id_/http://www.sweetwater1.org/groups/4814/human_resources/certified_staff None <urlopen error timed out>
+2026-12-30 17:13:35 error https://web.archive.org/web/20190910063725id_/http://www.sweetwater1.org:80/groups/4800/curriculum_instruction_and_assessment/sac_positions None <urlopen error timed out>
+2026-12-30 17:16:04 progress 300 this run; 66260 of 69326
+2026-12-30 17:22:36 error https://web.archive.org/web/20191104053105id_/http://www.sweetwater1.org:80/groups/4814/human_resources/substitute_teacher None <urlopen error timed out>
+2026-12-30 17:27:49 error https://web.archive.org/web/20191212024210id_/http://www.sweetwater1.org/groups/4814/human_resources/substitute_teacher None <urlopen error timed out>
+2026-12-30 17:35:01 error https://web.archive.org/web/20200105202705id_/http://www.sweetwater1.org:80/groups/4814/human_resources/upcoming_events None <urlopen error _ssl.c:994: The handshake operation timed out>
+2026-12-30 17:39:47 error https://web.archive.org/web/20200223030757id_/http://fes.sweetwater1.org:80/college_and_career_support None <urlopen error timed out>
+2026-12-30 17:44:19 error https://web.archive.org/web/20200520174022id_/http://www.sweetwater1.org:80/groups/4814/human_resources/human_resources_homepage None <urlopen error timed out>
+2026-12-30 17:48:42 error https://web.archive.org/web/20200719235850id_/http://www.sweetwater1.org:80/groups/4814/human_resources/human_resources_homepage None <urlopen error timed out>
+2026-12-30 17:53:11 error https://web.archive.org/web/20200720150044id_/http://www.sweetwater1.org:80/groups/4814/human_resources/employee_engagement_and_feedback None <urlopen error timed out>
+2026-12-30 17:58:19 error https://web.archive.org/web/20200727104403id_/http://www.sweetwater1.org:80/groups/4814/human_resources/human_resources_homepage None <urlopen error timed out>
+2026-12-30 18:02:37 error https://web.archive.org/web/20200809103921id_/http://www.sweetwater1.org/groups/4800/curriculum_instruction_and_assessment/ccc_positions None <urlopen error timed out>
+2026-12-30 18:06:58 error https://web.archive.org/web/20200809105605id_/http://www.sweetwater1.org/groups/4814/human_resources/for_employees None <urlopen error timed out>
+2026-12-30 18:11:18 error https://web.archive.org/web/20200809115724id_/http://www.sweetwater1.org/groups/4814/human_resources/504 None <urlopen error timed out>
+2026-12-30 18:16:00 error https://web.archive.org/web/20201027023752id_/http://www.sweetwater1.org/groups/4814/human_resources/human_resources_homepage None <urlopen error timed out>
+2026-12-30 18:21:09 error https://web.archive.org/web/20201124032324id_/http://fes.sweetwater1.org/college_and_career_support None <urlopen error timed out>
+2026-12-30 18:23:26 progress 400 this run; 66360 of 69326
+2026-12-30 18:25:59 error https://web.archive.org/web/20210119001126id_/http://www.sweetwater1.org/groups/4814/human_resources/about_us None <urlopen error timed out>
+2026-12-30 18:32:32 error https://web.archive.org/web/20211028150619id_/http://www.sweetwater1.org/groups/4800/curriculum_instruction_and_assessment/sac_positions None <urlopen error timed out>
+2026-12-30 18:40:13 error https://web.archive.org/web/20220302162255id_/http://www.sweetwater1.org/groups/4814/human_resources/human_resources_homepage None <urlopen error timed out>
+2026-12-30 18:44:31 error https://web.archive.org/web/20220528125054id_/http://www.sweetwater1.org/groups/4814/human_resources/bullying_and_harassment_reporting None <urlopen error timed out>
+2026-12-30 18:49:01 error https://web.archive.org/web/20220528133007id_/http://www.sweetwater1.org/groups/4814/human_resources/title_ix_information None <urlopen error timed out>
+2026-12-30 18:53:48 error https://web.archive.org/web/20220619202951id_/http://www.sweetwater1.org/groups/4814/human_resources/human_resources_homepage None <urlopen error timed out>
+2026-12-30 18:58:48 error https://web.archive.org/web/20220818081216id_/http://www.sweetwater1.org/groups/4800/curriculum_instruction_and_assessment/sac_positions None <urlopen error timed out>
+2026-12-30 19:04:14 error https://web.archive.org/web/20221005115045id_/http://www.sweetwater1.org/groups/4814/human_resources/title_ix_information None <urlopen error timed out>
+2026-12-30 19:08:51 error https://web.archive.org/web/20230130165528id_/http://www.sweetwater1.org/groups/4814/human_resources/human_resources_homepage None <urlopen error timed out>
+2026-12-30 19:10:51 == stopping: chunk time limit (rerun to resume)
