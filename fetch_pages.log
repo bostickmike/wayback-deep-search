@@ -10814,3 +10814,12 @@
 2026-12-30 07:31:46 progress 500 this run; 65158 of 69326
 2026-12-30 07:58:54 progress 600 this run; 65258 of 69326
 2026-12-30 08:25:05 == stopping: chunk time limit (rerun to resume)
+2026-12-30 08:26:09 == pacing arm D: 30 s between requests, 300 s wait after a failed try
+2026-12-30 08:26:10 == run start: queue 69326, done 65356, to do 3920
+2026-12-30 09:18:48 progress 100 this run; 65456 of 69326
+2026-12-30 10:12:00 progress 200 this run; 65556 of 69326
+2026-12-30 11:06:45 progress 300 this run; 65656 of 69326
+2026-12-30 11:59:42 progress 400 this run; 65756 of 69326
+2026-12-30 12:51:51 progress 500 this run; 65856 of 69326
+2026-12-30 13:44:14 progress 600 this run; 65956 of 69326
+2026-12-30 13:46:19 == stopping: chunk time limit (rerun to resume)
