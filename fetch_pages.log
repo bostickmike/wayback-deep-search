@@ -10942,3 +10942,58 @@
 2026-12-31 00:25:19 error https://web.archive.org/web/20000305165549id_/http://www.tcsd.org:80/HumanResources/clerical.htm None <urlopen error timed out>
 2026-12-31 00:31:03 error https://web.archive.org/web/20000305214716id_/http://www.tcsd.org:80/HumanResources/maintena.htm None <urlopen error timed out>
 2026-12-31 00:33:03 == stopping: chunk time limit (rerun to resume)
+2026-12-31 00:33:35 == pacing arm C: 15 s between requests, 300 s wait after a failed try
+2026-12-31 00:33:36 == run start: queue 69326, done 66597, to do 2679
+2026-12-31 00:34:20 error https://web.archive.org/web/20000305222214id_/http://www.tcsd.org:80/HumanResources/noncertapp.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 00:40:05 error https://web.archive.org/web/20000306020406id_/http://www.tcsd.org:80/HumanResources/paraprof.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 00:45:50 error https://web.archive.org/web/20000306051030id_/http://www.tcsd.org:80/HumanResources/transpor.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 00:51:34 error https://web.archive.org/web/20000420021009id_/http://www.tcsd.org:80/HumanResources/humanres.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 00:57:14 error https://web.archive.org/web/20000616165226id_/http://www.tcsd.org:80/HumanResources/clerical.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 01:02:53 error https://web.archive.org/web/20000616201215id_/http://www.tcsd.org:80/HumanResources/food.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 01:08:33 error https://web.archive.org/web/20000616234723id_/http://www.tcsd.org:80/HumanResources/maintena.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 01:14:45 error https://web.archive.org/web/20000817185926id_/http://www.tcsd.org:80/HumanResources/humanres.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 01:20:24 error https://web.archive.org/web/20000901235619id_/http://www.tcsd.org:80/jhhs/TechEd/school_to_careers.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 01:26:03 error https://web.archive.org/web/20000902000422id_/http://www.tcsd.org:80/HumanResources/admin.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 01:33:19 error https://web.archive.org/web/20001202075800id_/http://www.tcsd.org:80/HumanResources/humanres.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 01:38:59 error https://web.archive.org/web/20010111204600id_/http://www.tcsd.org:80/HumanResources/admin.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 01:44:39 error https://web.archive.org/web/20010111205000id_/http://www.tcsd.org:80/HumanResources/certpos.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 01:51:05 error https://web.archive.org/web/20010426002519id_/http://www.tcsd.org:80/HumanResources/certpos.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 01:57:19 error https://web.archive.org/web/20010702121643id_/http://www.tcsd.org:80/HumanResources/noncert.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 02:03:14 error https://web.archive.org/web/20010801012251id_/http://www.tcsd.org:80/HumanResources/cert.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 02:09:11 error https://web.archive.org/web/20011108134033id_/http://www.tcsd.org:80/HumanResources/humanres.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 02:15:39 error https://web.archive.org/web/20011121164854id_/http://www.tcsd.org:80/HumanResources/admin.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 02:21:22 error https://web.archive.org/web/20011130050037id_/http://www.tcsd.org:80/_vti_bin/shtml.dll/HumanResources/humanres.htm/map None <urlopen error [Errno 111] Connection refused>
+2026-12-31 02:28:01 error https://web.archive.org/web/20020306022005id_/http://www.tcsd.org:80/HumanResources/certpos.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 02:33:42 error https://web.archive.org/web/20020308104650id_/http://www.tcsd.org:80/HumanResources/Tcsdcert.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 02:40:17 error https://web.archive.org/web/20020312131621id_/http://www.tcsd.org:80/STC/school_to_careers_glossary.htm None <urlopen error [Errno 111] Connection refused>
+2026-12-31 02:46:14 error https://web.archive.org/web/20021011223211id_/http://staging.tcsd.org:80/administrative_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 02:51:45 error https://web.archive.org/web/20021102222305id_/http://www.tcsd.org:80/administrative_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 02:57:39 error https://web.archive.org/web/20021107035615id_/http://www.tcsd.org:80/certified_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 03:03:41 error https://web.archive.org/web/20030316103313id_/http://www.tcsd.org:80/certified_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 03:10:25 error https://web.archive.org/web/20030418182640id_/http://tcsd.org:80/human_resources.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 03:18:30 error https://web.archive.org/web/20031013005102id_/http://www.tcsd.org:80/jhhs_school_to_careers.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 03:24:56 error https://web.archive.org/web/20031113192458id_/http://www.tcsd.org:80/certified_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 03:30:36 error https://web.archive.org/web/20031113192947id_/http://www.tcsd.org:80/non_certified_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 03:36:31 error https://web.archive.org/web/20031205000226id_/http://www.tcsd.org:80/tree_employment_opportunities.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 03:42:44 error https://web.archive.org/web/20031218014708id_/http://www.tcsd.org:80/certified_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 03:48:24 error https://web.archive.org/web/20031218015225id_/http://www.tcsd.org:80/non_certified_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 03:54:04 error https://web.archive.org/web/20031220225008id_/http://tcsd.org:80/jhhs_school_to_careers.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 04:00:14 error https://web.archive.org/web/20040212234918id_/http://www.tcsd.org:80/tree_employment_opportunities.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 04:06:35 progress 100 this run; 66697 of 69326
+2026-12-31 04:06:59 error https://web.archive.org/web/20040327100840id_/http://www.tcsd.org:80/jhhs_school_to_careers.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 04:13:28 error https://web.archive.org/web/20040530054958id_/http://www.tcsd.org:80/certified_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 04:19:24 error https://web.archive.org/web/20040602115828id_/http://www.tcsd.org:80/non_certified_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 04:25:51 error https://web.archive.org/web/20040824055452id_/http://www.tcsd.org:80/district_school_to_careers.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 04:31:46 error https://web.archive.org/web/20040922074503id_/http://www.tcsd.org:80/PDF/rhodes-%20opening.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-31 04:37:26 error https://web.archive.org/web/20040928221953id_/http://www.tcsd.org:80/jhhs_school_to_careers.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 04:43:56 error https://web.archive.org/web/20041209203047id_/http://www.tcsd.org:80/district_school_to_careers.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 04:50:19 error https://web.archive.org/web/20041216103641id_/http://www.tcsd.org:80/jhhs_school_to_careers.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 04:57:04 error https://web.archive.org/web/20050217133814id_/http://tcsd.org:80/district_school_to_careers_guide.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 05:02:54 error https://web.archive.org/web/20050302185752id_/http://www.tcsd.org:80/Board/Student_Board_Info/Student_BOE_Job_Description.pdf None <urlopen error [Errno 111] Connection refused>
+2026-12-31 05:10:49 error https://web.archive.org/web/20051227015651id_/http://www.tcsd.org:80/jhhs_school_to_careers.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 05:19:42 error https://web.archive.org/web/20060720123138id_/http://www.tcsd.org:80/district_certified_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 05:28:12 error https://web.archive.org/web/20060822220445id_/http://www.tcsd.org:80/district_administrative_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 05:35:45 error https://web.archive.org/web/20060901075036id_/http://www.tcsd.org:80/district_certified_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 05:44:24 error https://web.archive.org/web/20070809184517id_/http://www.tcsd.org:80/district_support_staff_vacancies.asp None <urlopen error [Errno 111] Connection refused>
+2026-12-31 05:52:44 error https://web.archive.org/web/20100301170151id_/http://www.tcsd.org:80/district/employee_resources/employment_information/ None <urlopen error [Errno 111] Connection refused>
+2026-12-31 05:57:44 == stopping: chunk time limit (rerun to resume)
