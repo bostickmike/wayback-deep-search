@@ -11054,3 +11054,41 @@
 2026-12-31 11:07:57 error https://web.archive.org/web/20190506205809id_/http://www.tcsd.org:80/employment None <urlopen error [Errno 111] Connection refused>
 2026-12-31 11:13:51 error https://web.archive.org/web/20190607010428id_/http://www.tcsd.org:80/employment None <urlopen error [Errno 111] Connection refused>
 2026-12-31 11:18:51 == stopping: chunk time limit (rerun to resume)
+2026-12-31 11:20:00 == pacing arm A: 5 s between requests, 120 s wait after a failed try
+2026-12-31 11:20:00 == run start: queue 69326, done 66840, to do 2436
+2026-12-31 11:30:51 progress 100 this run; 66940 of 69326
+2026-12-31 11:40:46 progress 200 this run; 67040 of 69326
+2026-12-31 11:50:29 progress 300 this run; 67140 of 69326
+2026-12-31 12:00:44 progress 400 this run; 67240 of 69326
+2026-12-31 12:10:46 progress 500 this run; 67340 of 69326
+2026-12-31 12:18:02 progress 600 this run; 67440 of 69326
+2026-12-31 12:27:56 progress 700 this run; 67540 of 69326
+2026-12-31 12:38:40 progress 800 this run; 67640 of 69326
+2026-12-31 12:48:59 progress 900 this run; 67740 of 69326
+2026-12-31 12:59:34 progress 1000 this run; 67840 of 69326
+2026-12-31 13:12:14 progress 1100 this run; 67940 of 69326
+2026-12-31 13:25:01 progress 1200 this run; 68040 of 69326
+2026-12-31 13:35:43 progress 1300 this run; 68140 of 69326
+2026-12-31 13:45:23 error https://web.archive.org/web/20240502205936id_/https://www.winnettschool.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-31 13:47:23 error https://web.archive.org/web/20240502205936id_/https://www.winnettschool.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-31 13:51:29 error https://web.archive.org/web/20240602210128id_/https://www.winnettschool.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-31 13:53:29 error https://web.archive.org/web/20240602210128id_/https://www.winnettschool.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-31 13:57:35 error https://web.archive.org/web/20240703171303id_/https://www.winnettschool.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-31 13:59:58 error https://web.archive.org/web/20241002162820id_/https://www.winnettschool.org/employment None <urlopen error [Errno 111] Connection refused>
+2026-12-31 14:02:59 progress 1400 this run; 68240 of 69326
+2026-12-31 14:03:59 error https://web.archive.org/web/20210102094736id_/https://www.wolfpointschools.org/page/hiring-procedures None <urlopen error [Errno 111] Connection refused>
+2026-12-31 14:07:48 error https://web.archive.org/web/20210301181243id_/https://www.wolfpointschools.org/page/hiring-procedures None <urlopen error [Errno 111] Connection refused>
+2026-12-31 14:09:48 error https://web.archive.org/web/20210301181243id_/https://www.wolfpointschools.org/page/hiring-procedures None <urlopen error [Errno 111] Connection refused>
+2026-12-31 14:14:01 error https://web.archive.org/web/20210303080342id_/https://www.wolfpointschools.org/o/southside/page/hiring-procedures None <urlopen error [Errno 111] Connection refused>
+2026-12-31 14:16:07 error https://web.archive.org/web/20210303134954id_/https://www.wolfpointschools.org/o/northside/page/job-opportunities None <urlopen error [Errno 111] Connection refused>
+2026-12-31 14:25:11 progress 1500 this run; 68340 of 69326
+2026-12-31 14:36:47 progress 1600 this run; 68440 of 69326
+2026-12-31 14:48:31 progress 1700 this run; 68540 of 69326
+2026-12-31 14:58:49 progress 1800 this run; 68640 of 69326
+2026-12-31 15:10:05 progress 1900 this run; 68740 of 69326
+2026-12-31 15:20:09 progress 2000 this run; 68840 of 69326
+2026-12-31 15:30:39 progress 2100 this run; 68940 of 69326
+2026-12-31 15:40:44 progress 2200 this run; 69040 of 69326
+2026-12-31 15:51:01 progress 2300 this run; 69140 of 69326
+2026-12-31 16:01:25 progress 2400 this run; 69240 of 69326
+2026-12-31 16:05:06 == finished: every queued version fetched

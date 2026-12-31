@@ -1,0 +1,4 @@
+target	state	class	timestamp	original	mimetype	digest	http_status	bytes	sha1	title	text_chars	job_lines	pay_lines	same_content_as	note
+teachmontana_org	MT/other	vacancy	20120324173629	http://teachmontana.org:80/employmentopportunities.html	text/html	ZTCZUYMQPRJN23TV4VFF6BEXDLGHNKNF	200	11785	ccc59a61907c52dd6e75e54a5f04971acc76a9a5	Montana Education Employment Opportunities - TeachMontana.org	904	6	0		
+teachmontana_org	MT/other	vacancy	20130129093908	http://www.teachmontana.org:80/employmentopportunities.html	text/html	6D6WWHL6UM5QT7KYMYQXWX2XVPB7QGZQ	200	11764	f0fd6b1d7ea33b09fd5866217b5f57abc3f81b30	Montana Education Employment Opportunities - TeachMontana.org	904	6	0		
+teachmontana_org	MT/other	vacancy	20131207053757	http://teachmontana.org/employmentopportunities.html	text/html	U44GZS2KRUF2NDVHS22IBMQHBJTSNWHF	200	12578	a7386ccb4a8d0ba68ea796b480b2070a6726d8e5	Montana Education Employment Opportunities - TeachMontana.org	904	7	0		
